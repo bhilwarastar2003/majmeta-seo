@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "count": 97,
+  "count": 104,
   "guides": 86,
   "calculators": 3,
   "topics": 7,
@@ -1843,5 +1843,89 @@
       "type": "index"
     }
   ],
-  "images": 22
+  "images": 22,
+  "blogs": [
+    {
+      "id": "MM-B001",
+      "slug": "seo-agency-content-inventory",
+      "title": "How to Ask an SEO Agency for a Content Inventory",
+      "url": "https://seo.majmeta.in/blogs/seo-agency-content-inventory/",
+      "topic": "blog",
+      "tags": [
+        "content audit",
+        "SEO content inventory",
+        "keyword cannibalization"
+      ],
+      "image": "https://seo.majmeta.in/blogs/images/maj-meta-blog-seo-agency-content-inventory.svg",
+      "source": "https://ahrefs.com/seo/glossary/keyword-cannibalization/"
+    },
+    {
+      "id": "MM-B002",
+      "slug": "meta-ads-creative-testing-brief",
+      "title": "How to Brief a Meta Ads Creative Test",
+      "url": "https://seo.majmeta.in/blogs/meta-ads-creative-testing-brief/",
+      "topic": "blog",
+      "tags": [
+        "Meta ads creative testing",
+        "D2C ad agency brief"
+      ],
+      "image": "https://seo.majmeta.in/blogs/images/maj-meta-blog-meta-ads-creative-testing-brief.svg",
+      "source": "https://business.facebook.com/business/learn/video/meta-ads-manager-campaign-tips?locale=en_US"
+    },
+    {
+      "id": "MM-B003",
+      "slug": "google-ads-brand-nonbrand-structure",
+      "title": "How to Review Branded and Non-Branded Google Ads",
+      "url": "https://seo.majmeta.in/blogs/google-ads-brand-nonbrand-structure/",
+      "topic": "blog",
+      "tags": [
+        "branded search",
+        "non-branded PPC campaign structure"
+      ],
+      "image": "https://seo.majmeta.in/blogs/images/maj-meta-blog-google-ads-brand-nonbrand-structure.svg",
+      "source": "https://www.aureliusmedia.co/services/google-ads-management"
+    },
+    {
+      "id": "MM-B004",
+      "slug": "image-seo-for-product-pages",
+      "title": "Image SEO for Product Pages That Answer Buyer Questions",
+      "url": "https://seo.majmeta.in/blogs/image-seo-for-product-pages/",
+      "topic": "blog",
+      "tags": [
+        "image SEO",
+        "product photography",
+        "alt text"
+      ],
+      "image": "https://seo.majmeta.in/blogs/images/maj-meta-blog-image-seo-for-product-pages.svg",
+      "source": "https://developers.google.com/search/docs/appearance/google-images"
+    },
+    {
+      "id": "MM-B005",
+      "slug": "global-seo-language-matrix",
+      "title": "Build a Language Matrix Before an International SEO Launch",
+      "url": "https://seo.majmeta.in/blogs/global-seo-language-matrix/",
+      "topic": "blog",
+      "tags": [
+        "international SEO",
+        "language URLs",
+        "hreflang planning"
+      ],
+      "image": "https://seo.majmeta.in/blogs/images/maj-meta-blog-global-seo-language-matrix.svg",
+      "source": "https://developers.google.com/search/docs/specialty/international/localized-versions"
+    },
+    {
+      "id": "MM-B006",
+      "slug": "review-response-workflow",
+      "title": "A Review Response Workflow for Multi-Branch Businesses",
+      "url": "https://seo.majmeta.in/blogs/review-response-workflow/",
+      "topic": "blog",
+      "tags": [
+        "reputation management",
+        "Google review responses"
+      ],
+      "image": "https://seo.majmeta.in/blogs/images/maj-meta-blog-review-response-workflow.svg",
+      "source": "https://support.google.com/business/answer/3474050"
+    }
+  ],
+  "blogCount": 6
 }
