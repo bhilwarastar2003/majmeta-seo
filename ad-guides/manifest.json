@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "count": 34,
-  "guides": 24,
+  "count": 40,
+  "guides": 30,
   "calculators": 3,
   "topics": 6,
   "indexes": 1,
@@ -520,6 +520,132 @@
       "source": "https://support.google.com/google-ads/answer/7197048?hl=en"
     },
     {
+      "id": "MM-000028",
+      "slug": "google-ads-agency-budget-test",
+      "url": "https://seo.majmeta.in/ad-guides/google-ads-agency-budget-test/",
+      "title": "Can a Google Ads agency test your budget in India?",
+      "aliases": [
+        "Google Ads agency for small business India",
+        "PPC pilot budget"
+      ],
+      "topic": "search",
+      "tags": [
+        "search",
+        "agency selection",
+        "Google Ads pilot"
+      ],
+      "intent": "Before signing a monthly contract, ask how many meaningful enquiries your pilot can reasonably observe. Start with a list of Google Ads partners and give each candidate the same test.",
+      "type": "guide",
+      "batch": "buyer-02",
+      "source": "https://support.google.com/google-ads/answer/11410677?hl=en",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-google-ads-agency-budget-test.svg"
+    },
+    {
+      "id": "MM-000029",
+      "slug": "meta-ads-agency-creative-scope",
+      "url": "https://seo.majmeta.in/ad-guides/meta-ads-agency-creative-scope/",
+      "title": "What should a Meta ads agency deliver for a D2C brand?",
+      "aliases": [
+        "D2C Meta ads agency India",
+        "Facebook Instagram ad production"
+      ],
+      "topic": "creative",
+      "tags": [
+        "creative",
+        "agency selection",
+        "Meta ad production"
+      ],
+      "intent": "A proposal for twelve ads can mean twelve new ideas or three ideas in four sizes. Get the team to separate concepts, variations and exports before you compare Indian or international studios.",
+      "type": "guide",
+      "batch": "buyer-02",
+      "source": "https://support.google.com/google-ads/answer/10682377?hl=en",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-meta-ads-agency-creative-scope.svg"
+    },
+    {
+      "id": "MM-000030",
+      "slug": "linkedin-agency-pipeline-proof",
+      "url": "https://seo.majmeta.in/ad-guides/linkedin-agency-pipeline-proof/",
+      "title": "How to check a LinkedIn agency’s B2B pipeline report",
+      "aliases": [
+        "B2B LinkedIn ads agency",
+        "SaaS demand generation partner"
+      ],
+      "topic": "leads",
+      "tags": [
+        "leads",
+        "agency selection",
+        "LinkedIn pipeline"
+      ],
+      "intent": "A campaign can reach several people in the same buying committee. Ask an agency to show how it turns responses into unique companies and verifies that a sales opportunity actually exists.",
+      "type": "guide",
+      "batch": "buyer-02",
+      "source": "https://business.linkedin.com/advertise/partners/find-a-partner",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-linkedin-agency-pipeline-proof.svg"
+    },
+    {
+      "id": "MM-000031",
+      "slug": "amazon-ppc-agency-marketplace-readiness",
+      "url": "https://seo.majmeta.in/ad-guides/amazon-ppc-agency-marketplace-readiness/",
+      "title": "Choosing an Amazon PPC agency for a second country",
+      "aliases": [
+        "international Amazon PPC agency",
+        "Amazon UK US expansion"
+      ],
+      "topic": "commerce",
+      "tags": [
+        "commerce",
+        "agency selection",
+        "Amazon expansion"
+      ],
+      "intent": "A marketplace launch needs local stock, a suitable listing and enough margin to pay for demand. Ask an agency to demonstrate those checks for one product before extending a global contract.",
+      "type": "guide",
+      "batch": "buyer-02",
+      "source": "https://advertising.amazon.com/help/GCRGLSVHFEPZURQA",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-amazon-ppc-agency-marketplace-readiness.svg"
+    },
+    {
+      "id": "MM-000032",
+      "slug": "local-or-remote-ad-agency",
+      "url": "https://seo.majmeta.in/ad-guides/local-or-remote-ad-agency/",
+      "title": "Should you hire a local ad agency or a remote team?",
+      "aliases": [
+        "advertising agency near me",
+        "remote performance marketing India"
+      ],
+      "topic": "agency",
+      "tags": [
+        "agency",
+        "agency selection",
+        "Local or remote?"
+      ],
+      "intent": "Local search can help you find nearby studios. Decide which work really needs someone on site before narrowing a nationwide or international shortlist to one city.",
+      "type": "guide",
+      "batch": "buyer-02",
+      "source": "https://support.google.com/business/answer/7091",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-local-or-remote-ad-agency.svg"
+    },
+    {
+      "id": "MM-000033",
+      "slug": "international-agency-reference-check",
+      "url": "https://seo.majmeta.in/ad-guides/international-agency-reference-check/",
+      "title": "How to check an overseas PPC agency’s references",
+      "aliases": [
+        "offshore PPC agency India",
+        "international paid media reviews"
+      ],
+      "topic": "markets",
+      "tags": [
+        "markets",
+        "agency selection",
+        "PPC references"
+      ],
+      "intent": "Use review directories to build a shortlist, then test whether each reference describes work similar to yours. A strong result in one market may depend on a sales team or brand advantage you do not have.",
+      "type": "guide",
+      "batch": "buyer-02",
+      "source": "https://clutch.co/in/agencies/ppc",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-international-agency-reference-check.svg"
+    },
+    {
       "id": "MM-H001",
       "title": "Choosing and managing an ad agency",
       "slug": "agency",
@@ -602,10 +728,11 @@
       "slug": "",
       "title": "Advertising guides for India and global markets",
       "url": "https://seo.majmeta.in/ad-guides/",
-      "intent": "Choose a business question to explore 24 practical guides and three calculators. All worked figures are illustrative, so you can substitute your own costs and outcomes.",
+      "intent": "Choose a business question to explore 30 practical guides and three calculators. All worked figures are illustrative, so you can substitute your own costs and outcomes.",
       "tags": [],
       "aliases": [],
       "type": "index"
     }
-  ]
+  ],
+  "images": 6
 }
