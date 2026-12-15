@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "count": 40,
-  "guides": 30,
+  "count": 47,
+  "guides": 36,
   "calculators": 3,
-  "topics": 6,
+  "topics": 7,
   "indexes": 1,
   "pages": [
     {
@@ -646,6 +646,132 @@
       "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-international-agency-reference-check.svg"
     },
     {
+      "id": "MM-000034",
+      "slug": "website-development-india-quote",
+      "url": "https://seo.majmeta.in/ad-guides/website-development-india-quote/",
+      "title": "Compare website development quotes in India",
+      "aliases": [
+        "business website development India",
+        "responsive website proposal"
+      ],
+      "topic": "development",
+      "tags": [
+        "development",
+        "project planning",
+        "Website scope"
+      ],
+      "intent": "Ask MAJ Meta or another web development team to quote the same page types, content and enquiry journey. A page count alone conceals the work required for a usable mobile site.",
+      "type": "guide",
+      "batch": "services-03",
+      "source": "https://web.dev/articles/vitals",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-website-development-india-quote.svg"
+    },
+    {
+      "id": "MM-000035",
+      "slug": "custom-web-application-workflow",
+      "url": "https://seo.majmeta.in/ad-guides/custom-web-application-workflow/",
+      "title": "Brief a custom web application for an Indian business",
+      "aliases": [
+        "web application development India",
+        "customer portal requirements"
+      ],
+      "topic": "development",
+      "tags": [
+        "development",
+        "project planning",
+        "Web app workflow"
+      ],
+      "intent": "For a portal or internal dashboard, describe what happens to a single record from creation to closure. MAJ Meta can use this workflow to scope the screens, roles and integrations you need.",
+      "type": "guide",
+      "batch": "services-03",
+      "source": "https://www.w3.org/WAI/tutorials/forms/validation/",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-custom-web-application-workflow.svg"
+    },
+    {
+      "id": "MM-000036",
+      "slug": "android-app-development-india-testing",
+      "url": "https://seo.majmeta.in/ad-guides/android-app-development-india-testing/",
+      "title": "What to test before accepting an Android app in India",
+      "aliases": [
+        "Android app development company India",
+        "Android device testing"
+      ],
+      "topic": "development",
+      "tags": [
+        "development",
+        "project planning",
+        "Android field test"
+      ],
+      "intent": "Give MAJ Meta a device and connectivity brief alongside your feature list. For field staff, a successful demo on a single new handset tells you little about an interrupted workday.",
+      "type": "guide",
+      "batch": "services-03",
+      "source": "https://developer.android.com/docs/quality-guidelines/core-app-quality",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-android-app-development-india-testing.svg"
+    },
+    {
+      "id": "MM-000037",
+      "slug": "ios-app-development-india-testflight",
+      "url": "https://seo.majmeta.in/ad-guides/ios-app-development-india-testflight/",
+      "title": "Plan an iOS app pilot with an Indian development team",
+      "aliases": [
+        "iPhone app development India",
+        "TestFlight acceptance checklist"
+      ],
+      "topic": "development",
+      "tags": [
+        "development",
+        "project planning",
+        "iOS booking pilot"
+      ],
+      "intent": "Agree with MAJ Meta on a TestFlight pilot that answers a release question. Choose a core customer journey, a group of testers and a person who can decide whether a defect should delay launch.",
+      "type": "guide",
+      "batch": "services-03",
+      "source": "https://developer.apple.com/help/glossary/testflight-beta-testing/",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-ios-app-development-india-testflight.svg"
+    },
+    {
+      "id": "MM-000038",
+      "slug": "app-install-campaign-india",
+      "url": "https://seo.majmeta.in/ad-guides/app-install-campaign-india/",
+      "title": "Plan an app acquisition campaign in India around first use",
+      "aliases": [
+        "app promotion agency India",
+        "Android iOS install ads"
+      ],
+      "topic": "leads",
+      "tags": [
+        "leads",
+        "project planning",
+        "App acquisition"
+      ],
+      "intent": "Ask MAJ Meta to plan an app campaign around the first action that creates customer value. Choose a specific event such as a completed booking before comparing install costs across platforms.",
+      "type": "guide",
+      "batch": "services-03",
+      "source": "https://support.google.com/google-ads/answer/6247380?hl=en",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-app-install-campaign-india.svg"
+    },
+    {
+      "id": "MM-000039",
+      "slug": "display-ad-campaign-asset-brief",
+      "url": "https://seo.majmeta.in/ad-guides/display-ad-campaign-asset-brief/",
+      "title": "Brief a responsive display advertising campaign in India",
+      "aliases": [
+        "display advertising agency India",
+        "banner campaign checklist"
+      ],
+      "topic": "creative",
+      "tags": [
+        "creative",
+        "project planning",
+        "Display ad review"
+      ],
+      "intent": "Provide MAJ Meta with a clear offer, independently usable images and a destination for each language. A display campaign needs a plan for combinations that appear in very different spaces.",
+      "type": "guide",
+      "batch": "services-03",
+      "source": "https://support.google.com/google-ads/answer/7005917?hl=en",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-display-ad-campaign-asset-brief.svg"
+    },
+    {
       "id": "MM-H001",
       "title": "Choosing and managing an ad agency",
       "slug": "agency",
@@ -724,15 +850,28 @@
       "aliases": []
     },
     {
+      "id": "MM-H007",
+      "title": "Website and app development in India",
+      "slug": "development",
+      "url": "https://seo.majmeta.in/ad-guides/development/",
+      "intent": "Need a public catalogue? Compare website quotes. For approvals and customer records, scope a web application. For mobile products, start with the Android and iOS acceptance guides.",
+      "type": "topic",
+      "topic": "development",
+      "tags": [
+        "development"
+      ],
+      "aliases": []
+    },
+    {
       "id": "MM-INDEX",
       "slug": "",
-      "title": "Advertising guides for India and global markets",
+      "title": "Advertising and development guides for India and global markets",
       "url": "https://seo.majmeta.in/ad-guides/",
-      "intent": "Choose a business question to explore 30 practical guides and three calculators. All worked figures are illustrative, so you can substitute your own costs and outcomes.",
+      "intent": "Choose a business question to explore 36 practical guides and three calculators. All worked figures are illustrative, so you can substitute your own costs and outcomes.",
       "tags": [],
       "aliases": [],
       "type": "index"
     }
   ],
-  "images": 6
+  "images": 12
 }
