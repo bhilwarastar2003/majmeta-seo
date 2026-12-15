@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-15",
+  "published_before_today": 47,
+  "new_guides_today": 50,
+  "new_blogs_today": 6,
+  "total_library_pages": 97,
+  "total_blog_pages": 7,
+  "diagrams_in_sitemap": 28,
+  "checks": {
+    "guides_live_http_200": 97,
+    "blog_urls_live_http_200": 7,
+    "logo_asset_live_http_200": true,
+    "mobile_overflow_guides": 0,
+    "main_site_changed": false
+  },
+  "scope_note": "The 1,000 to 3,000 page aspiration remains intentionally incomplete. Pages were published only when a distinct buyer question and source-backed practical treatment were available."
+}
