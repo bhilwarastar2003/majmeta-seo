@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "count": 47,
-  "guides": 36,
+  "count": 97,
+  "guides": 86,
   "calculators": 3,
   "topics": 7,
   "indexes": 1,
@@ -772,6 +772,976 @@
       "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-display-ad-campaign-asset-brief.svg"
     },
     {
+      "id": "MM-000040",
+      "slug": "seo-migration-redirect-map",
+      "url": "https://seo.majmeta.in/ad-guides/seo-migration-redirect-map/",
+      "title": "Build an SEO redirect map before a website move",
+      "aliases": [
+        "website migration agency",
+        "URL mapping"
+      ],
+      "topic": "search",
+      "tags": [
+        "search",
+        "worked example"
+      ],
+      "intent": "Protect useful landing pages during a redesign by giving each retired address a destination and a test owner.",
+      "type": "guide",
+      "batch": "2026-12-15",
+      "source": "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes"
+    },
+    {
+      "id": "MM-000041",
+      "slug": "seo-clicks-drop-diagnosis",
+      "url": "https://seo.majmeta.in/ad-guides/seo-clicks-drop-diagnosis/",
+      "title": "Why did organic clicks fall while impressions rose?",
+      "aliases": [
+        "Search Console audit",
+        "organic CTR decline"
+      ],
+      "topic": "search",
+      "tags": [
+        "search",
+        "worked example",
+        "Search clicks"
+      ],
+      "intent": "Separate changes in query mix from weaker performance on existing searches before commissioning an SEO rewrite.",
+      "type": "guide",
+      "batch": "2026-12-15",
+      "source": "https://support.google.com/webmasters/answer/17010961",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-seo-clicks-drop-diagnosis.svg"
+    },
+    {
+      "id": "MM-000042",
+      "slug": "duplicate-url-canonical-audit",
+      "url": "https://seo.majmeta.in/ad-guides/duplicate-url-canonical-audit/",
+      "title": "Audit duplicate URLs on a business website",
+      "aliases": [
+        "canonical URL audit",
+        "duplicate landing pages"
+      ],
+      "topic": "search",
+      "tags": [
+        "search",
+        "worked example"
+      ],
+      "intent": "Find out whether tracking links, alternate paths and print layouts expose several versions of the same offer to search engines.",
+      "type": "guide",
+      "batch": "2026-12-15",
+      "source": "https://developers.google.com/search/docs/crawling-indexing/canonicalization"
+    },
+    {
+      "id": "MM-000043",
+      "slug": "hreflang-market-launch",
+      "url": "https://seo.majmeta.in/ad-guides/hreflang-market-launch/",
+      "title": "Check language and country URLs before a global launch",
+      "aliases": [
+        "hreflang implementation",
+        "international SEO agency"
+      ],
+      "topic": "markets",
+      "tags": [
+        "markets",
+        "worked example"
+      ],
+      "intent": "Map each translated page to its actual equivalents so visitors can reach a version with the right catalogue, currency and delivery terms.",
+      "type": "guide",
+      "batch": "2026-12-15",
+      "source": "https://developers.google.com/search/docs/specialty/international/localized-versions"
+    },
+    {
+      "id": "MM-000044",
+      "slug": "product-variant-structured-data",
+      "url": "https://seo.majmeta.in/ad-guides/product-variant-structured-data/",
+      "title": "Plan product variant data for ecommerce SEO",
+      "aliases": [
+        "ProductGroup markup",
+        "variant SEO"
+      ],
+      "topic": "commerce",
+      "tags": [
+        "commerce",
+        "worked example"
+      ],
+      "intent": "Help shoppers land on the exact colour or size shown in a search result by aligning visible options with catalogue identifiers.",
+      "type": "guide",
+      "batch": "2026-12-15",
+      "source": "https://developers.google.com/search/docs/appearance/structured-data/product-variants"
+    },
+    {
+      "id": "MM-000045",
+      "slug": "infinite-scroll-product-discovery",
+      "url": "https://seo.majmeta.in/ad-guides/infinite-scroll-product-discovery/",
+      "title": "Make products beyond the first scroll discoverable",
+      "aliases": [
+        "ecommerce pagination",
+        "load more SEO"
+      ],
+      "topic": "commerce",
+      "tags": [
+        "commerce",
+        "worked example"
+      ],
+      "intent": "Check whether a shopper or crawler can reach later products through ordinary links when the catalogue uses infinite scrolling.",
+      "type": "guide",
+      "batch": "2026-12-15",
+      "source": "https://developers.google.com/search/docs/specialty/ecommerce/pagination-and-incremental-page-loading"
+    },
+    {
+      "id": "MM-000046",
+      "slug": "image-search-product-photography",
+      "url": "https://seo.majmeta.in/ad-guides/image-search-product-photography/",
+      "title": "Brief product photography for image search",
+      "aliases": [
+        "image SEO agency",
+        "product image alt text"
+      ],
+      "topic": "creative",
+      "tags": [
+        "creative",
+        "worked example"
+      ],
+      "intent": "Commission images that answer a specific buyer question and remain understandable when the visitor cannot see the photograph.",
+      "type": "guide",
+      "batch": "2026-12-15",
+      "source": "https://developers.google.com/search/docs/appearance/google-images"
+    },
+    {
+      "id": "MM-000047",
+      "slug": "video-demo-search-page",
+      "url": "https://seo.majmeta.in/ad-guides/video-demo-search-page/",
+      "title": "Turn a product demo into a searchable video page",
+      "aliases": [
+        "video SEO service",
+        "demo watch page"
+      ],
+      "topic": "creative",
+      "tags": [
+        "creative",
+        "worked example"
+      ],
+      "intent": "Give buyers a direct route to a demonstration when seeing the product operate matters more than reading a specification sheet.",
+      "type": "guide",
+      "batch": "2026-12-15",
+      "source": "https://developers.google.com/search/docs/appearance/video"
+    },
+    {
+      "id": "MM-000048",
+      "slug": "seo-agency-content-inventory",
+      "url": "https://seo.majmeta.in/ad-guides/seo-agency-content-inventory/",
+      "title": "Ask an SEO agency for a content inventory",
+      "aliases": [
+        "content pruning audit",
+        "SEO deliverables"
+      ],
+      "topic": "agency",
+      "tags": [
+        "agency",
+        "worked example"
+      ],
+      "intent": "Decide which articles to retain, revise or combine before paying for a larger publishing calendar.",
+      "type": "guide",
+      "batch": "2026-12-15",
+      "source": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+    },
+    {
+      "id": "MM-000049",
+      "slug": "business-review-response-plan",
+      "url": "https://seo.majmeta.in/ad-guides/business-review-response-plan/",
+      "title": "Build a review response plan for multiple branches",
+      "aliases": [
+        "reputation management agency",
+        "Google review replies"
+      ],
+      "topic": "agency",
+      "tags": [
+        "agency",
+        "worked example"
+      ],
+      "intent": "Give a reputation management team a process for resolving complaints without turning public replies into discussions of private customer records.",
+      "type": "guide",
+      "batch": "2026-12-15",
+      "source": "https://support.google.com/business/answer/3474050"
+    },
+    {
+      "id": "MM-000050",
+      "slug": "google-ads-lost-impression-share",
+      "url": "https://seo.majmeta.in/ad-guides/google-ads-lost-impression-share/",
+      "title": "Diagnose lost Google Ads impression share",
+      "aliases": [
+        "lost budget vs rank",
+        "search visibility audit"
+      ],
+      "topic": "search",
+      "tags": [
+        "search",
+        "worked example"
+      ],
+      "intent": "Distinguish limited budget from ranking pressure before increasing spend on a search campaign.",
+      "type": "guide",
+      "batch": "2026-12-15",
+      "source": "https://support.google.com/google-ads/answer/7103314"
+    },
+    {
+      "id": "MM-000051",
+      "slug": "auction-insights-competitor-report",
+      "url": "https://seo.majmeta.in/ad-guides/auction-insights-competitor-report/",
+      "title": "Read a Google Ads auction insights report",
+      "aliases": [
+        "competitor overlap",
+        "auction position metrics"
+      ],
+      "topic": "search",
+      "tags": [
+        "search",
+        "worked example"
+      ],
+      "intent": "Use overlapping auctions to investigate competition without guessing a rival’s budget or copying its bids.",
+      "type": "guide",
+      "batch": "2026-12-15",
+      "source": "https://support.google.com/google-ads/answer/2579754"
+    },
+    {
+      "id": "MM-000052",
+      "slug": "phone-call-conversion-audit",
+      "url": "https://seo.majmeta.in/ad-guides/phone-call-conversion-audit/",
+      "title": "Check whether paid calls become real enquiries",
+      "aliases": [
+        "Google call tracking",
+        "qualified phone leads"
+      ],
+      "topic": "leads",
+      "tags": [
+        "leads",
+        "worked example",
+        "Call quality"
+      ],
+      "intent": "Separate taps on a telephone link, connected calls and conversations that reach a sales outcome.",
+      "type": "guide",
+      "batch": "2026-12-15",
+      "source": "https://support.google.com/google-ads/answer/6095882",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-phone-call-conversion-audit.svg"
+    },
+    {
+      "id": "MM-000053",
+      "slug": "offline-sales-import-brief",
+      "url": "https://seo.majmeta.in/ad-guides/offline-sales-import-brief/",
+      "title": "Brief a Google Ads offline sales import",
+      "aliases": [
+        "CRM conversion import",
+        "offline lead tracking"
+      ],
+      "topic": "leads",
+      "tags": [
+        "leads",
+        "worked example"
+      ],
+      "intent": "Connect advertising to the sales milestone that matters while preserving the difference between a new lead and a completed sale.",
+      "type": "guide",
+      "batch": "2026-12-15",
+      "source": "https://support.google.com/google-ads/answer/2998031"
+    },
+    {
+      "id": "MM-000054",
+      "slug": "performance-max-url-review",
+      "url": "https://seo.majmeta.in/ad-guides/performance-max-url-review/",
+      "title": "Audit Performance Max landing destinations",
+      "aliases": [
+        "PMax URL expansion",
+        "asset group routing"
+      ],
+      "topic": "search",
+      "tags": [
+        "search",
+        "worked example"
+      ],
+      "intent": "Check whether product themes, final URLs and campaign settings send buyers to a place where they can complete the intended task.",
+      "type": "guide",
+      "batch": "2026-12-15",
+      "source": "https://support.google.com/google-ads/answer/16176749"
+    },
+    {
+      "id": "MM-000055",
+      "slug": "international-ad-scheduling",
+      "url": "https://seo.majmeta.in/ad-guides/international-ad-scheduling/",
+      "title": "Schedule paid ads across sales time zones",
+      "aliases": [
+        "dayparting",
+        "global campaign hours"
+      ],
+      "topic": "markets",
+      "tags": [
+        "markets",
+        "worked example"
+      ],
+      "intent": "Coordinate overseas demand with staffed response windows by converting local opening hours into the advertising account’s time zone.",
+      "type": "guide",
+      "batch": "2026-12-15",
+      "source": "https://support.google.com/google-ads/answer/2404244/about-ad-scheduling"
+    },
+    {
+      "id": "MM-000056",
+      "slug": "sitelink-intent-map",
+      "url": "https://seo.majmeta.in/ad-guides/sitelink-intent-map/",
+      "title": "Choose Google Ads sitelinks for different buyers",
+      "aliases": [
+        "sitelink strategy",
+        "search ad assets"
+      ],
+      "topic": "search",
+      "tags": [
+        "search",
+        "worked example"
+      ],
+      "intent": "Use additional links to answer specific questions people ask before they are ready to contact sales.",
+      "type": "guide",
+      "batch": "2026-12-15",
+      "source": "https://support.google.com/google-ads/answer/7507884"
+    },
+    {
+      "id": "MM-000057",
+      "slug": "demand-gen-creative-sequence",
+      "url": "https://seo.majmeta.in/ad-guides/demand-gen-creative-sequence/",
+      "title": "Plan creative for a Demand Gen campaign",
+      "aliases": [
+        "Google Demand Gen agency",
+        "visual discovery ads"
+      ],
+      "topic": "creative",
+      "tags": [
+        "creative",
+        "worked example"
+      ],
+      "intent": "Prepare visual assets for people who encounter a product before searching for it. Connect a visible problem with a believable demonstration.",
+      "type": "guide",
+      "batch": "2026-12-15",
+      "source": "https://support.google.com/google-ads/answer/14733311"
+    },
+    {
+      "id": "MM-000058",
+      "slug": "youtube-reach-budget",
+      "url": "https://seo.majmeta.in/ad-guides/youtube-reach-budget/",
+      "title": "Estimate a YouTube awareness budget from reach",
+      "aliases": [
+        "video CPM planning",
+        "brand reach forecast"
+      ],
+      "topic": "creative",
+      "tags": [
+        "creative",
+        "worked example",
+        "Video reach"
+      ],
+      "intent": "Turn an awareness brief into an approximate impression requirement using a reach objective and an assumed average exposure count.",
+      "type": "guide",
+      "batch": "2026-12-15",
+      "source": "https://support.google.com/google-ads/answer/10197127",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-youtube-reach-budget.svg"
+    },
+    {
+      "id": "MM-000059",
+      "slug": "incremental-sales-ad-test",
+      "url": "https://seo.majmeta.in/ad-guides/incremental-sales-ad-test/",
+      "title": "Check whether ads generated additional sales",
+      "aliases": [
+        "conversion lift study",
+        "incremental acquisition cost"
+      ],
+      "topic": "agency",
+      "tags": [
+        "agency",
+        "worked example"
+      ],
+      "intent": "Estimate incremental impact by comparing eligible groups rather than assigning every reported conversion to the advertisement.",
+      "type": "guide",
+      "batch": "2026-12-15",
+      "source": "https://support.google.com/google-ads/answer/12003020"
+    },
+    {
+      "id": "MM-000060",
+      "slug": "real-estate-site-visit-funnel",
+      "url": "https://seo.majmeta.in/ad-guides/real-estate-site-visit-funnel/",
+      "title": "Measure property ads by completed site visits",
+      "aliases": [
+        "real estate lead generation India",
+        "site visit cost"
+      ],
+      "topic": "leads",
+      "tags": [
+        "leads",
+        "worked example",
+        "Property visits"
+      ],
+      "intent": "Judge a property enquiry campaign by attended visits and the reasons appointments fall through.",
+      "type": "guide",
+      "batch": "2026-12-15",
+      "source": "https://www.realtica.in/real-estate-lead-generation-agency",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-real-estate-site-visit-funnel.svg"
+    },
+    {
+      "id": "MM-000061",
+      "slug": "education-admissions-funnel",
+      "url": "https://seo.majmeta.in/ad-guides/education-admissions-funnel/",
+      "title": "Track education ads from enquiry to enrolment",
+      "aliases": [
+        "education marketing India",
+        "admissions campaign"
+      ],
+      "topic": "leads",
+      "tags": [
+        "leads",
+        "worked example",
+        "Admissions"
+      ],
+      "intent": "Compare marketing channels by completed admissions for the same intake and course rather than combining every academic term.",
+      "type": "guide",
+      "batch": "2026-12-15",
+      "source": "https://www.gohnd.com/industries/education/",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-education-admissions-funnel.svg"
+    },
+    {
+      "id": "MM-000062",
+      "slug": "linkedin-document-ad-brief",
+      "url": "https://seo.majmeta.in/ad-guides/linkedin-document-ad-brief/",
+      "title": "Create a useful LinkedIn document ad",
+      "aliases": [
+        "B2B document campaign",
+        "white paper leads"
+      ],
+      "topic": "leads",
+      "tags": [
+        "leads",
+        "worked example"
+      ],
+      "intent": "Give a professional reader a useful decision tool before asking for a meeting. Choose a document whose value is visible in the opening pages.",
+      "type": "guide",
+      "batch": "2026-12-15",
+      "source": "https://business.linkedin.com/advertise/ads/sponsored-content/document-ads/specs"
+    },
+    {
+      "id": "MM-000063",
+      "slug": "whatsapp-catalogue-enquiries",
+      "url": "https://seo.majmeta.in/ad-guides/whatsapp-catalogue-enquiries/",
+      "title": "Design WhatsApp replies for catalogue enquiries",
+      "aliases": [
+        "WhatsApp sales script",
+        "product chat handoff"
+      ],
+      "topic": "leads",
+      "tags": [
+        "leads",
+        "worked example"
+      ],
+      "intent": "Reduce repeated questions by carrying the advertised product and variant into the conversation wherever the chosen messaging setup permits.",
+      "type": "guide",
+      "batch": "2026-12-15",
+      "source": "https://www.facebook.com/business/learn/lessons/whatsapp-business-strategy-lesson"
+    },
+    {
+      "id": "MM-000064",
+      "slug": "welcome-email-first-order",
+      "url": "https://seo.majmeta.in/ad-guides/welcome-email-first-order/",
+      "title": "Plan a welcome email series for first orders",
+      "aliases": [
+        "ecommerce email agency",
+        "welcome automation"
+      ],
+      "topic": "commerce",
+      "tags": [
+        "commerce",
+        "worked example"
+      ],
+      "intent": "Design a short sequence for subscribers who requested updates but have yet to buy. Decide when a purchase should end the series.",
+      "type": "guide",
+      "batch": "2026-12-15",
+      "source": "https://mailchimp.com/resources/email-marketing-field-guide/"
+    },
+    {
+      "id": "MM-000065",
+      "slug": "repeat-order-email-timing",
+      "url": "https://seo.majmeta.in/ad-guides/repeat-order-email-timing/",
+      "title": "Choose the timing of a replenishment email",
+      "aliases": [
+        "repeat purchase email",
+        "reorder campaign"
+      ],
+      "topic": "commerce",
+      "tags": [
+        "commerce",
+        "worked example"
+      ],
+      "intent": "Use the interval between genuine first and second orders to estimate when a replenishment reminder might help.",
+      "type": "guide",
+      "batch": "2026-12-15",
+      "source": "https://support.google.com/analytics/answer/9670133"
+    },
+    {
+      "id": "MM-000066",
+      "slug": "checkout-drop-off-analysis",
+      "url": "https://seo.majmeta.in/ad-guides/checkout-drop-off-analysis/",
+      "title": "Find the checkout step losing online orders",
+      "aliases": [
+        "ecommerce CRO agency",
+        "checkout abandonment"
+      ],
+      "topic": "commerce",
+      "tags": [
+        "commerce",
+        "worked example",
+        "Checkout audit"
+      ],
+      "intent": "Separate a genuine checkout problem from missing measurement by following the same shoppers through a defined purchase sequence.",
+      "type": "guide",
+      "batch": "2026-12-15",
+      "source": "https://support.google.com/analytics/answer/12924131",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-checkout-drop-off-analysis.svg"
+    },
+    {
+      "id": "MM-000067",
+      "slug": "discount-campaign-break-even",
+      "url": "https://seo.majmeta.in/ad-guides/discount-campaign-break-even/",
+      "title": "How many extra orders must a discount generate?",
+      "aliases": [
+        "promotion profitability",
+        "discount ad budget"
+      ],
+      "topic": "commerce",
+      "tags": [
+        "commerce",
+        "worked example",
+        "Discount target"
+      ],
+      "intent": "Calculate the order volume needed to preserve contribution after a promotion reduces the amount earned on each sale.",
+      "type": "guide",
+      "batch": "2026-12-15",
+      "source": "https://support.google.com/analytics/answer/12924131",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-discount-campaign-break-even.svg"
+    },
+    {
+      "id": "MM-000068",
+      "slug": "retargeting-window-plan",
+      "url": "https://seo.majmeta.in/ad-guides/retargeting-window-plan/",
+      "title": "Choose a retargeting window by purchase delay",
+      "aliases": [
+        "remarketing duration",
+        "cart audience planning"
+      ],
+      "topic": "commerce",
+      "tags": [
+        "commerce",
+        "worked example"
+      ],
+      "intent": "Match follow-up advertising to the time customers take to decide. A frequent purchase and a considered purchase need different tests.",
+      "type": "guide",
+      "batch": "2026-12-15",
+      "source": "https://support.google.com/google-ads/answer/2497941"
+    },
+    {
+      "id": "MM-000069",
+      "slug": "cross-domain-booking-analytics",
+      "url": "https://seo.majmeta.in/ad-guides/cross-domain-booking-analytics/",
+      "title": "Keep booking attribution across two domains",
+      "aliases": [
+        "GA4 cross domain audit",
+        "booking engine tracking"
+      ],
+      "topic": "markets",
+      "tags": [
+        "markets",
+        "worked example"
+      ],
+      "intent": "Check whether customers moving from a marketing site to a separate booking engine retain a consistent measurement journey.",
+      "type": "guide",
+      "batch": "2026-12-15",
+      "source": "https://support.google.com/analytics/answer/10071811"
+    },
+    {
+      "id": "MM-000070",
+      "slug": "creator-shortlist-audit",
+      "url": "https://seo.majmeta.in/ad-guides/creator-shortlist-audit/",
+      "title": "Choose creators for an Indian brand campaign",
+      "aliases": [
+        "influencer marketing agency India",
+        "creator selection"
+      ],
+      "topic": "creative",
+      "tags": [
+        "creative",
+        "worked example"
+      ],
+      "intent": "Compare potential collaborators by audience relevance and production ability before using follower count as a selection rule.",
+      "type": "guide",
+      "batch": "2026-12-15",
+      "source": "https://about.fb.com/news/2024/02/creator-marketplace-for-brands-and-creators-to-collaborate-on-instagram/"
+    },
+    {
+      "id": "MM-000071",
+      "slug": "creator-campaign-revenue",
+      "url": "https://seo.majmeta.in/ad-guides/creator-campaign-revenue/",
+      "title": "Reconcile creator codes and campaign links",
+      "aliases": [
+        "influencer attribution",
+        "creator sales report"
+      ],
+      "topic": "creative",
+      "tags": [
+        "creative",
+        "worked example",
+        "Creator sales"
+      ],
+      "intent": "Avoid paying twice for the same attributed order when a campaign uses links, discount codes and platform reports.",
+      "type": "guide",
+      "batch": "2026-12-15",
+      "source": "https://support.google.com/analytics/answer/10596866",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-creator-campaign-revenue.svg"
+    },
+    {
+      "id": "MM-000072",
+      "slug": "youtube-retention-edit",
+      "url": "https://seo.majmeta.in/ad-guides/youtube-retention-edit/",
+      "title": "Use audience retention to brief a video editor",
+      "aliases": [
+        "YouTube video editing",
+        "retention drop analysis"
+      ],
+      "topic": "creative",
+      "tags": [
+        "creative",
+        "worked example"
+      ],
+      "intent": "Translate a viewing dip into a specific editing question by aligning the retention chart with the spoken script and visual changes.",
+      "type": "guide",
+      "batch": "2026-12-15",
+      "source": "https://support.google.com/youtube/answer/9314415"
+    },
+    {
+      "id": "MM-000073",
+      "slug": "brand-identity-delivery-list",
+      "url": "https://seo.majmeta.in/ad-guides/brand-identity-delivery-list/",
+      "title": "What files should a branding agency deliver?",
+      "aliases": [
+        "brand identity handover",
+        "logo design agency"
+      ],
+      "topic": "creative",
+      "tags": [
+        "creative",
+        "worked example"
+      ],
+      "intent": "Prepare a handover list that lets a print shop, website team and social editor reproduce the same identity without rebuilding artwork.",
+      "type": "guide",
+      "batch": "2026-12-15",
+      "source": "https://www.adobe.com/uk/creativecloud/business/teams/resources/how-to/brand-guide.html"
+    },
+    {
+      "id": "MM-000074",
+      "slug": "social-media-approval-calendar",
+      "url": "https://seo.majmeta.in/ad-guides/social-media-approval-calendar/",
+      "title": "Create a social media approval calendar",
+      "aliases": [
+        "social media management agency",
+        "content approvals"
+      ],
+      "topic": "creative",
+      "tags": [
+        "creative",
+        "worked example"
+      ],
+      "intent": "Set up a publishing handoff that lets regional teams check claims, dates and availability before a scheduled offer appears.",
+      "type": "guide",
+      "batch": "2026-12-15",
+      "source": "https://buffer.com/resources/social-media-calendar/"
+    },
+    {
+      "id": "MM-000075",
+      "slug": "brand-awareness-vs-lead-generation",
+      "url": "https://seo.majmeta.in/ad-guides/brand-awareness-vs-lead-generation/",
+      "title": "Choose awareness or lead generation for a launch",
+      "aliases": [
+        "campaign objective selection",
+        "brand awareness agency"
+      ],
+      "topic": "agency",
+      "tags": [
+        "agency",
+        "worked example"
+      ],
+      "intent": "Choose an advertising objective by identifying the earliest missing customer behaviour and the outcome your team can measure.",
+      "type": "guide",
+      "batch": "2026-12-15",
+      "source": "https://support.google.com/google-ads/answer/10197127"
+    },
+    {
+      "id": "MM-000076",
+      "slug": "media-agency-billing-reconciliation",
+      "url": "https://seo.majmeta.in/ad-guides/media-agency-billing-reconciliation/",
+      "title": "Reconcile an advertising agency invoice with spend",
+      "aliases": [
+        "media billing audit",
+        "ad account reconciliation"
+      ],
+      "topic": "agency",
+      "tags": [
+        "agency",
+        "worked example"
+      ],
+      "intent": "Compare platform delivery, billed amounts and agency charges in separate columns before questioning a difference in monthly totals.",
+      "type": "guide",
+      "batch": "2026-12-15",
+      "source": "https://support.google.com/google-ads/answer/1704427"
+    },
+    {
+      "id": "MM-000077",
+      "slug": "marketing-channel-attribution",
+      "url": "https://seo.majmeta.in/ad-guides/marketing-channel-attribution/",
+      "title": "Why two ad platforms claim the same order",
+      "aliases": [
+        "channel attribution audit",
+        "duplicate conversions"
+      ],
+      "topic": "agency",
+      "tags": [
+        "agency",
+        "worked example"
+      ],
+      "intent": "Explain the gap between platform reports and unique store orders by tracing the interactions behind a small set of purchases.",
+      "type": "guide",
+      "batch": "2026-12-15",
+      "source": "https://support.google.com/analytics/answer/10596866"
+    },
+    {
+      "id": "MM-000078",
+      "slug": "overseas-campaign-translation-review",
+      "url": "https://seo.majmeta.in/ad-guides/overseas-campaign-translation-review/",
+      "title": "Review translated ads before an overseas launch",
+      "aliases": [
+        "ad localisation agency",
+        "translation QA"
+      ],
+      "topic": "markets",
+      "tags": [
+        "markets",
+        "worked example"
+      ],
+      "intent": "Check that translated advertising preserves the offer, delivery promise and action across the entire buying journey.",
+      "type": "guide",
+      "batch": "2026-12-15",
+      "source": "https://developers.google.com/search/docs/specialty/international/localized-versions"
+    },
+    {
+      "id": "MM-000079",
+      "slug": "store-visit-ad-measurement",
+      "url": "https://seo.majmeta.in/ad-guides/store-visit-ad-measurement/",
+      "title": "Measure local advertising across physical stores",
+      "aliases": [
+        "offline retail ads",
+        "footfall campaign"
+      ],
+      "topic": "markets",
+      "tags": [
+        "markets",
+        "worked example"
+      ],
+      "intent": "Decide how each store will count visits before comparing local advertising with online purchases.",
+      "type": "guide",
+      "batch": "2026-12-15",
+      "source": "https://support.google.com/google-ads/answer/6100636"
+    },
+    {
+      "id": "MM-000080",
+      "slug": "android-app-links-check",
+      "url": "https://seo.majmeta.in/ad-guides/android-app-links-check/",
+      "title": "Test Android App Links before buying traffic",
+      "aliases": [
+        "Android deep links",
+        "app campaign routing"
+      ],
+      "topic": "development",
+      "tags": [
+        "development",
+        "worked example"
+      ],
+      "intent": "Make sure an Android customer reaches the advertised item whether the app is installed or the mobile browser handles the link.",
+      "type": "guide",
+      "batch": "2026-12-15",
+      "source": "https://developer.android.com/training/app-links/index.html"
+    },
+    {
+      "id": "MM-000081",
+      "slug": "ios-universal-link-handoff",
+      "url": "https://seo.majmeta.in/ad-guides/ios-universal-link-handoff/",
+      "title": "Plan iPhone Universal Links for shared content",
+      "aliases": [
+        "iOS universal links",
+        "website app handoff"
+      ],
+      "topic": "development",
+      "tags": [
+        "development",
+        "worked example"
+      ],
+      "intent": "Design the experience for someone receiving a shared link on an iPhone, including people who prefer the website or have no app installed.",
+      "type": "guide",
+      "batch": "2026-12-15",
+      "source": "https://developer.apple.com/documentation/xcode/allowing-apps-and-websites-to-link-to-your-content"
+    },
+    {
+      "id": "MM-000082",
+      "slug": "android-crash-priority",
+      "url": "https://seo.majmeta.in/ad-guides/android-crash-priority/",
+      "title": "Prioritise Android crashes after a release",
+      "aliases": [
+        "Android maintenance agency",
+        "app crash triage"
+      ],
+      "topic": "development",
+      "tags": [
+        "development",
+        "worked example",
+        "Android crashes"
+      ],
+      "intent": "Rank Android stability issues by affected users and interrupted tasks alongside the number of recorded crashes.",
+      "type": "guide",
+      "batch": "2026-12-15",
+      "source": "https://developer.android.com/topic/performance/vitals/crash",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-android-crash-priority.svg"
+    },
+    {
+      "id": "MM-000083",
+      "slug": "google-play-staged-update",
+      "url": "https://seo.majmeta.in/ad-guides/google-play-staged-update/",
+      "title": "Write a staged rollout plan for Google Play",
+      "aliases": [
+        "Android update rollout",
+        "Play release support"
+      ],
+      "topic": "development",
+      "tags": [
+        "development",
+        "worked example"
+      ],
+      "intent": "Agree when to continue or pause an Android update before extending it to more customers.",
+      "type": "guide",
+      "batch": "2026-12-15",
+      "source": "https://support.google.com/googleplay/android-developer/answer/6346149"
+    },
+    {
+      "id": "MM-000084",
+      "slug": "app-store-screenshot-experiment",
+      "url": "https://seo.majmeta.in/ad-guides/app-store-screenshot-experiment/",
+      "title": "Test iOS App Store screenshots against a user task",
+      "aliases": [
+        "App Store optimization agency",
+        "iOS screenshot testing"
+      ],
+      "topic": "development",
+      "tags": [
+        "development",
+        "worked example"
+      ],
+      "intent": "Decide what a prospective customer should understand from the first screenshot before commissioning a new set of store graphics.",
+      "type": "guide",
+      "batch": "2026-12-15",
+      "source": "https://developer.apple.com/app-store/product-page-optimization/"
+    },
+    {
+      "id": "MM-000085",
+      "slug": "multi-step-quote-form",
+      "url": "https://seo.majmeta.in/ad-guides/multi-step-quote-form/",
+      "title": "Design a multi-step quote form that saves progress",
+      "aliases": [
+        "custom quotation portal",
+        "form UX development"
+      ],
+      "topic": "development",
+      "tags": [
+        "development",
+        "worked example"
+      ],
+      "intent": "Split a complex enquiry into steps that match decisions the customer can make without gathering every document first.",
+      "type": "guide",
+      "batch": "2026-12-15",
+      "source": "https://www.w3.org/WAI/tutorials/forms/multi-page/"
+    },
+    {
+      "id": "MM-000086",
+      "slug": "website-speed-acceptance",
+      "url": "https://seo.majmeta.in/ad-guides/website-speed-acceptance/",
+      "title": "Set website speed acceptance criteria for a redesign",
+      "aliases": [
+        "Core Web Vitals agency",
+        "mobile speed review"
+      ],
+      "topic": "development",
+      "tags": [
+        "development",
+        "worked example"
+      ],
+      "intent": "Agree how a development team will measure loading, interaction and visual stability on real business pages before approving a redesign.",
+      "type": "guide",
+      "batch": "2026-12-15",
+      "source": "https://web.dev/articles/vitals"
+    },
+    {
+      "id": "MM-000087",
+      "slug": "form-error-message-audit",
+      "url": "https://seo.majmeta.in/ad-guides/form-error-message-audit/",
+      "title": "Audit enquiry form errors before launching ads",
+      "aliases": [
+        "form accessibility testing",
+        "lead submission errors"
+      ],
+      "topic": "development",
+      "tags": [
+        "development",
+        "worked example"
+      ],
+      "intent": "Test whether a buyer can identify and correct a mistake without abandoning a paid landing page.",
+      "type": "guide",
+      "batch": "2026-12-15",
+      "source": "https://www.w3.org/WAI/tutorials/forms/validation/"
+    },
+    {
+      "id": "MM-000088",
+      "slug": "customer-portal-data-migration",
+      "url": "https://seo.majmeta.in/ad-guides/customer-portal-data-migration/",
+      "title": "Plan a customer portal data migration rehearsal",
+      "aliases": [
+        "web app migration",
+        "legacy customer records"
+      ],
+      "topic": "development",
+      "tags": [
+        "development",
+        "worked example"
+      ],
+      "intent": "Agree how a replacement portal will preserve the meaning of old records before scheduling a live changeover.",
+      "type": "guide",
+      "batch": "2026-12-15",
+      "source": "https://docs.aws.amazon.com/dms/latest/userguide/CHAP_BestPractices.html"
+    },
+    {
+      "id": "MM-000089",
+      "slug": "app-retention-cohort-report",
+      "url": "https://seo.majmeta.in/ad-guides/app-retention-cohort-report/",
+      "title": "Compare app campaigns by seven-day retention",
+      "aliases": [
+        "mobile retention agency",
+        "app cohort analysis"
+      ],
+      "topic": "leads",
+      "tags": [
+        "leads",
+        "worked example",
+        "Day 7 retention"
+      ],
+      "intent": "Check whether people acquired through different campaigns return for a meaningful action after installation.",
+      "type": "guide",
+      "batch": "2026-12-15",
+      "source": "https://support.google.com/analytics/answer/9670133",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-app-retention-cohort-report.svg"
+    },
+    {
       "id": "MM-H001",
       "title": "Choosing and managing an ad agency",
       "slug": "agency",
@@ -867,11 +1837,11 @@
       "slug": "",
       "title": "Advertising and development guides for India and global markets",
       "url": "https://seo.majmeta.in/ad-guides/",
-      "intent": "Choose a business question to explore 36 practical guides and three calculators. All worked figures are illustrative, so you can substitute your own costs and outcomes.",
+      "intent": "Choose a business question to explore 86 practical guides and three calculators. All worked figures are illustrative, so you can substitute your own costs and outcomes.",
       "tags": [],
       "aliases": [],
       "type": "index"
     }
   ],
-  "images": 12
+  "images": 22
 }
