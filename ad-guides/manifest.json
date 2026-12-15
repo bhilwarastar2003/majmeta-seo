@@ -1,6 +1,10 @@
 {
-  "version": 1,
-  "count": 3,
+  "version": 2,
+  "count": 34,
+  "guides": 24,
+  "calculators": 3,
+  "topics": 6,
+  "indexes": 1,
   "pages": [
     {
       "id": "MM-000001",
@@ -12,7 +16,14 @@
         "video hook ratio"
       ],
       "batch": "sample-01",
-      "channel": "Instagram"
+      "channel": "Instagram",
+      "topic": "creative",
+      "tags": [
+        "creative",
+        "calculator"
+      ],
+      "intent": "Calculate Instagram Reels hook rate calculator",
+      "type": "calculator"
     },
     {
       "id": "MM-000002",
@@ -24,7 +35,14 @@
         "cost per qualified lead"
       ],
       "batch": "sample-01",
-      "channel": "Facebook"
+      "channel": "Facebook",
+      "topic": "leads",
+      "tags": [
+        "leads",
+        "calculator"
+      ],
+      "intent": "Calculate Facebook lead ads cost per qualified lead",
+      "type": "calculator"
     },
     {
       "id": "MM-000003",
@@ -36,7 +54,558 @@
         "maximum click cost"
       ],
       "batch": "sample-01",
-      "channel": "Google"
+      "channel": "Google",
+      "topic": "search",
+      "tags": [
+        "search",
+        "calculator"
+      ],
+      "intent": "Calculate Google Search ads maximum CPC calculator",
+      "type": "calculator"
+    },
+    {
+      "id": "MM-000004",
+      "slug": "compare-agency-fees-india",
+      "url": "https://seo.majmeta.in/ad-guides/compare-agency-fees-india/",
+      "title": "How to compare ad agency fees in India",
+      "aliases": [
+        "PPC retainer",
+        "percentage of ad spend"
+      ],
+      "topic": "agency",
+      "tags": [
+        "agency",
+        "worked example"
+      ],
+      "intent": "Put each proposal on one sheet with separate lines for media, management, creative work and reporting. Ask which line changes when spend rises.",
+      "type": "guide",
+      "batch": "library-01",
+      "source": "https://www.advora.media/agencies/agency-pricing-india-2026"
+    },
+    {
+      "id": "MM-000005",
+      "slug": "paid-media-brief",
+      "url": "https://seo.majmeta.in/ad-guides/paid-media-brief/",
+      "title": "Write a paid media brief an agency can quote",
+      "aliases": [
+        "agency RFP",
+        "media buying scope"
+      ],
+      "topic": "agency",
+      "tags": [
+        "agency",
+        "worked example"
+      ],
+      "intent": "Give bidders a business constraint, an outcome and a delivery list. That makes differences in strategy visible before you compare prices.",
+      "type": "guide",
+      "batch": "library-01",
+      "source": "https://ga.agency/en/services/digital-advertising/"
+    },
+    {
+      "id": "MM-000006",
+      "slug": "google-ads-agency-handover",
+      "url": "https://seo.majmeta.in/ad-guides/google-ads-agency-handover/",
+      "title": "Changing Google Ads agencies without losing account history",
+      "aliases": [
+        "agency transition",
+        "manager access checklist"
+      ],
+      "topic": "agency",
+      "tags": [
+        "agency",
+        "worked example"
+      ],
+      "intent": "Build a handover record around the existing customer ID. Record responsibility for billing, tracking and approvals before the outgoing team finishes.",
+      "type": "guide",
+      "batch": "library-01",
+      "source": "https://support.google.com/google-ads/answer/9977851?hl=en"
+    },
+    {
+      "id": "MM-000007",
+      "slug": "monthly-ad-report-review",
+      "url": "https://seo.majmeta.in/ad-guides/monthly-ad-report-review/",
+      "title": "How to run a monthly agency performance review",
+      "aliases": [
+        "agency reporting",
+        "paid media scorecard"
+      ],
+      "topic": "agency",
+      "tags": [
+        "agency",
+        "worked example"
+      ],
+      "intent": "Start the review with a single decision about next month’s spend. Ask for the change in outcomes, the evidence behind it and the cost of reversing course.",
+      "type": "guide",
+      "batch": "library-01",
+      "source": "https://support.google.com/google-ads/answer/3123169?hl=en"
+    },
+    {
+      "id": "MM-000008",
+      "slug": "search-terms-negative-keywords",
+      "url": "https://seo.majmeta.in/ad-guides/search-terms-negative-keywords/",
+      "title": "Turn a search terms report into a negative keyword list",
+      "aliases": [
+        "irrelevant clicks",
+        "negative keyword audit"
+      ],
+      "topic": "search",
+      "tags": [
+        "search",
+        "worked example"
+      ],
+      "intent": "Use the actual searches behind paid clicks to decide what to exclude. A costly query can still be useful if it points to a missing offer or page.",
+      "type": "guide",
+      "batch": "library-01",
+      "source": "https://support.google.com/google-ads/answer/13738234?hl=en"
+    },
+    {
+      "id": "MM-000009",
+      "slug": "keyword-planner-forecast",
+      "url": "https://seo.majmeta.in/ad-guides/keyword-planner-forecast/",
+      "title": "Build a search budget forecast with Keyword Planner",
+      "aliases": [
+        "PPC demand forecast",
+        "keyword estimates"
+      ],
+      "topic": "search",
+      "tags": [
+        "search",
+        "worked example"
+      ],
+      "intent": "Treat a forecast as a range of possible traffic. Translate clicks into orders using your own assumptions before promising a launch date or allocating stock.",
+      "type": "guide",
+      "batch": "library-01",
+      "source": "https://support.google.com/google-ads/answer/7337243?hl=en"
+    },
+    {
+      "id": "MM-000010",
+      "slug": "responsive-search-ad-copy",
+      "url": "https://seo.majmeta.in/ad-guides/responsive-search-ad-copy/",
+      "title": "Write responsive search ads that work in different combinations",
+      "aliases": [
+        "RSA headlines",
+        "search copy audit"
+      ],
+      "topic": "search",
+      "tags": [
+        "search",
+        "worked example"
+      ],
+      "intent": "Write independent headlines that still make sense when another line appears first. Each asset should contribute a product, a reason to choose it or a clear next step.",
+      "type": "guide",
+      "batch": "library-01",
+      "source": "https://support.google.com/google-ads/answer/7684791?hl=en"
+    },
+    {
+      "id": "MM-000011",
+      "slug": "search-landing-page-audit",
+      "url": "https://seo.majmeta.in/ad-guides/search-landing-page-audit/",
+      "title": "Audit the journey from a Google search to a landing page",
+      "aliases": [
+        "message match",
+        "landing page checklist"
+      ],
+      "topic": "search",
+      "tags": [
+        "search",
+        "worked example"
+      ],
+      "intent": "Follow one high-spend query through the ad, the first screen and the final form. Mark the first point where the visitor has to reinterpret the promise.",
+      "type": "guide",
+      "batch": "library-01",
+      "source": "https://support.google.com/google-ads/answer/6238826?hl=en"
+    },
+    {
+      "id": "MM-000012",
+      "slug": "whatsapp-ad-enquiry-routing",
+      "url": "https://seo.majmeta.in/ad-guides/whatsapp-ad-enquiry-routing/",
+      "title": "Route WhatsApp ad enquiries from chat to booking",
+      "aliases": [
+        "click to WhatsApp",
+        "chat qualification"
+      ],
+      "topic": "leads",
+      "tags": [
+        "leads",
+        "worked example"
+      ],
+      "intent": "Design the first conversation around a decision your team can act on. Define what counts as a booking before measuring the value of an incoming chat.",
+      "type": "guide",
+      "batch": "library-01",
+      "source": "https://www.facebook.com/business/learn/lessons/whatsapp-business-strategy-lesson"
+    },
+    {
+      "id": "MM-000013",
+      "slug": "linkedin-lead-form-design",
+      "url": "https://seo.majmeta.in/ad-guides/linkedin-lead-form-design/",
+      "title": "Design a LinkedIn lead form for B2B demos",
+      "aliases": [
+        "LinkedIn form fields",
+        "B2B qualification"
+      ],
+      "topic": "leads",
+      "tags": [
+        "leads",
+        "worked example"
+      ],
+      "intent": "Choose fields by asking what a sales representative will do differently with each answer. Leave discovery questions for the call when they do not affect routing.",
+      "type": "guide",
+      "batch": "library-01",
+      "source": "https://business.linkedin.com/advertise/ads/sponsored-content/lead-gen-ads/specs"
+    },
+    {
+      "id": "MM-000014",
+      "slug": "crm-lead-reconciliation",
+      "url": "https://seo.majmeta.in/ad-guides/crm-lead-reconciliation/",
+      "title": "Reconcile Meta leads with CRM records",
+      "aliases": [
+        "missing Meta leads",
+        "duplicate enquiries"
+      ],
+      "topic": "leads",
+      "tags": [
+        "leads",
+        "worked example"
+      ],
+      "intent": "When platform and sales totals differ, reconcile submission IDs before blaming the campaign. Count submissions, unique contacts and opportunities in separate columns.",
+      "type": "guide",
+      "batch": "library-01",
+      "source": "https://www.facebook.com/business/ads/ad-objectives/lead-generation/lead-ads-with-messaging"
+    },
+    {
+      "id": "MM-000015",
+      "slug": "sales-capacity-ad-budget",
+      "url": "https://seo.majmeta.in/ad-guides/sales-capacity-ad-budget/",
+      "title": "Set a lead campaign budget around sales capacity",
+      "aliases": [
+        "lead pacing",
+        "sales workload"
+      ],
+      "topic": "leads",
+      "tags": [
+        "leads",
+        "worked example"
+      ],
+      "intent": "Work out how many new leads your team can serve after existing follow-ups. Use that limit alongside cost per lead when planning a campaign.",
+      "type": "guide",
+      "batch": "library-01",
+      "source": "https://support.google.com/google-ads/answer/2375454?hl=en"
+    },
+    {
+      "id": "MM-000016",
+      "slug": "youtube-ad-storyboard",
+      "url": "https://seo.majmeta.in/ad-guides/youtube-ad-storyboard/",
+      "title": "Brief a YouTube ad from first frame to final action",
+      "aliases": [
+        "video storyboard",
+        "YouTube creative agency"
+      ],
+      "topic": "creative",
+      "tags": [
+        "creative",
+        "worked example"
+      ],
+      "intent": "Start with a single action the viewer should remember. Build a sequence that shows the problem and the product early enough to make that action meaningful.",
+      "type": "guide",
+      "batch": "library-01",
+      "source": "https://support.google.com/google-ads/answer/14783551?hl=en"
+    },
+    {
+      "id": "MM-000017",
+      "slug": "vertical-video-production",
+      "url": "https://seo.majmeta.in/ad-guides/vertical-video-production/",
+      "title": "Prepare a vertical video shoot for multiple markets",
+      "aliases": [
+        "short video production",
+        "TikTok creative brief"
+      ],
+      "topic": "creative",
+      "tags": [
+        "creative",
+        "worked example"
+      ],
+      "intent": "Plan footage that can be recut for different languages and platform layouts. Verify local platform availability before assigning media spend in any market.",
+      "type": "guide",
+      "batch": "library-01",
+      "source": "https://ads.tiktok.com/business/en/blog/creative-best-practices-top-performing-ads/"
+    },
+    {
+      "id": "MM-000018",
+      "slug": "creative-split-test",
+      "url": "https://seo.majmeta.in/ad-guides/creative-split-test/",
+      "title": "Plan an ad creative split test with a stopping rule",
+      "aliases": [
+        "ad experiment",
+        "A/B test plan"
+      ],
+      "topic": "creative",
+      "tags": [
+        "creative",
+        "worked example"
+      ],
+      "intent": "Write the decision you will make before any results arrive. Choose one creative difference and an outcome close enough to the sale to matter.",
+      "type": "guide",
+      "batch": "library-01",
+      "source": "https://support.google.com/google-ads/answer/10682377?hl=en"
+    },
+    {
+      "id": "MM-000019",
+      "slug": "creative-fatigue-diagnosis",
+      "url": "https://seo.majmeta.in/ad-guides/creative-fatigue-diagnosis/",
+      "title": "Is the ad wearing out or has the offer changed?",
+      "aliases": [
+        "creative fatigue",
+        "ad refresh timing"
+      ],
+      "topic": "creative",
+      "tags": [
+        "creative",
+        "worked example"
+      ],
+      "intent": "Investigate a response decline by separating exposure, attention and checkout behaviour. A rising average frequency alone cannot identify the cause.",
+      "type": "guide",
+      "batch": "library-01",
+      "source": "https://support.google.com/google-ads/answer/10682377?hl=en"
+    },
+    {
+      "id": "MM-000020",
+      "slug": "amazon-acos-margin",
+      "url": "https://seo.majmeta.in/ad-guides/amazon-acos-margin/",
+      "title": "Set an Amazon ACOS target from product margin",
+      "aliases": [
+        "break even ACOS",
+        "Amazon PPC profitability"
+      ],
+      "topic": "commerce",
+      "tags": [
+        "commerce",
+        "worked example"
+      ],
+      "intent": "Calculate how much of each sale remains for advertising after product and fulfilment costs. A single account target can hide losses on lower-margin products.",
+      "type": "guide",
+      "batch": "library-01",
+      "source": "https://advertising.amazon.com/library/guides/acos-advertising-cost-of-sales"
+    },
+    {
+      "id": "MM-000021",
+      "slug": "shopping-feed-price-mismatch",
+      "url": "https://seo.majmeta.in/ad-guides/shopping-feed-price-mismatch/",
+      "title": "Trace a Shopping feed price mismatch by variant",
+      "aliases": [
+        "Merchant Center availability",
+        "feed audit"
+      ],
+      "topic": "commerce",
+      "tags": [
+        "commerce",
+        "worked example"
+      ],
+      "intent": "Follow one affected item ID from the catalogue to checkout. A correct parent product price can conceal a different colour, pack size or regional offer.",
+      "type": "guide",
+      "batch": "library-01",
+      "source": "https://support.google.com/merchants/answer/7052112?hl=en"
+    },
+    {
+      "id": "MM-000022",
+      "slug": "amazon-search-term-harvest",
+      "url": "https://seo.majmeta.in/ad-guides/amazon-search-term-harvest/",
+      "title": "Review Amazon Sponsored Products search terms",
+      "aliases": [
+        "Amazon negative targets",
+        "shopping query report"
+      ],
+      "topic": "commerce",
+      "tags": [
+        "commerce",
+        "worked example"
+      ],
+      "intent": "Separate shopper queries worth testing directly from searches that consume budget on incompatible products. Judge relevance against the advertised item and its margin.",
+      "type": "guide",
+      "batch": "library-01",
+      "source": "https://advertising.amazon.com/help/G3HEFZYWZF84NPS9"
+    },
+    {
+      "id": "MM-000023",
+      "slug": "refund-adjusted-roas",
+      "url": "https://seo.majmeta.in/ad-guides/refund-adjusted-roas/",
+      "title": "Calculate ROAS after cancellations and refunds",
+      "aliases": [
+        "net ROAS",
+        "returned orders"
+      ],
+      "topic": "commerce",
+      "tags": [
+        "commerce",
+        "worked example"
+      ],
+      "intent": "Build an order-level view of recognised revenue before comparing ecommerce campaigns. Keep the original platform figure alongside the adjusted business figure.",
+      "type": "guide",
+      "batch": "library-01",
+      "source": "https://support.google.com/google-ads/answer/7197048?hl=en"
+    },
+    {
+      "id": "MM-000024",
+      "slug": "india-language-campaigns",
+      "url": "https://seo.majmeta.in/ad-guides/india-language-campaigns/",
+      "title": "Plan multilingual advertising across India",
+      "aliases": [
+        "Hindi English ads",
+        "regional language campaigns"
+      ],
+      "topic": "markets",
+      "tags": [
+        "markets",
+        "worked example"
+      ],
+      "intent": "Select a language route that the business can support from first click through sales follow-up. Geography alone cannot tell you which language a buyer prefers.",
+      "type": "guide",
+      "batch": "library-01",
+      "source": "https://support.google.com/google-ads/answer/6333734?hl=en"
+    },
+    {
+      "id": "MM-000025",
+      "slug": "international-location-targeting",
+      "url": "https://seo.majmeta.in/ad-guides/international-location-targeting/",
+      "title": "Separate local demand from overseas search interest",
+      "aliases": [
+        "Google Ads presence",
+        "international geo targeting"
+      ],
+      "topic": "markets",
+      "tags": [
+        "markets",
+        "worked example"
+      ],
+      "intent": "Decide whether the buyer must physically be in the delivery area. Someone researching a destination from abroad can be valuable for travel and irrelevant for an immediate repair.",
+      "type": "guide",
+      "batch": "library-01",
+      "source": "https://support.google.com/google-ads/answer/1722038?hl=en"
+    },
+    {
+      "id": "MM-000026",
+      "slug": "international-utm-naming",
+      "url": "https://seo.majmeta.in/ad-guides/international-utm-naming/",
+      "title": "Build a campaign naming system across countries",
+      "aliases": [
+        "UTM conventions",
+        "international analytics"
+      ],
+      "topic": "markets",
+      "tags": [
+        "markets",
+        "worked example"
+      ],
+      "intent": "Create a shared naming dictionary before regional teams start publishing links. Stable labels make it possible to compare markets without merging unrelated promotions.",
+      "type": "guide",
+      "batch": "library-01",
+      "source": "https://support.google.com/analytics/answer/10917952?hl=en"
+    },
+    {
+      "id": "MM-000027",
+      "slug": "multi-currency-media-report",
+      "url": "https://seo.majmeta.in/ad-guides/multi-currency-media-report/",
+      "title": "Compare advertising spend across currencies",
+      "aliases": [
+        "global media dashboard",
+        "FX reporting"
+      ],
+      "topic": "markets",
+      "tags": [
+        "markets",
+        "worked example"
+      ],
+      "intent": "Choose one reporting currency and keep the original amounts visible. Adding local revenue figures directly makes a larger nominal currency dominate the result.",
+      "type": "guide",
+      "batch": "library-01",
+      "source": "https://support.google.com/google-ads/answer/7197048?hl=en"
+    },
+    {
+      "id": "MM-H001",
+      "title": "Choosing and managing an ad agency",
+      "slug": "agency",
+      "url": "https://seo.majmeta.in/ad-guides/agency/",
+      "intent": "Comparing proposals? Start with the brief, then check fee structures. If a contract is already in place, use the review and handover checklists.",
+      "type": "topic",
+      "topic": "agency",
+      "tags": [
+        "agency"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "MM-H002",
+      "title": "Search advertising and landing pages",
+      "slug": "search",
+      "url": "https://seo.majmeta.in/ad-guides/search/",
+      "intent": "Before launch, forecast demand and calculate a click ceiling. For an active account, trace the search term through the ad and into the landing page.",
+      "type": "topic",
+      "topic": "search",
+      "tags": [
+        "search"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "MM-H003",
+      "title": "Lead generation and sales follow-up",
+      "slug": "leads",
+      "url": "https://seo.majmeta.in/ad-guides/leads/",
+      "intent": "If enquiries disappear, start with CRM reconciliation. If the team is overloaded, estimate capacity before changing the form or chat flow.",
+      "type": "topic",
+      "topic": "leads",
+      "tags": [
+        "leads"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "MM-H004",
+      "title": "Ad creative and video testing",
+      "slug": "creative",
+      "url": "https://seo.majmeta.in/ad-guides/creative/",
+      "intent": "Planning a shoot? Use the storyboard and production guides. For existing footage, compare openings, diagnose fatigue and design a controlled test.",
+      "type": "topic",
+      "topic": "creative",
+      "tags": [
+        "creative"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "MM-H005",
+      "title": "Ecommerce and marketplace advertising",
+      "slug": "commerce",
+      "url": "https://seo.majmeta.in/ad-guides/commerce/",
+      "intent": "For rejected listings, inspect the feed. For sales without margin, compare product economics, search terms and retained revenue after refunds.",
+      "type": "topic",
+      "topic": "commerce",
+      "tags": [
+        "commerce"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "MM-H006",
+      "title": "Advertising across India and international markets",
+      "slug": "markets",
+      "url": "https://seo.majmeta.in/ad-guides/markets/",
+      "intent": "Define where you can fulfil orders and which languages your team supports. Before comparing countries, align campaign names and currencies.",
+      "type": "topic",
+      "topic": "markets",
+      "tags": [
+        "markets"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "MM-INDEX",
+      "slug": "",
+      "title": "Advertising guides for India and global markets",
+      "url": "https://seo.majmeta.in/ad-guides/",
+      "intent": "Choose a business question to explore 24 practical guides and three calculators. All worked figures are illustrative, so you can substitute your own costs and outcomes.",
+      "tags": [],
+      "aliases": [],
+      "type": "index"
     }
   ]
 }
