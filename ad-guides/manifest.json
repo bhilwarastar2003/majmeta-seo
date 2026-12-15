@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "count": 3,
+  "pages": [
+    {
+      "id": "MM-000001",
+      "slug": "instagram-reels-hook-rate",
+      "title": "Instagram Reels hook rate calculator",
+      "url": "https://seo.majmeta.in/ad-guides/instagram-reels-hook-rate/",
+      "aliases": [
+        "three second view rate",
+        "video hook ratio"
+      ],
+      "batch": "sample-01",
+      "channel": "Instagram"
+    },
+    {
+      "id": "MM-000002",
+      "slug": "facebook-qualified-lead-cost",
+      "title": "Facebook lead ads cost per qualified lead",
+      "url": "https://seo.majmeta.in/ad-guides/facebook-qualified-lead-cost/",
+      "aliases": [
+        "CPQL",
+        "cost per qualified lead"
+      ],
+      "batch": "sample-01",
+      "channel": "Facebook"
+    },
+    {
+      "id": "MM-000003",
+      "slug": "google-search-max-cpc",
+      "title": "Google Search ads maximum CPC calculator",
+      "url": "https://seo.majmeta.in/ad-guides/google-search-max-cpc/",
+      "aliases": [
+        "max CPC",
+        "maximum click cost"
+      ],
+      "batch": "sample-01",
+      "channel": "Google"
+    }
+  ]
+}
