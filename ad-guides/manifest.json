@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "count": 160,
+  "count": 161,
   "guides": 136,
   "calculators": 3,
   "topics": 7,
@@ -2801,7 +2801,17 @@
       "tags": ["B2B lead attribution", "offline conversions", "CRM revenue"],
       "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-blog-b2b-lead-attribution-offline-conversions.svg",
       "source": "https://support.google.com/google-ads/answer/7012522?hl=en-GB"
+    },
+    {
+      "id": "MM-B013",
+      "slug": "app-store-optimization-web-to-app-discovery",
+      "title": "App Store Optimization and Web-to-App Discovery: A Practical Brief",
+      "url": "https://seo.majmeta.in/blogs/app-store-optimization-web-to-app-discovery/",
+      "topic": "blog",
+      "tags": ["ASO", "app discovery", "web-to-app"],
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-blog-app-store-optimization-web-to-app-discovery.svg",
+      "source": "https://support.google.com/googleplay/android-developer/answer/4448378?hl=en-0"
     }
   ],
-  "blogCount": 12
+  "blogCount": 13
 }
