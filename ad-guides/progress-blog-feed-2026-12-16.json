@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-16",
+  "article": "meta-product-feed-landing-page-consistency",
+  "baseline_records": 156,
+  "gap": "Existing blogs covered Meta creative testing and paid landing-page packages, while guides covered Shopping feed mismatch. No blog traced a Meta product-feed record through the landing page and final enquiry action.",
+  "observations": [
+    "Meta Product Feed reference documents country feeds, currency, availability and feed updates.",
+    "Indian and international agency pages visibly package feed optimisation with product/category pages and paid acquisition; this review adds an evidence-based handoff checklist."
+  ],
+  "sources": [
+    "https://developers.facebook.com/docs/graph-api/reference/product-feed/",
+    "https://developers.facebook.com/docs/facebook-business-extension/fbe/guides/catalog/",
+    "https://flyingstar.in/",
+    "https://www.sharprays.com/industries/ecommerce"
+  ],
+  "ranking_data_available": false
+}
