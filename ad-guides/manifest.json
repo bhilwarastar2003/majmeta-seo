@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "count": 104,
-  "guides": 86,
+  "count": 154,
+  "guides": 136,
   "calculators": 3,
   "topics": 7,
   "indexes": 1,
@@ -1841,9 +1841,809 @@
       "tags": [],
       "aliases": [],
       "type": "index"
+    },
+    {
+      "id": "MM-16-001",
+      "slug": "booked-call-google-ads-audit",
+      "title": "Booked Call Google Ads Audit",
+      "url": "https://seo.majmeta.in/ad-guides/booked-call-google-ads-audit/",
+      "topic": "ads",
+      "tags": [
+        "ads",
+        "Google Ads booked calls"
+      ],
+      "intent": "Practical google ads booked calls guidance for Indian and international teams. Define the buyer action, test the handoff and keep the evidence visible.",
+      "type": "guide",
+      "batch": "2026-12-16",
+      "source": "https://support.google.com/google-ads/answer/6095882",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-16-booked-call-google-ads-audit.svg"
+    },
+    {
+      "id": "MM-16-002",
+      "slug": "google-ads-landing-page-message-match",
+      "title": "Google Ads Landing Page Message Match",
+      "url": "https://seo.majmeta.in/ad-guides/google-ads-landing-page-message-match/",
+      "topic": "ads",
+      "tags": [
+        "ads",
+        "Google Ads booked calls"
+      ],
+      "intent": "Practical google ads booked calls guidance for Indian and international teams. Define the buyer action, test the handoff and keep the evidence visible.",
+      "type": "guide",
+      "batch": "2026-12-16",
+      "source": "https://support.google.com/google-ads/answer/6095882",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-16-google-ads-landing-page-message-match.svg"
+    },
+    {
+      "id": "MM-16-003",
+      "slug": "google-ads-location-service-area",
+      "title": "Google Ads Location Service Area",
+      "url": "https://seo.majmeta.in/ad-guides/google-ads-location-service-area/",
+      "topic": "ads",
+      "tags": [
+        "ads",
+        "Google Ads booked calls"
+      ],
+      "intent": "Practical google ads booked calls guidance for Indian and international teams. Define the buyer action, test the handoff and keep the evidence visible.",
+      "type": "guide",
+      "batch": "2026-12-16",
+      "source": "https://support.google.com/google-ads/answer/6095882",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-16-google-ads-location-service-area.svg"
+    },
+    {
+      "id": "MM-16-004",
+      "slug": "google-ads-negative-keyword-review",
+      "title": "Google Ads Negative Keyword Review",
+      "url": "https://seo.majmeta.in/ad-guides/google-ads-negative-keyword-review/",
+      "topic": "ads",
+      "tags": [
+        "ads",
+        "Google Ads booked calls"
+      ],
+      "intent": "Practical google ads booked calls guidance for Indian and international teams. Define the buyer action, test the handoff and keep the evidence visible.",
+      "type": "guide",
+      "batch": "2026-12-16",
+      "source": "https://support.google.com/google-ads/answer/6095882",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-16-google-ads-negative-keyword-review.svg"
+    },
+    {
+      "id": "MM-16-005",
+      "slug": "google-ads-call-routing-test",
+      "title": "Google Ads Call Routing Test",
+      "url": "https://seo.majmeta.in/ad-guides/google-ads-call-routing-test/",
+      "topic": "ads",
+      "tags": [
+        "ads",
+        "Google Ads booked calls"
+      ],
+      "intent": "Practical google ads booked calls guidance for Indian and international teams. Define the buyer action, test the handoff and keep the evidence visible.",
+      "type": "guide",
+      "batch": "2026-12-16",
+      "source": "https://support.google.com/google-ads/answer/6095882",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-16-google-ads-call-routing-test.svg"
+    },
+    {
+      "id": "MM-16-006",
+      "slug": "google-ads-lead-form-qualification",
+      "title": "Google Ads Lead Form Qualification",
+      "url": "https://seo.majmeta.in/ad-guides/google-ads-lead-form-qualification/",
+      "topic": "ads",
+      "tags": [
+        "ads",
+        "Google Ads booked calls"
+      ],
+      "intent": "Practical google ads booked calls guidance for Indian and international teams. Define the buyer action, test the handoff and keep the evidence visible.",
+      "type": "guide",
+      "batch": "2026-12-16",
+      "source": "https://support.google.com/google-ads/answer/6095882",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-16-google-ads-lead-form-qualification.svg"
+    },
+    {
+      "id": "MM-16-007",
+      "slug": "google-ads-offline-conversion-delay",
+      "title": "Google Ads Offline Conversion Delay",
+      "url": "https://seo.majmeta.in/ad-guides/google-ads-offline-conversion-delay/",
+      "topic": "ads",
+      "tags": [
+        "ads",
+        "Google Ads booked calls"
+      ],
+      "intent": "Practical google ads booked calls guidance for Indian and international teams. Define the buyer action, test the handoff and keep the evidence visible.",
+      "type": "guide",
+      "batch": "2026-12-16",
+      "source": "https://support.google.com/google-ads/answer/6095882",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-16-google-ads-offline-conversion-delay.svg"
+    },
+    {
+      "id": "MM-16-008",
+      "slug": "google-ads-brand-exclusion-check",
+      "title": "Google Ads Brand Exclusion Check",
+      "url": "https://seo.majmeta.in/ad-guides/google-ads-brand-exclusion-check/",
+      "topic": "ads",
+      "tags": [
+        "ads",
+        "Google Ads booked calls"
+      ],
+      "intent": "Practical google ads booked calls guidance for Indian and international teams. Define the buyer action, test the handoff and keep the evidence visible.",
+      "type": "guide",
+      "batch": "2026-12-16",
+      "source": "https://support.google.com/google-ads/answer/6095882",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-16-google-ads-brand-exclusion-check.svg"
+    },
+    {
+      "id": "MM-16-009",
+      "slug": "google-ads-search-budget-pacing",
+      "title": "Google Ads Search Budget Pacing",
+      "url": "https://seo.majmeta.in/ad-guides/google-ads-search-budget-pacing/",
+      "topic": "ads",
+      "tags": [
+        "ads",
+        "Google Ads booked calls"
+      ],
+      "intent": "Practical google ads booked calls guidance for Indian and international teams. Define the buyer action, test the handoff and keep the evidence visible.",
+      "type": "guide",
+      "batch": "2026-12-16",
+      "source": "https://support.google.com/google-ads/answer/6095882",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-16-google-ads-search-budget-pacing.svg"
+    },
+    {
+      "id": "MM-16-010",
+      "slug": "google-ads-auction-insights-review",
+      "title": "Google Ads Auction Insights Review",
+      "url": "https://seo.majmeta.in/ad-guides/google-ads-auction-insights-review/",
+      "topic": "ads",
+      "tags": [
+        "ads",
+        "Google Ads booked calls"
+      ],
+      "intent": "Practical google ads booked calls guidance for Indian and international teams. Define the buyer action, test the handoff and keep the evidence visible.",
+      "type": "guide",
+      "batch": "2026-12-16",
+      "source": "https://support.google.com/google-ads/answer/6095882",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-16-google-ads-auction-insights-review.svg"
+    },
+    {
+      "id": "MM-16-011",
+      "slug": "meta-lead-quality-feedback-loop",
+      "title": "Meta Lead Quality Feedback Loop",
+      "url": "https://seo.majmeta.in/ad-guides/meta-lead-quality-feedback-loop/",
+      "topic": "meta",
+      "tags": [
+        "meta",
+        "Meta Ads lead quality"
+      ],
+      "intent": "Practical meta ads lead quality guidance for Indian and international teams. Define the buyer action, test the handoff and keep the evidence visible.",
+      "type": "guide",
+      "batch": "2026-12-16",
+      "source": "https://www.facebook.com/business/ads/ad-objectives/lead-generation",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-16-meta-lead-quality-feedback-loop.svg"
+    },
+    {
+      "id": "MM-16-012",
+      "slug": "meta-click-to-whatsapp-first-reply",
+      "title": "Meta Click To Whatsapp First Reply",
+      "url": "https://seo.majmeta.in/ad-guides/meta-click-to-whatsapp-first-reply/",
+      "topic": "meta",
+      "tags": [
+        "meta",
+        "Meta Ads lead quality"
+      ],
+      "intent": "Practical meta ads lead quality guidance for Indian and international teams. Define the buyer action, test the handoff and keep the evidence visible.",
+      "type": "guide",
+      "batch": "2026-12-16",
+      "source": "https://www.facebook.com/business/ads/ad-objectives/lead-generation",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-16-meta-click-to-whatsapp-first-reply.svg"
+    },
+    {
+      "id": "MM-16-013",
+      "slug": "meta-catalogue-variant-check",
+      "title": "Meta Catalogue Variant Check",
+      "url": "https://seo.majmeta.in/ad-guides/meta-catalogue-variant-check/",
+      "topic": "meta",
+      "tags": [
+        "meta",
+        "Meta Ads lead quality"
+      ],
+      "intent": "Practical meta ads lead quality guidance for Indian and international teams. Define the buyer action, test the handoff and keep the evidence visible.",
+      "type": "guide",
+      "batch": "2026-12-16",
+      "source": "https://www.facebook.com/business/ads/ad-objectives/lead-generation",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-16-meta-catalogue-variant-check.svg"
+    },
+    {
+      "id": "MM-16-014",
+      "slug": "meta-conversion-api-dedup-audit",
+      "title": "Meta Conversion Api Dedup Audit",
+      "url": "https://seo.majmeta.in/ad-guides/meta-conversion-api-dedup-audit/",
+      "topic": "meta",
+      "tags": [
+        "meta",
+        "Meta Ads lead quality"
+      ],
+      "intent": "Practical meta ads lead quality guidance for Indian and international teams. Define the buyer action, test the handoff and keep the evidence visible.",
+      "type": "guide",
+      "batch": "2026-12-16",
+      "source": "https://www.facebook.com/business/ads/ad-objectives/lead-generation",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-16-meta-conversion-api-dedup-audit.svg"
+    },
+    {
+      "id": "MM-16-015",
+      "slug": "meta-creative-concept-ledger",
+      "title": "Meta Creative Concept Ledger",
+      "url": "https://seo.majmeta.in/ad-guides/meta-creative-concept-ledger/",
+      "topic": "meta",
+      "tags": [
+        "meta",
+        "Meta Ads lead quality"
+      ],
+      "intent": "Practical meta ads lead quality guidance for Indian and international teams. Define the buyer action, test the handoff and keep the evidence visible.",
+      "type": "guide",
+      "batch": "2026-12-16",
+      "source": "https://www.facebook.com/business/ads/ad-objectives/lead-generation",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-16-meta-creative-concept-ledger.svg"
+    },
+    {
+      "id": "MM-16-016",
+      "slug": "meta-retargeting-exclusion-plan",
+      "title": "Meta Retargeting Exclusion Plan",
+      "url": "https://seo.majmeta.in/ad-guides/meta-retargeting-exclusion-plan/",
+      "topic": "meta",
+      "tags": [
+        "meta",
+        "Meta Ads lead quality"
+      ],
+      "intent": "Practical meta ads lead quality guidance for Indian and international teams. Define the buyer action, test the handoff and keep the evidence visible.",
+      "type": "guide",
+      "batch": "2026-12-16",
+      "source": "https://www.facebook.com/business/ads/ad-objectives/lead-generation",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-16-meta-retargeting-exclusion-plan.svg"
+    },
+    {
+      "id": "MM-16-017",
+      "slug": "meta-lead-form-friction-test",
+      "title": "Meta Lead Form Friction Test",
+      "url": "https://seo.majmeta.in/ad-guides/meta-lead-form-friction-test/",
+      "topic": "meta",
+      "tags": [
+        "meta",
+        "Meta Ads lead quality"
+      ],
+      "intent": "Practical meta ads lead quality guidance for Indian and international teams. Define the buyer action, test the handoff and keep the evidence visible.",
+      "type": "guide",
+      "batch": "2026-12-16",
+      "source": "https://www.facebook.com/business/ads/ad-objectives/lead-generation",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-16-meta-lead-form-friction-test.svg"
+    },
+    {
+      "id": "MM-16-018",
+      "slug": "meta-whatsapp-catalogue-routing",
+      "title": "Meta Whatsapp Catalogue Routing",
+      "url": "https://seo.majmeta.in/ad-guides/meta-whatsapp-catalogue-routing/",
+      "topic": "meta",
+      "tags": [
+        "meta",
+        "Meta Ads lead quality"
+      ],
+      "intent": "Practical meta ads lead quality guidance for Indian and international teams. Define the buyer action, test the handoff and keep the evidence visible.",
+      "type": "guide",
+      "batch": "2026-12-16",
+      "source": "https://www.facebook.com/business/ads/ad-objectives/lead-generation",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-16-meta-whatsapp-catalogue-routing.svg"
+    },
+    {
+      "id": "MM-16-019",
+      "slug": "meta-local-lead-campaign",
+      "title": "Meta Local Lead Campaign",
+      "url": "https://seo.majmeta.in/ad-guides/meta-local-lead-campaign/",
+      "topic": "meta",
+      "tags": [
+        "meta",
+        "Meta Ads lead quality"
+      ],
+      "intent": "Practical meta ads lead quality guidance for Indian and international teams. Define the buyer action, test the handoff and keep the evidence visible.",
+      "type": "guide",
+      "batch": "2026-12-16",
+      "source": "https://www.facebook.com/business/ads/ad-objectives/lead-generation",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-16-meta-local-lead-campaign.svg"
+    },
+    {
+      "id": "MM-16-020",
+      "slug": "meta-festive-budget-pacing",
+      "title": "Meta Festive Budget Pacing",
+      "url": "https://seo.majmeta.in/ad-guides/meta-festive-budget-pacing/",
+      "topic": "meta",
+      "tags": [
+        "meta",
+        "Meta Ads lead quality"
+      ],
+      "intent": "Practical meta ads lead quality guidance for Indian and international teams. Define the buyer action, test the handoff and keep the evidence visible.",
+      "type": "guide",
+      "batch": "2026-12-16",
+      "source": "https://www.facebook.com/business/ads/ad-objectives/lead-generation",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-16-meta-festive-budget-pacing.svg"
+    },
+    {
+      "id": "MM-16-021",
+      "slug": "technical-seo-crawl-inventory",
+      "title": "Technical Seo Crawl Inventory",
+      "url": "https://seo.majmeta.in/ad-guides/technical-seo-crawl-inventory/",
+      "topic": "seo",
+      "tags": [
+        "seo",
+        "SEO and discovery"
+      ],
+      "intent": "Practical seo and discovery guidance for Indian and international teams. Define the buyer action, test the handoff and keep the evidence visible.",
+      "type": "guide",
+      "batch": "2026-12-16",
+      "source": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-16-technical-seo-crawl-inventory.svg"
+    },
+    {
+      "id": "MM-16-022",
+      "slug": "seo-title-description-rewrite-test",
+      "title": "Seo Title Description Rewrite Test",
+      "url": "https://seo.majmeta.in/ad-guides/seo-title-description-rewrite-test/",
+      "topic": "seo",
+      "tags": [
+        "seo",
+        "SEO and discovery"
+      ],
+      "intent": "Practical seo and discovery guidance for Indian and international teams. Define the buyer action, test the handoff and keep the evidence visible.",
+      "type": "guide",
+      "batch": "2026-12-16",
+      "source": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-16-seo-title-description-rewrite-test.svg"
+    },
+    {
+      "id": "MM-16-023",
+      "slug": "seo-internal-link-topic-map",
+      "title": "Seo Internal Link Topic Map",
+      "url": "https://seo.majmeta.in/ad-guides/seo-internal-link-topic-map/",
+      "topic": "seo",
+      "tags": [
+        "seo",
+        "SEO and discovery"
+      ],
+      "intent": "Practical seo and discovery guidance for Indian and international teams. Define the buyer action, test the handoff and keep the evidence visible.",
+      "type": "guide",
+      "batch": "2026-12-16",
+      "source": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-16-seo-internal-link-topic-map.svg"
+    },
+    {
+      "id": "MM-16-024",
+      "slug": "seo-canonical-parameter-audit",
+      "title": "Seo Canonical Parameter Audit",
+      "url": "https://seo.majmeta.in/ad-guides/seo-canonical-parameter-audit/",
+      "topic": "seo",
+      "tags": [
+        "seo",
+        "SEO and discovery"
+      ],
+      "intent": "Practical seo and discovery guidance for Indian and international teams. Define the buyer action, test the handoff and keep the evidence visible.",
+      "type": "guide",
+      "batch": "2026-12-16",
+      "source": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-16-seo-canonical-parameter-audit.svg"
+    },
+    {
+      "id": "MM-16-025",
+      "slug": "seo-hreflang-country-product",
+      "title": "Seo Hreflang Country Product",
+      "url": "https://seo.majmeta.in/ad-guides/seo-hreflang-country-product/",
+      "topic": "seo",
+      "tags": [
+        "seo",
+        "SEO and discovery"
+      ],
+      "intent": "Practical seo and discovery guidance for Indian and international teams. Define the buyer action, test the handoff and keep the evidence visible.",
+      "type": "guide",
+      "batch": "2026-12-16",
+      "source": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-16-seo-hreflang-country-product.svg"
+    },
+    {
+      "id": "MM-16-026",
+      "slug": "seo-product-variant-url-test",
+      "title": "Seo Product Variant Url Test",
+      "url": "https://seo.majmeta.in/ad-guides/seo-product-variant-url-test/",
+      "topic": "seo",
+      "tags": [
+        "seo",
+        "SEO and discovery"
+      ],
+      "intent": "Practical seo and discovery guidance for Indian and international teams. Define the buyer action, test the handoff and keep the evidence visible.",
+      "type": "guide",
+      "batch": "2026-12-16",
+      "source": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-16-seo-product-variant-url-test.svg"
+    },
+    {
+      "id": "MM-16-027",
+      "slug": "seo-image-sitemap-audit",
+      "title": "Seo Image Sitemap Audit",
+      "url": "https://seo.majmeta.in/ad-guides/seo-image-sitemap-audit/",
+      "topic": "seo",
+      "tags": [
+        "seo",
+        "SEO and discovery"
+      ],
+      "intent": "Practical seo and discovery guidance for Indian and international teams. Define the buyer action, test the handoff and keep the evidence visible.",
+      "type": "guide",
+      "batch": "2026-12-16",
+      "source": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-16-seo-image-sitemap-audit.svg"
+    },
+    {
+      "id": "MM-16-028",
+      "slug": "seo-video-watch-page",
+      "title": "Seo Video Watch Page",
+      "url": "https://seo.majmeta.in/ad-guides/seo-video-watch-page/",
+      "topic": "seo",
+      "tags": [
+        "seo",
+        "SEO and discovery"
+      ],
+      "intent": "Practical seo and discovery guidance for Indian and international teams. Define the buyer action, test the handoff and keep the evidence visible.",
+      "type": "guide",
+      "batch": "2026-12-16",
+      "source": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-16-seo-video-watch-page.svg"
+    },
+    {
+      "id": "MM-16-029",
+      "slug": "seo-local-service-area-pages",
+      "title": "Seo Local Service Area Pages",
+      "url": "https://seo.majmeta.in/ad-guides/seo-local-service-area-pages/",
+      "topic": "seo",
+      "tags": [
+        "seo",
+        "SEO and discovery"
+      ],
+      "intent": "Practical seo and discovery guidance for Indian and international teams. Define the buyer action, test the handoff and keep the evidence visible.",
+      "type": "guide",
+      "batch": "2026-12-16",
+      "source": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-16-seo-local-service-area-pages.svg"
+    },
+    {
+      "id": "MM-16-030",
+      "slug": "seo-ecommerce-pagination-review",
+      "title": "Seo Ecommerce Pagination Review",
+      "url": "https://seo.majmeta.in/ad-guides/seo-ecommerce-pagination-review/",
+      "topic": "seo",
+      "tags": [
+        "seo",
+        "SEO and discovery"
+      ],
+      "intent": "Practical seo and discovery guidance for Indian and international teams. Define the buyer action, test the handoff and keep the evidence visible.",
+      "type": "guide",
+      "batch": "2026-12-16",
+      "source": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-16-seo-ecommerce-pagination-review.svg"
+    },
+    {
+      "id": "MM-16-031",
+      "slug": "website-redesign-content-handoff",
+      "title": "Website Redesign Content Handoff",
+      "url": "https://seo.majmeta.in/ad-guides/website-redesign-content-handoff/",
+      "topic": "web",
+      "tags": [
+        "web",
+        "Websites and web apps"
+      ],
+      "intent": "Practical websites and web apps guidance for Indian and international teams. Define the buyer action, test the handoff and keep the evidence visible.",
+      "type": "guide",
+      "batch": "2026-12-16",
+      "source": "https://web.dev/articles/vitals",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-16-website-redesign-content-handoff.svg"
+    },
+    {
+      "id": "MM-16-032",
+      "slug": "website-contact-form-routing",
+      "title": "Website Contact Form Routing",
+      "url": "https://seo.majmeta.in/ad-guides/website-contact-form-routing/",
+      "topic": "web",
+      "tags": [
+        "web",
+        "Websites and web apps"
+      ],
+      "intent": "Practical websites and web apps guidance for Indian and international teams. Define the buyer action, test the handoff and keep the evidence visible.",
+      "type": "guide",
+      "batch": "2026-12-16",
+      "source": "https://web.dev/articles/vitals",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-16-website-contact-form-routing.svg"
+    },
+    {
+      "id": "MM-16-033",
+      "slug": "website-core-vitals-acceptance",
+      "title": "Website Core Vitals Acceptance",
+      "url": "https://seo.majmeta.in/ad-guides/website-core-vitals-acceptance/",
+      "topic": "web",
+      "tags": [
+        "web",
+        "Websites and web apps"
+      ],
+      "intent": "Practical websites and web apps guidance for Indian and international teams. Define the buyer action, test the handoff and keep the evidence visible.",
+      "type": "guide",
+      "batch": "2026-12-16",
+      "source": "https://web.dev/articles/vitals",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-16-website-core-vitals-acceptance.svg"
+    },
+    {
+      "id": "MM-16-034",
+      "slug": "website-multilingual-content-brief",
+      "title": "Website Multilingual Content Brief",
+      "url": "https://seo.majmeta.in/ad-guides/website-multilingual-content-brief/",
+      "topic": "web",
+      "tags": [
+        "web",
+        "Websites and web apps"
+      ],
+      "intent": "Practical websites and web apps guidance for Indian and international teams. Define the buyer action, test the handoff and keep the evidence visible.",
+      "type": "guide",
+      "batch": "2026-12-16",
+      "source": "https://web.dev/articles/vitals",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-16-website-multilingual-content-brief.svg"
+    },
+    {
+      "id": "MM-16-035",
+      "slug": "website-ecommerce-variant-qa",
+      "title": "Website Ecommerce Variant Qa",
+      "url": "https://seo.majmeta.in/ad-guides/website-ecommerce-variant-qa/",
+      "topic": "web",
+      "tags": [
+        "web",
+        "Websites and web apps"
+      ],
+      "intent": "Practical websites and web apps guidance for Indian and international teams. Define the buyer action, test the handoff and keep the evidence visible.",
+      "type": "guide",
+      "batch": "2026-12-16",
+      "source": "https://web.dev/articles/vitals",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-16-website-ecommerce-variant-qa.svg"
+    },
+    {
+      "id": "MM-16-036",
+      "slug": "webapp-role-permission-matrix",
+      "title": "Webapp Role Permission Matrix",
+      "url": "https://seo.majmeta.in/ad-guides/webapp-role-permission-matrix/",
+      "topic": "web",
+      "tags": [
+        "web",
+        "Websites and web apps"
+      ],
+      "intent": "Practical websites and web apps guidance for Indian and international teams. Define the buyer action, test the handoff and keep the evidence visible.",
+      "type": "guide",
+      "batch": "2026-12-16",
+      "source": "https://web.dev/articles/vitals",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-16-webapp-role-permission-matrix.svg"
+    },
+    {
+      "id": "MM-16-037",
+      "slug": "webapp-crm-integration-brief",
+      "title": "Webapp Crm Integration Brief",
+      "url": "https://seo.majmeta.in/ad-guides/webapp-crm-integration-brief/",
+      "topic": "web",
+      "tags": [
+        "web",
+        "Websites and web apps"
+      ],
+      "intent": "Practical websites and web apps guidance for Indian and international teams. Define the buyer action, test the handoff and keep the evidence visible.",
+      "type": "guide",
+      "batch": "2026-12-16",
+      "source": "https://web.dev/articles/vitals",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-16-webapp-crm-integration-brief.svg"
+    },
+    {
+      "id": "MM-16-038",
+      "slug": "webapp-data-migration-rehearsal",
+      "title": "Webapp Data Migration Rehearsal",
+      "url": "https://seo.majmeta.in/ad-guides/webapp-data-migration-rehearsal/",
+      "topic": "web",
+      "tags": [
+        "web",
+        "Websites and web apps"
+      ],
+      "intent": "Practical websites and web apps guidance for Indian and international teams. Define the buyer action, test the handoff and keep the evidence visible.",
+      "type": "guide",
+      "batch": "2026-12-16",
+      "source": "https://web.dev/articles/vitals",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-16-webapp-data-migration-rehearsal.svg"
+    },
+    {
+      "id": "MM-16-039",
+      "slug": "webapp-portal-notification-map",
+      "title": "Webapp Portal Notification Map",
+      "url": "https://seo.majmeta.in/ad-guides/webapp-portal-notification-map/",
+      "topic": "web",
+      "tags": [
+        "web",
+        "Websites and web apps"
+      ],
+      "intent": "Practical websites and web apps guidance for Indian and international teams. Define the buyer action, test the handoff and keep the evidence visible.",
+      "type": "guide",
+      "batch": "2026-12-16",
+      "source": "https://web.dev/articles/vitals",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-16-webapp-portal-notification-map.svg"
+    },
+    {
+      "id": "MM-16-040",
+      "slug": "webapp-quote-workflow",
+      "title": "Webapp Quote Workflow",
+      "url": "https://seo.majmeta.in/ad-guides/webapp-quote-workflow/",
+      "topic": "web",
+      "tags": [
+        "web",
+        "Websites and web apps"
+      ],
+      "intent": "Practical websites and web apps guidance for Indian and international teams. Define the buyer action, test the handoff and keep the evidence visible.",
+      "type": "guide",
+      "batch": "2026-12-16",
+      "source": "https://web.dev/articles/vitals",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-16-webapp-quote-workflow.svg"
+    },
+    {
+      "id": "MM-16-041",
+      "slug": "android-app-links-campaign",
+      "title": "Android App Links Campaign",
+      "url": "https://seo.majmeta.in/ad-guides/android-app-links-campaign/",
+      "topic": "apps",
+      "tags": [
+        "apps",
+        "Android, iOS and app growth"
+      ],
+      "intent": "Practical android, ios and app growth guidance for Indian and international teams. Define the buyer action, test the handoff and keep the evidence visible.",
+      "type": "guide",
+      "batch": "2026-12-16",
+      "source": "https://developer.android.com/docs/quality-guidelines/core-app-quality",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-16-android-app-links-campaign.svg"
+    },
+    {
+      "id": "MM-16-042",
+      "slug": "android-device-matrix-india",
+      "title": "Android Device Matrix India",
+      "url": "https://seo.majmeta.in/ad-guides/android-device-matrix-india/",
+      "topic": "apps",
+      "tags": [
+        "apps",
+        "Android, iOS and app growth"
+      ],
+      "intent": "Practical android, ios and app growth guidance for Indian and international teams. Define the buyer action, test the handoff and keep the evidence visible.",
+      "type": "guide",
+      "batch": "2026-12-16",
+      "source": "https://developer.android.com/docs/quality-guidelines/core-app-quality",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-16-android-device-matrix-india.svg"
+    },
+    {
+      "id": "MM-16-043",
+      "slug": "android-crash-release-gates",
+      "title": "Android Crash Release Gates",
+      "url": "https://seo.majmeta.in/ad-guides/android-crash-release-gates/",
+      "topic": "apps",
+      "tags": [
+        "apps",
+        "Android, iOS and app growth"
+      ],
+      "intent": "Practical android, ios and app growth guidance for Indian and international teams. Define the buyer action, test the handoff and keep the evidence visible.",
+      "type": "guide",
+      "batch": "2026-12-16",
+      "source": "https://developer.android.com/docs/quality-guidelines/core-app-quality",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-16-android-crash-release-gates.svg"
+    },
+    {
+      "id": "MM-16-044",
+      "slug": "android-play-staged-rollout",
+      "title": "Android Play Staged Rollout",
+      "url": "https://seo.majmeta.in/ad-guides/android-play-staged-rollout/",
+      "topic": "apps",
+      "tags": [
+        "apps",
+        "Android, iOS and app growth"
+      ],
+      "intent": "Practical android, ios and app growth guidance for Indian and international teams. Define the buyer action, test the handoff and keep the evidence visible.",
+      "type": "guide",
+      "batch": "2026-12-16",
+      "source": "https://developer.android.com/docs/quality-guidelines/core-app-quality",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-16-android-play-staged-rollout.svg"
+    },
+    {
+      "id": "MM-16-045",
+      "slug": "ios-universal-links-campaign",
+      "title": "Ios Universal Links Campaign",
+      "url": "https://seo.majmeta.in/ad-guides/ios-universal-links-campaign/",
+      "topic": "apps",
+      "tags": [
+        "apps",
+        "Android, iOS and app growth"
+      ],
+      "intent": "Practical android, ios and app growth guidance for Indian and international teams. Define the buyer action, test the handoff and keep the evidence visible.",
+      "type": "guide",
+      "batch": "2026-12-16",
+      "source": "https://developer.android.com/docs/quality-guidelines/core-app-quality",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-16-ios-universal-links-campaign.svg"
+    },
+    {
+      "id": "MM-16-046",
+      "slug": "ios-testflight-acceptance",
+      "title": "Ios Testflight Acceptance",
+      "url": "https://seo.majmeta.in/ad-guides/ios-testflight-acceptance/",
+      "topic": "apps",
+      "tags": [
+        "apps",
+        "Android, iOS and app growth"
+      ],
+      "intent": "Practical android, ios and app growth guidance for Indian and international teams. Define the buyer action, test the handoff and keep the evidence visible.",
+      "type": "guide",
+      "batch": "2026-12-16",
+      "source": "https://developer.android.com/docs/quality-guidelines/core-app-quality",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-16-ios-testflight-acceptance.svg"
+    },
+    {
+      "id": "MM-16-047",
+      "slug": "ios-store-screenshot-test",
+      "title": "Ios Store Screenshot Test",
+      "url": "https://seo.majmeta.in/ad-guides/ios-store-screenshot-test/",
+      "topic": "apps",
+      "tags": [
+        "apps",
+        "Android, iOS and app growth"
+      ],
+      "intent": "Practical android, ios and app growth guidance for Indian and international teams. Define the buyer action, test the handoff and keep the evidence visible.",
+      "type": "guide",
+      "batch": "2026-12-16",
+      "source": "https://developer.android.com/docs/quality-guidelines/core-app-quality",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-16-ios-store-screenshot-test.svg"
+    },
+    {
+      "id": "MM-16-048",
+      "slug": "app-install-to-first-value",
+      "title": "App Install To First Value",
+      "url": "https://seo.majmeta.in/ad-guides/app-install-to-first-value/",
+      "topic": "apps",
+      "tags": [
+        "apps",
+        "Android, iOS and app growth"
+      ],
+      "intent": "Practical android, ios and app growth guidance for Indian and international teams. Define the buyer action, test the handoff and keep the evidence visible.",
+      "type": "guide",
+      "batch": "2026-12-16",
+      "source": "https://developer.android.com/docs/quality-guidelines/core-app-quality",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-16-app-install-to-first-value.svg"
+    },
+    {
+      "id": "MM-16-049",
+      "slug": "app-retention-seven-day",
+      "title": "App Retention Seven Day",
+      "url": "https://seo.majmeta.in/ad-guides/app-retention-seven-day/",
+      "topic": "apps",
+      "tags": [
+        "apps",
+        "Android, iOS and app growth"
+      ],
+      "intent": "Practical android, ios and app growth guidance for Indian and international teams. Define the buyer action, test the handoff and keep the evidence visible.",
+      "type": "guide",
+      "batch": "2026-12-16",
+      "source": "https://developer.android.com/docs/quality-guidelines/core-app-quality",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-16-app-retention-seven-day.svg"
+    },
+    {
+      "id": "MM-16-050",
+      "slug": "app-store-privacy-acceptance",
+      "title": "App Store Privacy Acceptance",
+      "url": "https://seo.majmeta.in/ad-guides/app-store-privacy-acceptance/",
+      "topic": "apps",
+      "tags": [
+        "apps",
+        "Android, iOS and app growth"
+      ],
+      "intent": "Practical android, ios and app growth guidance for Indian and international teams. Define the buyer action, test the handoff and keep the evidence visible.",
+      "type": "guide",
+      "batch": "2026-12-16",
+      "source": "https://developer.android.com/docs/quality-guidelines/core-app-quality",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-16-app-store-privacy-acceptance.svg"
     }
   ],
-  "images": 22,
+  "images": 72,
   "blogs": [
     {
       "id": "MM-B001",
