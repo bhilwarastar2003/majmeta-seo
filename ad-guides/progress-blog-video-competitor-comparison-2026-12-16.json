@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-16",
+  "topic": "video SEO competitor comparison",
+  "status": "completed_no_publish",
+  "sources": [
+    "https://developers.google.cn/search/docs/appearance/structured-data/video?hl=en",
+    "https://support.google.com/google-ads/answer/2375497?tab=tab-marketing",
+    "https://amtools.in/blog/youtube-seo-india-2024.html",
+    "https://jktechhub.com/blog/youtube-seo-for-businesses-india"
+  ],
+  "observations": "Indian pages emphasize titles, thumbnails, retention and a website destination; official guidance adds VideoObject/Clip markup and campaign objectives. Existing MAJ Meta guides already cover each intent separately.",
+  "decision": "No new article; publishing would overlap existing video-demo, watch-page, storyboard, reach and retention guides.",
+  "search_console": "Read-only check showed SEO sitemap still 1 error, last checked 16 Dec, 159 discovered pages; no repeat submission. Performance 12-14 Dec remained 0 clicks and 16 impressions, updated 3.5 hours earlier.",
+  "main_site_changed": false
+}
+
