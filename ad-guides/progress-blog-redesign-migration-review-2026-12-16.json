@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-16",
+  "topic": "agency website redesign and migration safeguards",
+  "status": "reviewed_no_publish",
+  "sources": [
+    "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes",
+    "https://developers.google.com/search/docs/crawling-indexing/301-redirects",
+    "https://www.khod.io/resource-center/playbooks/website-migration-checklist",
+    "https://seofirmusa.com/guides/website-migration-checklist/"
+  ],
+  "observations": "Competitor and official checklists emphasize URL inventory, one-hop redirects, staging protection, metadata/canonical/schema parity, sitemap updates and post-launch monitoring.",
+  "decision": "Existing MAJ Meta pages already cover redirect maps, redesign content handoff, crawl inventory, canonical audits, multilingual launches and Core Web Vitals. No distinct article justified.",
+  "search_console": "Signed-in Search Console was unavailable in this cycle; no submissions or indexing requests were made.",
+  "main_site_changed": false
+}
+
