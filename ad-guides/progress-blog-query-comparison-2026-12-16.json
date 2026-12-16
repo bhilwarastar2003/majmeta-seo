@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-16",
+  "article": "search-console-ads-query-comparison",
+  "baseline_records": 157,
+  "gap": "Existing pages covered search terms, negative keywords and branded/non-branded reviews, but no blog gave an evidence-preserving workflow for comparing Search Console queries with Google Ads search terms.",
+  "observations": [
+    "Search Console reports organic queries, pages, clicks and impressions.",
+    "Google Ads search terms reports queries that triggered ads and paid performance; the sources should be aligned by date and market but not merged as identical metrics."
+  ],
+  "sources": [
+    "https://support.google.com/webmasters/answer/10268906",
+    "https://support.google.com/google-ads/answer/2472708?hl=en-en",
+    "https://support.google.com/webmasters/answer/17010961"
+  ],
+  "ranking_data_available": false
+}
