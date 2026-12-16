@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "count": 155,
+  "count": 156,
   "guides": 136,
   "calculators": 3,
   "topics": 7,
@@ -2739,7 +2739,21 @@
       ],
       "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-blog-paid-ads-landing-page-package-review.svg",
       "source": "https://support.google.com/google-ads/answer/6238826"
+    },
+    {
+      "id": "MM-B008",
+      "slug": "faceted-navigation-agency-review",
+      "title": "How to Review an Ecommerce Agency’s Faceted Navigation Plan",
+      "url": "https://seo.majmeta.in/blogs/faceted-navigation-agency-review/",
+      "topic": "blog",
+      "tags": [
+        "faceted navigation",
+        "ecommerce SEO",
+        "agency review"
+      ],
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-blog-faceted-navigation-agency-review.svg",
+      "source": "https://developers.google.com/search/docs/specialty/ecommerce/pagination-and-incremental-page-loading"
     }
   ],
-  "blogCount": 7
+  "blogCount": 8
 }

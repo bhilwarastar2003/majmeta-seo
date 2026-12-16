@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-16",
+  "article": "faceted-navigation-agency-review",
+  "baseline_urls": 155,
+  "gap": "No existing blog focused on faceted filter URL governance. Existing guides cover variants and pagination separately.",
+  "observations": [
+    "Google documents pagination and unwanted filter URL control.",
+    "Indian ecommerce agency pages visibly emphasize faceted navigation, canonical control and crawlable categories."
+  ],
+  "sources": [
+    "https://developers.google.com/search/docs/specialty/ecommerce/pagination-and-incremental-page-loading",
+    "https://gradienteye.com/ecommerce-seo-services/",
+    "https://onecity.co.in/ecommerce-seo-services-india"
+  ],
+  "ranking_data_available": false
+}
