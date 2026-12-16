@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-16",
+  "topic": "JavaScript rendering of service sites",
+  "status": "reviewed_skip",
+  "sources": [
+    {"url": "https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics", "observation": "Google documents crawling, rendering, blocked resources and recommends server-side or pre-rendering where appropriate."},
+    {"url": "https://www.onlyconversion.com/services/seo/technical-seo/", "observation": "Indian agency service page groups crawlability, indexing, rendering, structured data and Core Web Vitals."},
+    {"url": "https://www.latevaweb.com/en/seo-guide-for-javascript-websites", "observation": "International guide compares rendering approaches and warns that non-Google crawlers may render less reliably."}
+  ],
+  "decision": "Skip publication: existing library already contains technical crawl, title, canonical and service-site acceptance guides, and the local service-business article was just published. Avoid churn and near-duplicate intent.",
+  "search_volume_or_rank_claims": false,
+  "main_site_changed": false
+}
+
