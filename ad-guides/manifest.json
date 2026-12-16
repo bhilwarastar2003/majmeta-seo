@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "count": 159,
+  "count": 160,
   "guides": 136,
   "calculators": 3,
   "topics": 7,
@@ -2791,7 +2791,17 @@
       "tags": ["local SEO", "service businesses", "Google Business Profile"],
       "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-blog-local-seo-service-business-checklist.svg",
       "source": "https://services.google.com/fh/files/helpcenter/1_services_gbp_best_practices_playbook_2026.pdf"
+    },
+    {
+      "id": "MM-B012",
+      "slug": "b2b-lead-attribution-offline-conversions",
+      "title": "B2B Lead Attribution: From Google Ads Click to Closed-Won Revenue",
+      "url": "https://seo.majmeta.in/blogs/b2b-lead-attribution-offline-conversions/",
+      "topic": "blog",
+      "tags": ["B2B lead attribution", "offline conversions", "CRM revenue"],
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-blog-b2b-lead-attribution-offline-conversions.svg",
+      "source": "https://support.google.com/google-ads/answer/7012522?hl=en-GB"
     }
   ],
-  "blogCount": 11
+  "blogCount": 12
 }
