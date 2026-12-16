@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "count": 158,
+  "count": 159,
   "guides": 136,
   "calculators": 3,
   "topics": 7,
@@ -2781,7 +2781,17 @@
       ],
       "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-blog-search-console-ads-query-comparison.svg",
       "source": "https://support.google.com/webmasters/answer/10268906"
+    },
+    {
+      "id": "MM-B011",
+      "slug": "local-seo-service-business-checklist",
+      "title": "Local SEO for Service Businesses: A Lead-Ready Checklist",
+      "url": "https://seo.majmeta.in/blogs/local-seo-service-business-checklist/",
+      "topic": "blog",
+      "tags": ["local SEO", "service businesses", "Google Business Profile"],
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-blog-local-seo-service-business-checklist.svg",
+      "source": "https://services.google.com/fh/files/helpcenter/1_services_gbp_best_practices_playbook_2026.pdf"
     }
   ],
-  "blogCount": 10
+  "blogCount": 11
 }
