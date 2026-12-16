@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "count": 154,
+  "count": 155,
   "guides": 136,
   "calculators": 3,
   "topics": 7,
@@ -2725,7 +2725,21 @@
       ],
       "image": "https://seo.majmeta.in/blogs/images/maj-meta-blog-review-response-workflow.svg",
       "source": "https://support.google.com/business/answer/3474050"
+    },
+    {
+      "id": "MM-B007",
+      "slug": "paid-ads-landing-page-package-review",
+      "title": "What to Compare in an Ads Landing Page Package",
+      "url": "https://seo.majmeta.in/blogs/paid-ads-landing-page-package-review/",
+      "topic": "blog",
+      "tags": [
+        "landing pages",
+        "paid advertising",
+        "agency review"
+      ],
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-blog-paid-ads-landing-page-package-review.svg",
+      "source": "https://support.google.com/google-ads/answer/6238826"
     }
   ],
-  "blogCount": 6
+  "blogCount": 7
 }
