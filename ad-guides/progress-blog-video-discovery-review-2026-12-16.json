@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-16",
+  "topic": "video SEO and video campaign discovery",
+  "status": "reviewed_no_new_article",
+  "sources": [
+    "https://developers.google.cn/search/docs/appearance/structured-data/video?hl=en",
+    "https://support.google.com/google-ads/answer/2375497?tab=tab-marketing",
+    "https://www.youtube.com/watch?v=MeDKdzQbKbo",
+    "https://services.google.com/fh/files/misc/youtube_google_abcd_reference_guide_en.pdf"
+  ],
+  "observations": "Official and competitor guidance emphasizes VideoObject/clip markup, accurate titles and thumbnails, retention-aware creative, and campaign-objective alignment.",
+  "decision": "Existing library already covers YouTube storyboard, vertical production, searchable video pages, video watch pages, reach budgeting, retention editing and creative testing. No distinct article justified.",
+  "main_site_changed": false
+}
+
