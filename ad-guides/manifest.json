@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "count": 156,
+  "count": 157,
   "guides": 136,
   "calculators": 3,
   "topics": 7,
@@ -2753,7 +2753,21 @@
       ],
       "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-blog-faceted-navigation-agency-review.svg",
       "source": "https://developers.google.com/search/docs/specialty/ecommerce/pagination-and-incremental-page-loading"
+    },
+    {
+      "id": "MM-B009",
+      "slug": "meta-product-feed-landing-page-consistency",
+      "title": "How to Review Meta Product Feeds Against Landing Pages",
+      "url": "https://seo.majmeta.in/blogs/meta-product-feed-landing-page-consistency/",
+      "topic": "blog",
+      "tags": [
+        "Meta Ads",
+        "product feed",
+        "landing page consistency"
+      ],
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-blog-meta-product-feed-landing-page-consistency.svg",
+      "source": "https://developers.facebook.com/docs/graph-api/reference/product-feed/"
     }
   ],
-  "blogCount": 8
+  "blogCount": 9
 }
