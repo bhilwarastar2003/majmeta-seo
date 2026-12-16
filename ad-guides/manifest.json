@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "count": 157,
+  "count": 158,
   "guides": 136,
   "calculators": 3,
   "topics": 7,
@@ -2767,7 +2767,21 @@
       ],
       "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-blog-meta-product-feed-landing-page-consistency.svg",
       "source": "https://developers.facebook.com/docs/graph-api/reference/product-feed/"
+    },
+    {
+      "id": "MM-B010",
+      "slug": "search-console-ads-query-comparison",
+      "title": "How to Compare Search Console Queries with Google Ads Search Terms",
+      "url": "https://seo.majmeta.in/blogs/search-console-ads-query-comparison/",
+      "topic": "blog",
+      "tags": [
+        "Search Console",
+        "Google Ads",
+        "query comparison"
+      ],
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-blog-search-console-ads-query-comparison.svg",
+      "source": "https://support.google.com/webmasters/answer/10268906"
     }
   ],
-  "blogCount": 9
+  "blogCount": 10
 }
