@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-18",
+  "baseline_commit": "93f82b3",
+  "baseline_manifest_count": 219,
+  "published_today_before_reconciliation": 1,
+  "combined_daily_target": 50,
+  "additional_guides_published": 0,
+  "status": "paused-for-quality",
+  "reason": "The distinct, researched payment-gateway attribution article was already published today. No additional non-duplicate guide brief with verified sources and a genuinely different buyer intent was prepared in this run; avoid filler or mass generation.",
+  "main_site_changed": false,
+  "dns_changed": false,
+  "search_console": "Unavailable; no submissions made."
+}
