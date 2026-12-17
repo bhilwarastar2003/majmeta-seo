@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-17",
+  "status": "skipped_publish",
+  "rotation": "seasonal business and recurring sale URLs",
+  "observations": [
+    "Public guidance consistently recommends a stable evergreen URL for recurring seasonal promotions, refreshed before each peak and supported by internal links.",
+    "Existing MAJ Meta coverage includes search-seasonal-offer-brief, meta-festive-budget-pacing, discount-campaign-break-even and offline-sales-import-brief.",
+    "A new recurring-sale URL article would overlap the current seasonal offer and campaign planning intent."
+  ],
+  "sources": [
+    "https://searchengineland.com/guide/seo-seasonality",
+    "https://www.performetic.com/en/blog/seasonal-sale-landing-page-seo",
+    "https://www.faisaltusher.com/seo/ecommerce/seasonal-sale-pages",
+    "https://itconsultingmanagement.com/guides/seasonal-promotions-on-your-website"
+  ],
+  "query_notes": "Seasonal SEO, evergreen sale URL and recurring promotion URL are inferred from observed guidance; no rankings or search volumes claimed.",
+  "search_console": "No signed-in Search Console tab or in-app browser provider was available; no submissions or indexing requests made.",
+  "main_site_changed": false,
+  "dns_changed": false
+}
