@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "count": 218,
+  "count": 219,
   "guides": 136,
   "calculators": 3,
   "topics": 7,
@@ -3487,6 +3487,20 @@
       ],
       "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-blog-ga4-whatsapp-clicks-to-conversations.svg",
       "source": "https://support.google.com/analytics/answer/9216061?hl=en"
+    },
+    {
+      "id": "MM-B019",
+      "slug": "ga4-payment-gateway-referrals",
+      "title": "GA4 Payment Gateway Referrals and Lost Purchases",
+      "url": "https://seo.majmeta.in/blogs/ga4-payment-gateway-referrals/",
+      "topic": "blog",
+      "tags": [
+        "GA4",
+        "ecommerce",
+        "payment gateway"
+      ],
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-blog-ga4-payment-gateway-referrals.svg",
+      "source": "https://support.google.com/analytics/answer/10327750?hl=en"
     }
   ],
   "images": 72,
@@ -3727,5 +3741,5 @@
       "source": "https://support.google.com/google-ads/answer/11182074?hl=en"
     }
   ],
-  "blogCount": 18
+  "blogCount": 19
 }

@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-18",
+  "stable_id": "MM-B019",
+  "slug": "ga4-payment-gateway-referrals",
+  "reason": "No existing article covered payment-gateway referrals versus missing ecommerce purchase events with a controlled test-order workflow.",
+  "sources": ["https://support.google.com/analytics/answer/10327750?hl=en", "https://thinkdigitalmarketing.in/blog/razorpay-showing-as-referral-in-ga4-how-to-fix-it/"],
+  "privacy": "No customer details, payment tokens or transaction IDs are placed in public URLs.",
+  "published": ["https://seo.majmeta.in/blogs/ga4-payment-gateway-referrals/", "https://seo.majmeta.in/ad-guides/images/maj-meta-blog-ga4-payment-gateway-referrals.svg"],
+  "main_site_changed": false,
+  "dns_changed": false,
+  "search_console": "Unavailable; no submissions made.",
+  "directory_check": "No verified agency-owned TechBehemoths profile found; no signup or submission made."
+}
