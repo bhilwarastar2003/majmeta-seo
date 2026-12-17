@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "count": 215,
+  "count": 216,
   "guides": 136,
   "calculators": 3,
   "topics": 7,
@@ -3683,7 +3683,21 @@
       ],
       "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-blog-b2b-saas-free-trial-google-ads.svg",
       "source": "https://support.google.com/google-ads/answer/7012522?hl=en"
+    },
+    {
+      "id": "MM-B016",
+      "slug": "pdf-vs-html-seo-resource",
+      "title": "PDF or HTML for an SEO Resource? A Practical Publishing Decision",
+      "url": "https://seo.majmeta.in/blogs/pdf-vs-html-seo-resource/",
+      "topic": "blog",
+      "tags": [
+        "PDF SEO",
+        "HTML SEO",
+        "resource architecture"
+      ],
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-blog-pdf-vs-html-seo-resource.svg",
+      "source": "https://developers.google.com/search/blog/2011/09/pdfs-in-google-search-results?hl=en"
     }
   ],
-  "blogCount": 15
+  "blogCount": 16
 }
