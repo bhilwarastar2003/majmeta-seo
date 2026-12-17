@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "count": 213,
+  "count": 214,
   "guides": 136,
   "calculators": 3,
   "topics": 7,
@@ -3655,7 +3655,21 @@
       ],
       "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-blog-app-store-optimization-web-to-app-discovery.svg",
       "source": "https://support.google.com/googleplay/android-developer/answer/4448378?hl=en-0"
+    },
+    {
+      "id": "MM-B014",
+      "slug": "temporary-out-of-stock-seo-shopping-ads",
+      "title": "How to Handle Temporary Out-of-Stock Products in SEO and Shopping Ads",
+      "url": "https://seo.majmeta.in/blogs/temporary-out-of-stock-seo-shopping-ads/",
+      "topic": "blog",
+      "tags": [
+        "out of stock",
+        "Google Merchant Center",
+        "Meta catalogue"
+      ],
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-blog-temporary-out-of-stock-seo-shopping-ads.svg",
+      "source": "https://support.google.com/merchants/answer/6324448?gl=US&hl=en"
     }
   ],
-  "blogCount": 13
+  "blogCount": 14
 }
