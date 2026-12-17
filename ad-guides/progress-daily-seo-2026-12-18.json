@@ -1,12 +1,12 @@
 {
   "date": "2026-12-18",
-  "baseline_commit": "1adbf2d",
-  "baseline_manifest_count": 222,
-  "published_today_before_reconciliation": 4,
+  "baseline_commit": "246bf16",
+  "baseline_manifest_count": 223,
+  "published_today_before_reconciliation": 5,
   "combined_daily_target": 50,
-  "additional_guides_published": 3,
+  "additional_guides_published": 4,
   "status": "in-progress",
-  "reason": "Four distinct pages are live today: one payment-gateway measurement blog, one account-deletion guide, one Android pending-purchase guide and one keyboard-only checkout guide. Three of these are guides; further publication remains quality-gated.",
+  "reason": "Five distinct pages are live today: one payment-gateway measurement blog and four guides covering account deletion, pending purchases, keyboard checkout accessibility, and seasonality versus data exclusions.",
   "main_site_changed": false,
   "dns_changed": false,
   "search_console": "Unavailable; no submissions made."

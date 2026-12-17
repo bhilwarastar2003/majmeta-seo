@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "count": 222,
-  "guides": 139,
+  "count": 223,
+  "guides": 140,
   "calculators": 3,
   "topics": 7,
   "indexes": 1,
@@ -3550,6 +3550,22 @@
       "type": "guide",
       "batch": "daily-2026-12-18",
       "source": "https://www.w3.org/WAI/WCAG21/Understanding/keyboard.html"
+    },
+    {
+      "id": "MM-00223",
+      "slug": "google-ads-seasonality-vs-data-exclusion",
+      "title": "Seasonality Adjustment, Data Exclusion or Neither?",
+      "url": "https://seo.majmeta.in/ad-guides/google-ads-seasonality-vs-data-exclusion/",
+      "topic": "Google Ads",
+      "tags": [
+        "seasonality",
+        "data exclusion",
+        "measurement"
+      ],
+      "intent": "Choose the correct intervention for sale spikes or tracking outages",
+      "type": "guide",
+      "batch": "daily-2026-12-18",
+      "source": "https://support.google.com/google-ads/answer/10369906?hl=en"
     }
   ],
   "images": 72,
