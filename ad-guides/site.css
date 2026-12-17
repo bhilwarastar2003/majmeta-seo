@@ -113,6 +113,13 @@ main[id^="MM-"] > ul a {
 }
 main[id^="MM-"] > ul a:is(:hover,:focus-visible) {background:var(--guide-tint)}
 main[id^="MM-"] p a:not(.btn)::after {content:"\f144";font:normal .85em bootstrap-icons;margin-left:.35em}
+/* Keep the reference mobile menu control visible even when an icon font is unavailable. */
+@media(max-width:991px){
+  .navbar-toggler{display:block!important;min-width:48px;min-height:48px;color:#163d6d!important;position:relative}
+  .navbar-toggler .logo-icon{display:none}
+  .navbar-toggler::before{content:"☰";font:700 2rem/1 Arial,sans-serif}
+  .navbar-toggler[aria-expanded="true"]::before{content:"×"}
+}
 @media(max-width:600px) {
   main[id^="MM-"] nav[aria-label="breadcrumb"] {padding:8px 12px;gap:0}
   main[id^="MM-"] nav[aria-label="breadcrumb"] > a {width:100%;min-height:38px}
