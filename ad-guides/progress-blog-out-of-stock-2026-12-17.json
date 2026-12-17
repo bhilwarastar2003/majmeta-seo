@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-17",
+  "status": "published",
+  "record_id": "MM-B014",
+  "slug": "temporary-out-of-stock-seo-shopping-ads",
+  "gap": "Focused workflow for distinguishing temporary stockouts, backorders and discontinued products across SEO pages, Google Merchant Center and Meta catalogues.",
+  "sources": [
+    "https://support.google.com/merchants/answer/6324448?gl=US&hl=en",
+    "https://jv-id.facebook.com/business/tools/shops/catalog-data",
+    "https://www.shopify.com/in/blog/out-of-stock-products"
+  ],
+  "published_urls": [
+    "https://seo.majmeta.in/blogs/temporary-out-of-stock-seo-shopping-ads/",
+    "https://seo.majmeta.in/ad-guides/images/maj-meta-blog-temporary-out-of-stock-seo-shopping-ads.svg"
+  ],
+  "research_notes": "Public competitor and platform review observed stock-state guidance, feed/catalogue synchronisation and replacement or redirect handling. Search terms are inferred from observed headings and buyer intent, not measured volume.",
+  "checks": ["static HTML", "canonical and OG metadata", "original accessible SVG alt/title", "blog index", "all-pages directory", "image sitemap"],
+  "main_site_changed": false,
+  "dns_changed": false,
+  "search_console": "Read-only check unavailable in this execution; no submissions or indexing requests made."
+}
