@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-18",
+  "published": [
+    "https://seo.majmeta.in/ad-guides/android-pending-purchase-fulfilment/",
+    "https://seo.majmeta.in/ad-guides/keyboard-only-checkout-accessibility-test/"
+  ],
+  "sources": ["https://developer.android.com/google/play/billing/integrate", "https://www.w3.org/WAI/WCAG21/Understanding/keyboard.html"],
+  "combined_daily_pages": 4,
+  "main_site_changed": false,
+  "dns_changed": false
+}
