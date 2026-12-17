@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-17",
+  "status": "blocked_pending_owner_verification",
+  "business": "MAJ Meta",
+  "official_site": "https://majmeta.in/",
+  "options": [
+    {
+      "name": "OneTapListing India",
+      "url": "https://in.onetaplisting.com/add-listing",
+      "free": true,
+      "result": "The public add-listing route redirects to a Login page. Registration and email verification are required before listing submission.",
+      "independent": true
+    },
+    {
+      "name": "All In One Click",
+      "url": "https://www.allinoneclick.in/pages/submit.html",
+      "free": true,
+      "result": "Public form is accessible and requests business name, category, description, phone, email, address, website and photos; publication is subject to administrative review and email verification.",
+      "independent": true
+    },
+    {
+      "name": "Powered India Yellow Pages",
+      "url": "https://www.poweredindia.com/register/",
+      "free": true,
+      "result": "Registration form is accessible, but account/contact verification is required before a listing can be created.",
+      "independent": true
+    }
+  ],
+  "action_taken": "Read-only inspection only; no account creation, form submission, email verification, payment or third-party publication.",
+  "owned_links": ["https://github.com/bhilwarastar2003/majmeta-seo#readme"],
+  "main_site_changed": false,
+  "dns_changed": false
+}
