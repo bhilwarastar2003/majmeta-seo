@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "count": 214,
+  "count": 215,
   "guides": 136,
   "calculators": 3,
   "topics": 7,
@@ -3669,7 +3669,21 @@
       ],
       "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-blog-temporary-out-of-stock-seo-shopping-ads.svg",
       "source": "https://support.google.com/merchants/answer/6324448?gl=US&hl=en"
+    },
+    {
+      "id": "MM-B015",
+      "slug": "b2b-saas-free-trial-google-ads",
+      "title": "B2B SaaS Free Trial Conversion: Connect Google Ads to Activation",
+      "url": "https://seo.majmeta.in/blogs/b2b-saas-free-trial-google-ads/",
+      "topic": "blog",
+      "tags": [
+        "B2B SaaS",
+        "free trial conversion",
+        "Google Ads"
+      ],
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-blog-b2b-saas-free-trial-google-ads.svg",
+      "source": "https://support.google.com/google-ads/answer/7012522?hl=en"
     }
   ],
-  "blogCount": 14
+  "blogCount": 15
 }
