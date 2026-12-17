@@ -6,6 +6,7 @@
   "remote_final": {"manifest_count": 213, "pages": 199, "blogs": 13, "sitemap_loc_count_expected": 214, "directory_items": 213},
   "topics": ["Google Ads", "Meta Ads", "lead generation", "web development", "web applications", "Android", "iOS", "app growth"],
   "checks": ["static HTML/CSS Bootstrap chrome", "unique stable IDs MM-17-001..MM-17-052", "canonical and social metadata", "call, WhatsApp and enquiry CTAs", "original SVG visual per guide", "all-pages and image sitemap updates"],
+  "validation": {"all_pages_http_and_metadata": "52/52 passed", "all_images_sitemap_entries": "52/52 present", "unique_titles": "52/52", "directory_items": 213, "mobile_check": "viewport meta present on 52/52; full device emulation not available"},
   "limitations": ["local manifest inherited malformed edits from prior work; remote manifest was reconciled from valid JSON before publication", "Search Console ranking/indexing data not available in this execution"],
   "main_site_changed": false
 }
