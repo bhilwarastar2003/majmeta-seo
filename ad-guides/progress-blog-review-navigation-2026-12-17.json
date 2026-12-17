@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-17",
+  "status": "skipped_publish",
+  "rotation": "SEO navigation and internal linking",
+  "observations": [
+    "Public agency pages commonly expose service breadcrumbs, market-focused hubs and contextual internal links to commercial pages.",
+    "The existing MAJ Meta library already includes SEO internal-link topic mapping, crawl inventory, breadcrumbs, sitemap and navigation QA coverage.",
+    "The sitewide reference header/footer correction was completed immediately before this review, so a new article would add churn rather than a distinct intent."
+  ],
+  "sources": [
+    "https://naumex.co.uk/services/seo/international/",
+    "https://seeders.com/seo/",
+    "https://wearetilth.com/india/services/seo-content-marketing/",
+    "https://www.atls-global.com/en/servicio/seo/",
+    "https://developers.google.com/search/docs/crawling-indexing/links-crawlable"
+  ],
+  "query_notes": "Terms such as international SEO internal linking, commercial page routing and market hubs are inferred from observed headings and descriptions; no search volume or ranking claims were made.",
+  "search_console": "Signed-in read-only session was not available; no submissions or indexing requests made.",
+  "main_site_changed": false,
+  "dns_changed": false
+}
