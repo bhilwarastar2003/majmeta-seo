@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-17",
+  "reference": "https://majmeta.in/instagram-ads-agency",
+  "scope": "223 static HTML routes in the SEO repository",
+  "header_footer": "Reference structure replicated: logo, top contact/social bar, six-item navigation, responsive menu control, site map, contact details, policy links and social links.",
+  "checks": {
+    "local_html_routes": 223,
+    "local_header_matches": 223,
+    "local_footer_matches": 223,
+    "live_representatives_http_200": 6,
+    "live_representatives_have_logo": 6,
+    "live_representatives_have_nav_destinations": 6,
+    "live_representatives_have_policy_links": 6
+  },
+  "mobile": "Responsive CSS and menu toggle are present; rendered screenshot comparison was unavailable because no Chrome/Edge browser session was exposed.",
+  "main_site_changed": false,
+  "dns_changed": false
+}
