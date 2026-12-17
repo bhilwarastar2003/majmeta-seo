@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-17",
+  "status": "skipped_publish",
+  "rotation": "paid social lead follow-up and offline measurement",
+  "observed_competitors": [
+    {"name":"Octomize","url":"https://octomize-agency.com/for/self-serve-saas","observation":"Connects paid traffic to signup, activation and onboarding stages."},
+    {"name":"GrowthLine","url":"https://growthline.co.uk/ppc-for-saas/","observation":"Frames landing pages, trial/demo actions and CRM-stage measurement together."},
+    {"name":"Akaria Innovations","url":"https://akariainnovations.com/digital-marketing/saas","observation":"Combines trial activation milestones with behavioural follow-up and conversion APIs."},
+    {"name":"Search4 Digital","url":"https://www.search4digital.com/google-ads-agency-for-saas/","observation":"Uses a dedicated SaaS paid-media service page with a direct buyer-intent CTA."}
+  ],
+  "comparison": "MAJ Meta already covers Meta click-to-WhatsApp first reply, response SLA, lead quality routing, CRM reconciliation, source normalization, offline stages, Google Ads offline conversion delay and Meta Conversion API deduplication. A new article would repeat those intents.",
+  "query_notes": "Paid social lead follow-up, trial activation and offline measurement are inferred from observed headings and service descriptions; no rankings or search volumes claimed.",
+  "search_console": "Direct domain-property URL was not accessible because no in-app browser provider/tab was available. No sign-in, submission or indexing request made.",
+  "main_site_changed": false,
+  "dns_changed": false
+}
