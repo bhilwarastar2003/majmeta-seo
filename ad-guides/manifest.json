@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "count": 216,
+  "count": 217,
   "guides": 136,
   "calculators": 3,
   "topics": 7,
@@ -3697,7 +3697,21 @@
       ],
       "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-blog-pdf-vs-html-seo-resource.svg",
       "source": "https://developers.google.com/search/blog/2011/09/pdfs-in-google-search-results?hl=en"
+    },
+    {
+      "id": "MM-B017",
+      "slug": "google-ads-invalid-clicks-spam-leads",
+      "title": "Invalid Clicks, Spam Leads or Poor Fit? A Google Ads Triage Guide",
+      "url": "https://seo.majmeta.in/blogs/google-ads-invalid-clicks-spam-leads/",
+      "topic": "blog",
+      "tags": [
+        "invalid clicks",
+        "spam leads",
+        "lead quality"
+      ],
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-blog-google-ads-invalid-clicks-spam-leads.svg",
+      "source": "https://support.google.com/google-ads/answer/11182074?hl=en"
     }
   ],
-  "blogCount": 16
+  "blogCount": 17
 }
