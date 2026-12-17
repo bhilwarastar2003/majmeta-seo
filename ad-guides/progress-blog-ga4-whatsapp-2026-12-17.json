@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-17",
+  "stable_id": "MM-B018",
+  "slug": "ga4-whatsapp-clicks-to-conversations",
+  "reason": "Existing pages measured clicks or routing, but did not explain privacy-safe reconciliation from GA4 CTA clicks to inbox conversations and qualified follow-ups.",
+  "sources": [
+    "https://support.google.com/analytics/answer/9216061?hl=en",
+    "https://www.endframe.io/blog/whatsapp-conversion-tracking",
+    "https://clientify.com/en/blog/communication/measure-whatsapp-button-clicks"
+  ],
+  "privacy": [
+    "No phone numbers, message text, names, chat IDs or CRM record IDs are sent in URLs or GA4 parameters.",
+    "Worked numbers are explicitly illustrative and not a performance claim."
+  ],
+  "published": [
+    "https://seo.majmeta.in/blogs/ga4-whatsapp-clicks-to-conversations/",
+    "https://seo.majmeta.in/ad-guides/images/maj-meta-blog-ga4-whatsapp-clicks-to-conversations.svg"
+  ],
+  "main_site_changed": false,
+  "dns_changed": false,
+  "search_console": "Unavailable in this environment; no submissions made.",
+  "directory_checks": {
+    "sortlist": "No verified agency-owned MAJ Meta profile was available to edit; no signup or submission made.",
+    "designrush": "No verified agency-owned MAJ Meta profile was available to edit; no signup or submission made."
+  }
+}

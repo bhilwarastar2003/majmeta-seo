@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "count": 217,
+  "count": 218,
   "guides": 136,
   "calculators": 3,
   "topics": 7,
@@ -3473,6 +3473,20 @@
       "batch": "2026-12-17",
       "source": "https://support.google.com/google-ads/answer/6238826",
       "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-batch17-app-deeplink-campaign-map.svg"
+    },
+    {
+      "id": "MM-B018",
+      "slug": "ga4-whatsapp-clicks-to-conversations",
+      "title": "GA4 WhatsApp Button Clicks vs Real Conversations",
+      "url": "https://seo.majmeta.in/blogs/ga4-whatsapp-clicks-to-conversations/",
+      "topic": "blog",
+      "tags": [
+        "GA4",
+        "WhatsApp",
+        "conversation reconciliation"
+      ],
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-blog-ga4-whatsapp-clicks-to-conversations.svg",
+      "source": "https://support.google.com/analytics/answer/9216061?hl=en"
     }
   ],
   "images": 72,
@@ -3713,5 +3727,5 @@
       "source": "https://support.google.com/google-ads/answer/11182074?hl=en"
     }
   ],
-  "blogCount": 17
+  "blogCount": 18
 }
