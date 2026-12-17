@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "count": 219,
-  "guides": 136,
+  "count": 220,
+  "guides": 137,
   "calculators": 3,
   "topics": 7,
   "indexes": 1,
@@ -3501,6 +3501,23 @@
       ],
       "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-blog-ga4-payment-gateway-referrals.svg",
       "source": "https://support.google.com/analytics/answer/10327750?hl=en"
+    },
+    {
+      "id": "MM-00220",
+      "slug": "mobile-account-deletion-acceptance-test",
+      "title": "Mobile App Account Deletion Acceptance Test",
+      "url": "https://seo.majmeta.in/ad-guides/mobile-account-deletion-acceptance-test/",
+      "topic": "app privacy",
+      "tags": [
+        "Android",
+        "iOS",
+        "QA",
+        "privacy"
+      ],
+      "intent": "Test discoverable account deletion paths before release",
+      "type": "guide",
+      "batch": "daily-2026-12-18",
+      "source": "https://support.google.com/googleplay/android-developer/answer/13327111"
     }
   ],
   "images": 72,
