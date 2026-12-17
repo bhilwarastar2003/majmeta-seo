@@ -1,12 +1,12 @@
 {
   "date": "2026-12-18",
-  "baseline_commit": "246bf16",
-  "baseline_manifest_count": 223,
-  "published_today_before_reconciliation": 5,
+  "baseline_commit": "1cecc8e",
+  "baseline_manifest_count": 224,
+  "published_today_before_reconciliation": 6,
   "combined_daily_target": 50,
-  "additional_guides_published": 4,
+  "additional_guides_published": 5,
   "status": "in-progress",
-  "reason": "Five distinct pages are live today: one payment-gateway measurement blog and four guides covering account deletion, pending purchases, keyboard checkout accessibility, and seasonality versus data exclusions.",
+  "reason": "Six distinct pages are live today: one measurement blog and five guides, including the placement-exclusion scope audit.",
   "main_site_changed": false,
   "dns_changed": false,
   "search_console": "Unavailable; no submissions made."

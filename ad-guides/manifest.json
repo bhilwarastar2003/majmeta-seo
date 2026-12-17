@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "count": 223,
-  "guides": 140,
+  "count": 224,
+  "guides": 141,
   "calculators": 3,
   "topics": 7,
   "indexes": 1,
@@ -3566,6 +3566,22 @@
       "type": "guide",
       "batch": "daily-2026-12-18",
       "source": "https://support.google.com/google-ads/answer/10369906?hl=en"
+    },
+    {
+      "id": "MM-00224",
+      "slug": "google-ads-placement-exclusion-scope",
+      "title": "Google Ads Placement Exclusion Scope Audit",
+      "url": "https://seo.majmeta.in/ad-guides/google-ads-placement-exclusion-scope/",
+      "topic": "Google Ads",
+      "tags": [
+        "placements",
+        "exclusions",
+        "governance"
+      ],
+      "intent": "Choose account, campaign or ad-group exclusion scope",
+      "type": "guide",
+      "batch": "daily-2026-12-18",
+      "source": "https://support.google.com/google-ads/answer/7331110"
     }
   ],
   "images": 72,
