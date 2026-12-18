@@ -103,3 +103,4 @@ MM-00228,Google Ads,Dynamic purchase values,transaction values / fixed fallback,
 MM-B020,Blog,Hero image LCP delay,mobile performance / request timing,Diagnose slow banners,https://seo.majmeta.in/blogs/hero-image-lcp-delay/,https://web.dev/articles/optimize-lcp
 MM-00230,Android,Offline field service sync conflicts,two device edits / retry,Check conflict resolution,https://seo.majmeta.in/ad-guides/android-offline-field-service-sync-conflicts/,https://developer.android.com/topic/architecture/data-layer/offline-first
 web-app-passkey-autofill-fallback,web app passkey autofill,device fallback authentication,passkeys QA,web apps
+paid-brand-traffic-organic-incrementality,paid brand traffic organic replacement,brand incrementality test,paid search organic cannibalization

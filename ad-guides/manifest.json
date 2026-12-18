@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "count": 231,
+  "count": 232,
   "guides": 147,
   "calculators": 3,
   "topics": 7,
@@ -3693,6 +3693,21 @@
       "type": "guide",
       "batch": "daily-2026-12-18",
       "source": "https://web.dev/articles/passkey-form-autofill"
+    },
+    {
+      "id": "MM-B021",
+      "slug": "paid-brand-traffic-organic-incrementality",
+      "title": "How Much Paid Brand Traffic Would Organic Replace?",
+      "url": "https://seo.majmeta.in/blogs/paid-brand-traffic-organic-incrementality/",
+      "topic": "blog",
+      "tags": [
+        "brand search",
+        "incrementality",
+        "Google Ads",
+        "SEO"
+      ],
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-blog-paid-brand-traffic-organic-incrementality.svg",
+      "source": "https://searchengineland.com/paid-search-test-organic-traffic-485023"
     }
   ],
   "images": 72,
@@ -3933,5 +3948,5 @@
       "source": "https://support.google.com/google-ads/answer/11182074?hl=en"
     }
   ],
-  "blogCount": 20
+  "blogCount": 21
 }
