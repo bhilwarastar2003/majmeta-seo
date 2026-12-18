@@ -1,11 +1,26 @@
 {
   "version": 2,
-  "count": 225,
-  "guides": 142,
+  "count": 226,
+  "guides": 143,
   "calculators": 3,
   "topics": 7,
   "indexes": 1,
   "pages": [{
+  "id": "MM-00226",
+  "slug": "ios-restore-purchases-test",
+  "title": "iOS Restore Purchases: A StoreKit Acceptance Test",
+  "url": "https://seo.majmeta.in/ad-guides/ios-restore-purchases-test/",
+  "topic": "iOS",
+  "tags": [
+    "StoreKit",
+    "purchase recovery"
+  ],
+  "intent": "Verify a paid unlock after reinstall",
+  "type": "guide",
+  "batch": "daily-2026-12-18",
+  "source": "https://developer.apple.com/documentation/storekit/appstore/sync%28%29",
+  "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-ios-restore-purchases-test.svg"
+},{
   "id": "MM-00225",
   "slug": "android-order-alert-permission",
   "title": "Android Order Alerts: A Notification Permission Test",

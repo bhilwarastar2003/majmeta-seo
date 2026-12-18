@@ -1,14 +1,14 @@
 {
   "date": "2026-12-18",
-  "baseline_commit": "5d969ac",
-  "baseline_manifest_count": 224,
-  "published_today_before_reconciliation": 6,
+  "baseline_commit": "ebd567d",
+  "baseline_manifest_count": 225,
+  "published_today_before_reconciliation": 7,
   "combined_daily_target": 50,
-  "additional_guides_published": 6,
+  "additional_guides_published": 7,
   "status": "in-progress",
-  "reason": "One blog and six guides including Android order alerts.",
+  "reason": "One blog and seven guides including iOS purchase recovery.",
   "main_site_changed": false,
   "dns_changed": false,
   "search_console": "Unavailable; no submissions made.",
-  "combined_total": 7
+  "combined_total": 8
 }
