@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "count": 240,
-  "guides": 154,
+  "count": 241,
+  "guides": 155,
   "calculators": 3,
   "topics": 7,
   "indexes": 1,
@@ -3843,6 +3843,23 @@
       "type": "guide",
       "batch": "daily-2026-12-18",
       "source": "https://www.w3.org/WAI/media/av/captions/"
+    },
+    {
+      "id": "MM-00239",
+      "slug": "merchant-center-shipping-checkout-mismatch",
+      "title": "Merchant Center Shipping vs Checkout Mismatch",
+      "url": "https://seo.majmeta.in/ad-guides/merchant-center-shipping-checkout-mismatch/",
+      "topic": "Shopping ads",
+      "tags": [
+        "Merchant Center",
+        "shipping",
+        "India",
+        "ecommerce"
+      ],
+      "intent": "Diagnose shipping cost mismatch after discounts and PIN rules",
+      "type": "guide",
+      "batch": "daily-2026-12-18",
+      "source": "https://support.google.com/merchants/answer/6069284"
     }
   ],
   "images": 72,

@@ -1,14 +1,14 @@
 {
   "date": "2026-12-18",
-  "baseline_commit": "e62b149",
-  "baseline_manifest_count": 240,
-  "published_today_before_reconciliation": 22,
+  "baseline_commit": "33475fb",
+  "baseline_manifest_count": 241,
+  "published_today_before_reconciliation": 23,
   "combined_daily_target": 50,
-  "additional_guides_published": 18,
+  "additional_guides_published": 19,
   "status": "in-progress",
-  "reason": "Twenty-two distinct pages are confirmed for today, including the bilingual sound-off vertical-video caption QA guide.",
+  "reason": "Twenty-three distinct pages are confirmed for today, including the Merchant Center shipping-versus-checkout mismatch guide.",
   "main_site_changed": false,
   "dns_changed": false,
   "search_console": "Unavailable; no submissions made.",
-  "combined_total": 22
+  "combined_total": 23
 }
