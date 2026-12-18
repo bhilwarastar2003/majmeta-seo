@@ -1,11 +1,26 @@
 {
   "version": 2,
-  "count": 254,
-  "guides": 166,
+  "count": 255,
+  "guides": 167,
   "calculators": 3,
   "topics": 7,
   "indexes": 1,
   "pages": [{
+  "id": "MM-00251",
+  "slug": "saas-cac-payback-period",
+  "title": "SaaS CAC Payback: When Does a New Customer Cover Acquisition Costs?",
+  "url": "https://seo.majmeta.in/ad-guides/saas-cac-payback-period/",
+  "topic": "Lead generation",
+  "tags": [
+    "CAC",
+    "payback"
+  ],
+  "intent": "Calculate acquisition payback",
+  "type": "guide",
+  "batch": "daily-2026-12-19",
+  "source": "https://stripe.com/ae/resources/more/what-is-the-cac-payback-period",
+  "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-saas-cac-payback-period.svg"
+},{
   "id": "MM-00250",
   "slug": "cost-per-attended-demo",
   "title": "Cost per Attended Demo: Which Campaign Actually Filled the Calendar?",
