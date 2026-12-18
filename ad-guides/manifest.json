@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "count": 233,
-  "guides": 148,
+  "count": 234,
+  "guides": 149,
   "calculators": 3,
   "topics": 7,
   "indexes": 1,
@@ -3726,6 +3726,22 @@
       "type": "guide",
       "batch": "daily-2026-12-18",
       "source": "https://support.google.com/google-ads/answer/6372656"
+    },
+    {
+      "id": "MM-00233",
+      "slug": "google-ads-conversion-adjustment-file-qa",
+      "title": "Google Ads Conversion Adjustment File QA",
+      "url": "https://seo.majmeta.in/ad-guides/google-ads-conversion-adjustment-file-qa/",
+      "topic": "Google Ads",
+      "tags": [
+        "conversion adjustments",
+        "file QA",
+        "measurement"
+      ],
+      "intent": "Validate partial restatement versus full cancellation before upload",
+      "type": "guide",
+      "batch": "daily-2026-12-18",
+      "source": "https://support.google.com/google-ads/answer/7686447"
     }
   ],
   "images": 72,

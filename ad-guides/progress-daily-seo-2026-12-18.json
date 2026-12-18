@@ -1,14 +1,14 @@
 {
   "date": "2026-12-18",
-  "baseline_commit": "92e2337",
-  "baseline_manifest_count": 233,
-  "published_today_before_reconciliation": 15,
+  "baseline_commit": "af68432",
+  "baseline_manifest_count": 234,
+  "published_today_before_reconciliation": 16,
   "combined_daily_target": 50,
-  "additional_guides_published": 12,
+  "additional_guides_published": 13,
   "status": "in-progress",
-  "reason": "Fifteen distinct pages are confirmed for today, including the UK–India daylight-saving dayparting guide.",
+  "reason": "Sixteen distinct pages are confirmed for today, including the conversion-adjustment file QA guide.",
   "main_site_changed": false,
   "dns_changed": false,
   "search_console": "Unavailable; no submissions made.",
-  "combined_total": 15
+  "combined_total": 16
 }
