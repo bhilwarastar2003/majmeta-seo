@@ -1,14 +1,14 @@
 {
   "date": "2026-12-18",
-  "baseline_commit": "83b9e57",
-  "baseline_manifest_count": 250,
-  "published_today_before_reconciliation": 32,
+  "baseline_commit": "1b8d11a",
+  "baseline_manifest_count": 251,
+  "published_today_before_reconciliation": 33,
   "combined_daily_target": 50,
-  "additional_guides_published": 26,
+  "additional_guides_published": 27,
   "status": "in-progress",
-  "reason": "Thirty-two distinct pages are confirmed for today, including the store-locator geolocation fallback guide.",
+  "reason": "Thirty-three distinct pages are confirmed for today, including the QR poster campaign attribution QA guide.",
   "main_site_changed": false,
   "dns_changed": false,
   "search_console": "Unavailable; no submissions made.",
-  "combined_total": 32
+  "combined_total": 33
 }

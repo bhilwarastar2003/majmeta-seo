@@ -122,3 +122,4 @@ meta-carousel-sequence-card-destination-qa,Meta carousel sequence,independent pr
 search-console-indexing-state-diagnosis,sitemap success not indexed,crawled currently not indexed,Search Console coverage
 mobile-receipt-picker-permission-qa,iOS PhotosPicker Android Photo Picker,single receipt upload,photo permission QA
 store-locator-geolocation-fallback-qa,geolocation denied store locator,manual PIN search,mobile location timeout
+qr-poster-campaign-attribution-qa,QR poster campaign attribution,scans sessions leads,UTM physical location

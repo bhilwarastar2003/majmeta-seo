@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "count": 250,
-  "guides": 162,
+  "count": 251,
+  "guides": 163,
   "calculators": 3,
   "topics": 7,
   "indexes": 1,
@@ -4011,6 +4011,23 @@
       "type": "guide",
       "batch": "daily-2026-12-18",
       "source": "https://developer.mozilla.org/en-US/docs/Web/API/Geolocation_API"
+    },
+    {
+      "id": "MM-00247",
+      "slug": "qr-poster-campaign-attribution-qa",
+      "title": "QR Poster Campaign Attribution QA",
+      "url": "https://seo.majmeta.in/ad-guides/qr-poster-campaign-attribution-qa/",
+      "topic": "measurement",
+      "tags": [
+        "QR campaigns",
+        "UTM",
+        "offline",
+        "attribution"
+      ],
+      "intent": "Separate scans, sessions and leads across physical locations",
+      "type": "guide",
+      "batch": "daily-2026-12-18",
+      "source": "https://support.google.com/analytics/answer/10917952"
     }
   ],
   "images": 72,
