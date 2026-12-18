@@ -1,14 +1,14 @@
 {
   "date": "2026-12-18",
-  "baseline_commit": "b7133ef",
-  "baseline_manifest_count": 242,
-  "published_today_before_reconciliation": 24,
+  "baseline_commit": "6d3557c",
+  "baseline_manifest_count": 243,
+  "published_today_before_reconciliation": 25,
   "combined_daily_target": 50,
-  "additional_guides_published": 20,
+  "additional_guides_published": 21,
   "status": "in-progress",
-  "reason": "Twenty-four distinct pages are confirmed for today, including the Merchant Center GTIN/MPN/identifier_exists guide.",
+  "reason": "Twenty-five distinct pages are confirmed for today, including the website enquiry notification trace guide.",
   "main_site_changed": false,
   "dns_changed": false,
   "search_console": "Unavailable; no submissions made.",
-  "combined_total": 24
+  "combined_total": 25
 }

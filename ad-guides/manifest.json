@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "count": 242,
-  "guides": 156,
+  "count": 243,
+  "guides": 157,
   "calculators": 3,
   "topics": 7,
   "indexes": 1,
@@ -3877,6 +3877,23 @@
       "type": "guide",
       "batch": "daily-2026-12-18",
       "source": "https://support.google.com/merchants/answer/6324461"
+    },
+    {
+      "id": "MM-00241",
+      "slug": "website-enquiry-notification-trace",
+      "title": "Website Enquiry Notification Trace",
+      "url": "https://seo.majmeta.in/ad-guides/website-enquiry-notification-trace/",
+      "topic": "websites",
+      "tags": [
+        "forms",
+        "notifications",
+        "email delivery",
+        "QA"
+      ],
+      "intent": "Trace a submitted enquiry through storage, queue, delivery and backup routing",
+      "type": "guide",
+      "batch": "daily-2026-12-18",
+      "source": "https://www.rfc-editor.org/rfc/rfc5321"
     }
   ],
   "images": 72,
