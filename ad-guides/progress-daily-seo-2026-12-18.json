@@ -1,14 +1,14 @@
 {
   "date": "2026-12-18",
-  "baseline_commit": "af68432",
-  "baseline_manifest_count": 234,
-  "published_today_before_reconciliation": 16,
+  "baseline_commit": "c6d9687",
+  "baseline_manifest_count": 235,
+  "published_today_before_reconciliation": 17,
   "combined_daily_target": 50,
-  "additional_guides_published": 13,
+  "additional_guides_published": 14,
   "status": "in-progress",
-  "reason": "Sixteen distinct pages are confirmed for today, including the conversion-adjustment file QA guide.",
+  "reason": "Seventeen distinct pages are confirmed for today, including the CRM lead CSV import acceptance guide.",
   "main_site_changed": false,
   "dns_changed": false,
   "search_console": "Unavailable; no submissions made.",
-  "combined_total": 16
+  "combined_total": 17
 }

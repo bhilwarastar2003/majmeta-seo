@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "count": 234,
-  "guides": 149,
+  "count": 235,
+  "guides": 150,
   "calculators": 3,
   "topics": 7,
   "indexes": 1,
@@ -3742,6 +3742,23 @@
       "type": "guide",
       "batch": "daily-2026-12-18",
       "source": "https://support.google.com/google-ads/answer/7686447"
+    },
+    {
+      "id": "MM-00234",
+      "slug": "crm-lead-csv-import-acceptance",
+      "title": "CRM Lead CSV Import Acceptance Test",
+      "url": "https://seo.majmeta.in/ad-guides/crm-lead-csv-import-acceptance/",
+      "topic": "web apps",
+      "tags": [
+        "CRM",
+        "CSV",
+        "UTF-8",
+        "data QA"
+      ],
+      "intent": "Test synthetic CRM imports, duplicate retries and rejected-row recovery",
+      "type": "guide",
+      "batch": "daily-2026-12-18",
+      "source": "https://www.rfc-editor.org/rfc/rfc4180"
     }
   ],
   "images": 72,
