@@ -1,14 +1,14 @@
 {
   "date": "2026-12-18",
-  "baseline_commit": "34358ba",
-  "baseline_manifest_count": 236,
-  "published_today_before_reconciliation": 18,
+  "baseline_commit": "cf5aa6c",
+  "baseline_manifest_count": 237,
+  "published_today_before_reconciliation": 19,
   "combined_daily_target": 50,
-  "additional_guides_published": 15,
+  "additional_guides_published": 16,
   "status": "in-progress",
-  "reason": "Eighteen distinct pages are confirmed for today, including the synthetic Google Ads lead-form webhook acceptance guide.",
+  "reason": "Nineteen distinct pages are confirmed for today, including the Google Ads asset-choice guide for Jaipur service campaigns.",
   "main_site_changed": false,
   "dns_changed": false,
   "search_console": "Unavailable; no submissions made.",
-  "combined_total": 18
+  "combined_total": 19
 }

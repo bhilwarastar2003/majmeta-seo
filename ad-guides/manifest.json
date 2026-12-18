@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "count": 236,
-  "guides": 151,
+  "count": 237,
+  "guides": 152,
   "calculators": 3,
   "topics": 7,
   "indexes": 1,
@@ -3776,6 +3776,23 @@
       "type": "guide",
       "batch": "daily-2026-12-18",
       "source": "https://developers.google.com/google-ads/api/docs/lead-form-extensions/webhook"
+    },
+    {
+      "id": "MM-00236",
+      "slug": "google-ads-callouts-snippets-sitelinks-jaipur",
+      "title": "Callouts, Structured Snippets or Sitelinks?",
+      "url": "https://seo.majmeta.in/ad-guides/google-ads-callouts-snippets-sitelinks-jaipur/",
+      "topic": "Google Ads",
+      "tags": [
+        "callouts",
+        "structured snippets",
+        "sitelinks",
+        "Jaipur"
+      ],
+      "intent": "Choose the correct asset type for a local service campaign",
+      "type": "guide",
+      "batch": "daily-2026-12-18",
+      "source": "https://support.google.com/google-ads/answer/6079510"
     }
   ],
   "images": 72,

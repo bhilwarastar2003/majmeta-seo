@@ -108,3 +108,4 @@ google-ads-uk-india-dayparting-dst,Google Ads UK India schedule,British Summer T
 google-ads-conversion-adjustment-file-qa,conversion adjustment file QA,partial conversion restatement,full conversion cancellation
 crm-lead-csv-import-acceptance,CRM CSV import QA,UTF-8 Hindi CSV,duplicate row retry,rejected row recovery
 google-ads-lead-form-webhook-acceptance,Google Ads lead webhook QA,is_test lead form,lead ID deduplication
+google-ads-callouts-snippets-sitelinks-jaipur,Google Ads callouts,structured snippets,sitelinks Jaipur
