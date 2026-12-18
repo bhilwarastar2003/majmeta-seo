@@ -1,14 +1,14 @@
 {
   "date": "2026-12-18",
-  "baseline_commit": "bbc7019",
-  "baseline_manifest_count": 245,
-  "published_today_before_reconciliation": 27,
+  "baseline_commit": "a83614b",
+  "baseline_manifest_count": 246,
+  "published_today_before_reconciliation": 28,
   "combined_daily_target": 50,
-  "additional_guides_published": 22,
+  "additional_guides_published": 23,
   "status": "in-progress",
-  "reason": "Twenty-seven distinct pages are confirmed for today, including the synthetic GCLID redirect-retention guide.",
+  "reason": "Twenty-eight distinct pages are confirmed for today, including the synthetic email suppression reimport QA guide.",
   "main_site_changed": false,
   "dns_changed": false,
   "search_console": "Unavailable; no submissions made.",
-  "combined_total": 27
+  "combined_total": 28
 }

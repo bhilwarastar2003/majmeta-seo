@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "count": 245,
-  "guides": 158,
+  "count": 246,
+  "guides": 159,
   "calculators": 3,
   "topics": 7,
   "indexes": 1,
@@ -3926,6 +3926,24 @@
       "type": "guide",
       "batch": "daily-2026-12-18",
       "source": "https://support.google.com/google-ads/answer/9744275"
+    },
+    {
+      "id": "MM-00243",
+      "slug": "email-unsubscribe-suppression-reimport-qa",
+      "title": "Email Unsubscribe Suppression Reimport QA",
+      "url": "https://seo.majmeta.in/ad-guides/email-unsubscribe-suppression-reimport-qa/",
+      "topic": "email operations",
+      "tags": [
+        "email",
+        "unsubscribe",
+        "suppression",
+        "CRM",
+        "QA"
+      ],
+      "intent": "Preserve unsubscribe suppression after reimport and separate transactional mail",
+      "type": "guide",
+      "batch": "daily-2026-12-18",
+      "source": "https://www.rfc-editor.org/rfc/rfc5321"
     }
   ],
   "images": 72,
