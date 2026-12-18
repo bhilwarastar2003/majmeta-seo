@@ -1,14 +1,14 @@
 {
   "date": "2026-12-18",
-  "baseline_commit": "0b9722c",
-  "baseline_manifest_count": 247,
-  "published_today_before_reconciliation": 29,
+  "baseline_commit": "c1fbd10",
+  "baseline_manifest_count": 248,
+  "published_today_before_reconciliation": 30,
   "combined_daily_target": 50,
   "additional_guides_published": 24,
   "status": "in-progress",
-  "reason": "Twenty-nine distinct pages are confirmed for today, including the Meta carousel sequence and destination QA guide.",
+  "reason": "Thirty distinct pages are confirmed for today, including the Search Console indexing-state diagnosis blog.",
   "main_site_changed": false,
   "dns_changed": false,
   "search_console": "Unavailable; no submissions made.",
-  "combined_total": 29
+  "combined_total": 30
 }

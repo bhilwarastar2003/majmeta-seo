@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "count": 247,
+  "count": 248,
   "guides": 160,
   "calculators": 3,
   "topics": 7,
@@ -3961,6 +3961,21 @@
       "type": "guide",
       "batch": "daily-2026-12-18",
       "source": "https://www.facebook.com/business/help/103816146375741"
+    },
+    {
+      "id": "MM-B024",
+      "slug": "search-console-indexing-state-diagnosis",
+      "title": "Sitemap Success, Crawled or Not Indexed?",
+      "url": "https://seo.majmeta.in/blogs/search-console-indexing-state-diagnosis/",
+      "topic": "blog",
+      "tags": [
+        "Search Console",
+        "indexing",
+        "crawl",
+        "sitemap"
+      ],
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-blog-search-console-indexing-state-diagnosis.svg",
+      "source": "https://support.google.com/webmasters/answer/7440203"
     }
   ],
   "images": 72,
@@ -4201,5 +4216,5 @@
       "source": "https://support.google.com/google-ads/answer/11182074?hl=en"
     }
   ],
-  "blogCount": 23
+  "blogCount": 24
 }
