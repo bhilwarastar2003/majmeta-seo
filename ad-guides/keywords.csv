@@ -111,3 +111,4 @@ google-ads-lead-form-webhook-acceptance,Google Ads lead webhook QA,is_test lead 
 google-ads-callouts-snippets-sitelinks-jaipur,Google Ads callouts,structured snippets,sitelinks Jaipur
 web-app-double-booking-prevention,booking app concurrency,expired appointment hold,payment retry idempotency
 free-directory-link-audit-india,free directory links India,citation audit,ethical backlinks
+sound-off-vertical-video-caption-qa,vertical video captions Hindi English,sound-off ad QA,caption safe placement

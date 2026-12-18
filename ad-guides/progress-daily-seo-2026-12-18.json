@@ -1,14 +1,14 @@
 {
   "date": "2026-12-18",
-  "baseline_commit": "d67e53b",
-  "baseline_manifest_count": 239,
-  "published_today_before_reconciliation": 21,
+  "baseline_commit": "e62b149",
+  "baseline_manifest_count": 240,
+  "published_today_before_reconciliation": 22,
   "combined_daily_target": 50,
-  "additional_guides_published": 17,
+  "additional_guides_published": 18,
   "status": "in-progress",
-  "reason": "Twenty-one distinct pages are confirmed for today, including the free-directory link audit blog.",
+  "reason": "Twenty-two distinct pages are confirmed for today, including the bilingual sound-off vertical-video caption QA guide.",
   "main_site_changed": false,
   "dns_changed": false,
   "search_console": "Unavailable; no submissions made.",
-  "combined_total": 21
+  "combined_total": 22
 }

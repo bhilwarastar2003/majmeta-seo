@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "count": 239,
-  "guides": 153,
+  "count": 240,
+  "guides": 154,
   "calculators": 3,
   "topics": 7,
   "indexes": 1,
@@ -3825,6 +3825,24 @@
       ],
       "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-blog-free-directory-link-audit-india.svg",
       "source": "https://developers.google.com/search/docs/essentials/spam-policies"
+    },
+    {
+      "id": "MM-00238",
+      "slug": "sound-off-vertical-video-caption-qa",
+      "title": "Sound-Off Vertical Video Caption QA",
+      "url": "https://seo.majmeta.in/ad-guides/sound-off-vertical-video-caption-qa/",
+      "topic": "video ads",
+      "tags": [
+        "captions",
+        "Hindi",
+        "English",
+        "vertical video",
+        "accessibility"
+      ],
+      "intent": "Test bilingual captions and offer comprehension with sound off",
+      "type": "guide",
+      "batch": "daily-2026-12-18",
+      "source": "https://www.w3.org/WAI/media/av/captions/"
     }
   ],
   "images": 72,
