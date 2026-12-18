@@ -100,3 +100,4 @@ MM-00225,Android,Android order alert permission test,notification opt in / dispa
 MM-00226,iOS,iOS restore purchases test,StoreKit / entitlement recovery,Verify purchase recovery,https://seo.majmeta.in/ad-guides/ios-restore-purchases-test/,https://developer.apple.com/documentation/storekit/appstore/sync%28%29
 MM-00227,Website,Checkout address autofill,shipping PIN / billing address,Verify courier labels,https://seo.majmeta.in/ad-guides/checkout-address-autofill/,https://web.dev/articles/payment-and-address-form-best-practices
 MM-00228,Google Ads,Dynamic purchase values,transaction values / fixed fallback,Test two orders,https://seo.majmeta.in/ad-guides/google-ads-dynamic-order-value/,https://support.google.com/google-ads/answer/6095947?hl=en
+MM-B020,Blog,Hero image LCP delay,mobile performance / request timing,Diagnose slow banners,https://seo.majmeta.in/blogs/hero-image-lcp-delay/,https://web.dev/articles/optimize-lcp

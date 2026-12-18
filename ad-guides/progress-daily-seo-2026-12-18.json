@@ -1,14 +1,14 @@
 {
   "date": "2026-12-18",
-  "baseline_commit": "b8bd77a",
-  "baseline_manifest_count": 227,
-  "published_today_before_reconciliation": 9,
+  "baseline_commit": "5d07507",
+  "baseline_manifest_count": 228,
+  "published_today_before_reconciliation": 10,
   "combined_daily_target": 50,
   "additional_guides_published": 9,
   "status": "in-progress",
-  "reason": "One blog and nine guides including dynamic purchase values.",
+  "reason": "Two blogs and nine guides including mobile LCP diagnosis.",
   "main_site_changed": false,
   "dns_changed": false,
   "search_console": "Unavailable; no submissions made.",
-  "combined_total": 10
+  "combined_total": 11
 }

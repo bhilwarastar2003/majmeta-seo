@@ -1,11 +1,23 @@
 {
   "version": 2,
-  "count": 228,
+  "count": 229,
   "guides": 145,
   "calculators": 3,
   "topics": 7,
   "indexes": 1,
   "pages": [{
+  "id": "MM-B020",
+  "slug": "hero-image-lcp-delay",
+  "title": "Why a Smaller Hero Image Can Still Load Late",
+  "url": "https://seo.majmeta.in/blogs/hero-image-lcp-delay/",
+  "topic": "blog",
+  "tags": [
+    "LCP",
+    "hero images"
+  ],
+  "source": "https://web.dev/articles/optimize-lcp",
+  "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-hero-image-lcp-delay.svg"
+},{
   "id": "MM-00228",
   "slug": "google-ads-dynamic-order-value",
   "title": "Google Ads Purchase Values: Test Two Orders Before Bidding",
@@ -3882,5 +3894,5 @@
       "source": "https://support.google.com/google-ads/answer/11182074?hl=en"
     }
   ],
-  "blogCount": 19
+  "blogCount": 20
 }
