@@ -1,83 +1,88 @@
 {
   "version": 2,
-  "count": 229,
-  "guides": 145,
+  "count": 230,
+  "guides": 146,
   "calculators": 3,
   "topics": 7,
   "indexes": 1,
-  "pages": [{
-  "id": "MM-B020",
-  "slug": "hero-image-lcp-delay",
-  "title": "Why a Smaller Hero Image Can Still Load Late",
-  "url": "https://seo.majmeta.in/blogs/hero-image-lcp-delay/",
-  "topic": "blog",
-  "tags": [
-    "LCP",
-    "hero images"
-  ],
-  "source": "https://web.dev/articles/optimize-lcp",
-  "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-hero-image-lcp-delay.svg"
-},{
-  "id": "MM-00228",
-  "slug": "google-ads-dynamic-order-value",
-  "title": "Google Ads Purchase Values: Test Two Orders Before Bidding",
-  "url": "https://seo.majmeta.in/ad-guides/google-ads-dynamic-order-value/",
-  "topic": "Google Ads",
-  "tags": [
-    "purchase tracking",
-    "order values"
-  ],
-  "intent": "Test dynamic purchase values",
-  "type": "guide",
-  "batch": "daily-2026-12-18",
-  "source": "https://support.google.com/google-ads/answer/6095947?hl=en",
-  "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-google-ads-dynamic-order-value.svg"
-},{
-  "id": "MM-00227",
-  "slug": "checkout-address-autofill",
-  "title": "Checkout Address Autofill: Can Shoppers Correct a Delivery Address?",
-  "url": "https://seo.majmeta.in/ad-guides/checkout-address-autofill/",
-  "topic": "Website",
-  "tags": [
-    "checkout",
-    "autofill"
-  ],
-  "intent": "Verify shipping address corrections",
-  "type": "guide",
-  "batch": "daily-2026-12-18",
-  "source": "https://web.dev/articles/payment-and-address-form-best-practices",
-  "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-checkout-address-autofill.svg"
-},{
-  "id": "MM-00226",
-  "slug": "ios-restore-purchases-test",
-  "title": "iOS Restore Purchases: A StoreKit Acceptance Test",
-  "url": "https://seo.majmeta.in/ad-guides/ios-restore-purchases-test/",
-  "topic": "iOS",
-  "tags": [
-    "StoreKit",
-    "purchase recovery"
-  ],
-  "intent": "Verify a paid unlock after reinstall",
-  "type": "guide",
-  "batch": "daily-2026-12-18",
-  "source": "https://developer.apple.com/documentation/storekit/appstore/sync%28%29",
-  "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-ios-restore-purchases-test.svg"
-},{
-  "id": "MM-00225",
-  "slug": "android-order-alert-permission",
-  "title": "Android Order Alerts: A Notification Permission Test",
-  "url": "https://seo.majmeta.in/ad-guides/android-order-alert-permission/",
-  "topic": "Android",
-  "tags": [
-    "notifications",
-    "order tracking"
-  ],
-  "intent": "Test dispatch alerts after permission decisions",
-  "type": "guide",
-  "batch": "daily-2026-12-18",
-  "source": "https://developer.android.com/develop/ui/views/notifications/notification-permission",
-  "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-android-order-alert-permission.svg"
-},
+  "pages": [
+    {
+      "id": "MM-B020",
+      "slug": "hero-image-lcp-delay",
+      "title": "Why a Smaller Hero Image Can Still Load Late",
+      "url": "https://seo.majmeta.in/blogs/hero-image-lcp-delay/",
+      "topic": "blog",
+      "tags": [
+        "LCP",
+        "hero images"
+      ],
+      "source": "https://web.dev/articles/optimize-lcp",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-hero-image-lcp-delay.svg"
+    },
+    {
+      "id": "MM-00228",
+      "slug": "google-ads-dynamic-order-value",
+      "title": "Google Ads Purchase Values: Test Two Orders Before Bidding",
+      "url": "https://seo.majmeta.in/ad-guides/google-ads-dynamic-order-value/",
+      "topic": "Google Ads",
+      "tags": [
+        "purchase tracking",
+        "order values"
+      ],
+      "intent": "Test dynamic purchase values",
+      "type": "guide",
+      "batch": "daily-2026-12-18",
+      "source": "https://support.google.com/google-ads/answer/6095947?hl=en",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-google-ads-dynamic-order-value.svg"
+    },
+    {
+      "id": "MM-00227",
+      "slug": "checkout-address-autofill",
+      "title": "Checkout Address Autofill: Can Shoppers Correct a Delivery Address?",
+      "url": "https://seo.majmeta.in/ad-guides/checkout-address-autofill/",
+      "topic": "Website",
+      "tags": [
+        "checkout",
+        "autofill"
+      ],
+      "intent": "Verify shipping address corrections",
+      "type": "guide",
+      "batch": "daily-2026-12-18",
+      "source": "https://web.dev/articles/payment-and-address-form-best-practices",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-checkout-address-autofill.svg"
+    },
+    {
+      "id": "MM-00226",
+      "slug": "ios-restore-purchases-test",
+      "title": "iOS Restore Purchases: A StoreKit Acceptance Test",
+      "url": "https://seo.majmeta.in/ad-guides/ios-restore-purchases-test/",
+      "topic": "iOS",
+      "tags": [
+        "StoreKit",
+        "purchase recovery"
+      ],
+      "intent": "Verify a paid unlock after reinstall",
+      "type": "guide",
+      "batch": "daily-2026-12-18",
+      "source": "https://developer.apple.com/documentation/storekit/appstore/sync%28%29",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-ios-restore-purchases-test.svg"
+    },
+    {
+      "id": "MM-00225",
+      "slug": "android-order-alert-permission",
+      "title": "Android Order Alerts: A Notification Permission Test",
+      "url": "https://seo.majmeta.in/ad-guides/android-order-alert-permission/",
+      "topic": "Android",
+      "tags": [
+        "notifications",
+        "order tracking"
+      ],
+      "intent": "Test dispatch alerts after permission decisions",
+      "type": "guide",
+      "batch": "daily-2026-12-18",
+      "source": "https://developer.android.com/develop/ui/views/notifications/notification-permission",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-android-order-alert-permission.svg"
+    },
     {
       "id": "MM-000001",
       "slug": "instagram-reels-hook-rate",
@@ -3654,6 +3659,23 @@
       "type": "guide",
       "batch": "daily-2026-12-18",
       "source": "https://support.google.com/google-ads/answer/7331110"
+    },
+    {
+      "id": "MM-00230",
+      "slug": "android-offline-field-service-sync-conflicts",
+      "title": "Android Offline Field-Service Sync Conflict Test",
+      "url": "https://seo.majmeta.in/ad-guides/android-offline-field-service-sync-conflicts/",
+      "topic": "Android apps",
+      "tags": [
+        "Android",
+        "offline-first",
+        "field service",
+        "sync"
+      ],
+      "intent": "Test two-device offline edits and idempotent conflict resolution",
+      "type": "guide",
+      "batch": "daily-2026-12-18",
+      "source": "https://developer.android.com/topic/architecture/data-layer/offline-first"
     }
   ],
   "images": 72,
