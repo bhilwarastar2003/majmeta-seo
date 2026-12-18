@@ -109,3 +109,4 @@ google-ads-conversion-adjustment-file-qa,conversion adjustment file QA,partial c
 crm-lead-csv-import-acceptance,CRM CSV import QA,UTF-8 Hindi CSV,duplicate row retry,rejected row recovery
 google-ads-lead-form-webhook-acceptance,Google Ads lead webhook QA,is_test lead form,lead ID deduplication
 google-ads-callouts-snippets-sitelinks-jaipur,Google Ads callouts,structured snippets,sitelinks Jaipur
+web-app-double-booking-prevention,booking app concurrency,expired appointment hold,payment retry idempotency

@@ -1,14 +1,14 @@
 {
   "date": "2026-12-18",
-  "baseline_commit": "cf5aa6c",
-  "baseline_manifest_count": 237,
-  "published_today_before_reconciliation": 19,
+  "baseline_commit": "1e006c5",
+  "baseline_manifest_count": 238,
+  "published_today_before_reconciliation": 20,
   "combined_daily_target": 50,
-  "additional_guides_published": 16,
+  "additional_guides_published": 17,
   "status": "in-progress",
-  "reason": "Nineteen distinct pages are confirmed for today, including the Google Ads asset-choice guide for Jaipur service campaigns.",
+  "reason": "Twenty distinct pages are confirmed for today, including the web-app double-booking prevention guide.",
   "main_site_changed": false,
   "dns_changed": false,
   "search_console": "Unavailable; no submissions made.",
-  "combined_total": 19
+  "combined_total": 20
 }

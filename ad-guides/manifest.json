@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "count": 237,
-  "guides": 152,
+  "count": 238,
+  "guides": 153,
   "calculators": 3,
   "topics": 7,
   "indexes": 1,
@@ -3793,6 +3793,23 @@
       "type": "guide",
       "batch": "daily-2026-12-18",
       "source": "https://support.google.com/google-ads/answer/6079510"
+    },
+    {
+      "id": "MM-00237",
+      "slug": "web-app-double-booking-prevention",
+      "title": "Web App Double-Booking Prevention Acceptance Test",
+      "url": "https://seo.majmeta.in/ad-guides/web-app-double-booking-prevention/",
+      "topic": "web apps",
+      "tags": [
+        "booking",
+        "concurrency",
+        "payments",
+        "QA"
+      ],
+      "intent": "Test simultaneous booking, expired holds and payment retries",
+      "type": "guide",
+      "batch": "daily-2026-12-18",
+      "source": "https://support.google.com/calendar/answer/10729749"
     }
   ],
   "images": 72,
