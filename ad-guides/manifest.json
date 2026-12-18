@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "count": 251,
-  "guides": 163,
+  "count": 252,
+  "guides": 164,
   "calculators": 3,
   "topics": 7,
   "indexes": 1,
@@ -4028,6 +4028,23 @@
       "type": "guide",
       "batch": "daily-2026-12-18",
       "source": "https://support.google.com/analytics/answer/10917952"
+    },
+    {
+      "id": "MM-00248",
+      "slug": "missed-ad-calls-callback-attribution-qa",
+      "title": "Missed Ad Calls and Callback Attribution QA",
+      "url": "https://seo.majmeta.in/ad-guides/missed-ad-calls-callback-attribution-qa/",
+      "topic": "lead attribution",
+      "tags": [
+        "calls",
+        "callbacks",
+        "missed calls",
+        "lead QA"
+      ],
+      "intent": "Separate call attempts, callbacks and unique qualified conversations",
+      "type": "guide",
+      "batch": "daily-2026-12-19",
+      "source": "https://support.google.com/google-ads/answer/6095882"
     }
   ],
   "images": 72,
