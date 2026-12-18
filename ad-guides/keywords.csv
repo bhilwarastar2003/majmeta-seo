@@ -120,3 +120,4 @@ google-ads-gclid-redirect-retention,GCLID redirect retention,Google Ads auto-tag
 email-unsubscribe-suppression-reimport-qa,unsubscribe suppression CRM reimport,transactional versus promotional email,marketing email QA
 meta-carousel-sequence-card-destination-qa,Meta carousel sequence,independent product cards,card destination tracking
 search-console-indexing-state-diagnosis,sitemap success not indexed,crawled currently not indexed,Search Console coverage
+mobile-receipt-picker-permission-qa,iOS PhotosPicker Android Photo Picker,single receipt upload,photo permission QA

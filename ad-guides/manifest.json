@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "count": 248,
-  "guides": 160,
+  "count": 249,
+  "guides": 161,
   "calculators": 3,
   "topics": 7,
   "indexes": 1,
@@ -3976,6 +3976,24 @@
       ],
       "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-blog-search-console-indexing-state-diagnosis.svg",
       "source": "https://support.google.com/webmasters/answer/7440203"
+    },
+    {
+      "id": "MM-00245",
+      "slug": "mobile-receipt-picker-permission-qa",
+      "title": "Mobile Receipt Picker Permission QA",
+      "url": "https://seo.majmeta.in/ad-guides/mobile-receipt-picker-permission-qa/",
+      "topic": "mobile apps",
+      "tags": [
+        "iOS",
+        "Android",
+        "PhotosPicker",
+        "Photo Picker",
+        "privacy"
+      ],
+      "intent": "Test single receipt upload without broad gallery permission",
+      "type": "guide",
+      "batch": "daily-2026-12-18",
+      "source": "https://developer.android.com/training/data-storage/shared/photopicker"
     }
   ],
   "images": 72,

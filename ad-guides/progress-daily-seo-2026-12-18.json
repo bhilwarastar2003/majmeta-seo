@@ -1,14 +1,14 @@
 {
   "date": "2026-12-18",
-  "baseline_commit": "c1fbd10",
-  "baseline_manifest_count": 248,
-  "published_today_before_reconciliation": 30,
+  "baseline_commit": "0fce69c",
+  "baseline_manifest_count": 249,
+  "published_today_before_reconciliation": 31,
   "combined_daily_target": 50,
-  "additional_guides_published": 24,
+  "additional_guides_published": 25,
   "status": "in-progress",
-  "reason": "Thirty distinct pages are confirmed for today, including the Search Console indexing-state diagnosis blog.",
+  "reason": "Thirty-one distinct pages are confirmed for today, including the iOS/Android receipt-picker permission QA guide.",
   "main_site_changed": false,
   "dns_changed": false,
   "search_console": "Unavailable; no submissions made.",
-  "combined_total": 30
+  "combined_total": 31
 }
