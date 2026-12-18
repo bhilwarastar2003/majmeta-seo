@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "count": 243,
+  "count": 244,
   "guides": 157,
   "calculators": 3,
   "topics": 7,
@@ -3894,6 +3894,21 @@
       "type": "guide",
       "batch": "daily-2026-12-18",
       "source": "https://www.rfc-editor.org/rfc/rfc5321"
+    },
+    {
+      "id": "MM-B023",
+      "slug": "search-console-position-clicks-mix",
+      "title": "Why Average Position Improves While Clicks Fall",
+      "url": "https://seo.majmeta.in/blogs/search-console-position-clicks-mix/",
+      "topic": "blog",
+      "tags": [
+        "Search Console",
+        "average position",
+        "clicks",
+        "measurement"
+      ],
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-blog-search-console-position-clicks-mix.svg",
+      "source": "https://support.google.com/webmasters/answer/7042828?hl=en"
     }
   ],
   "images": 72,
@@ -4134,5 +4149,5 @@
       "source": "https://support.google.com/google-ads/answer/11182074?hl=en"
     }
   ],
-  "blogCount": 22
+  "blogCount": 23
 }
