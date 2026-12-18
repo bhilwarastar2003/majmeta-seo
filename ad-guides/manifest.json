@@ -1,11 +1,26 @@
 {
   "version": 2,
-  "count": 253,
-  "guides": 165,
+  "count": 254,
+  "guides": 166,
   "calculators": 3,
   "topics": 7,
   "indexes": 1,
-  "pages": [
+  "pages": [{
+  "id": "MM-00250",
+  "slug": "cost-per-attended-demo",
+  "title": "Cost per Attended Demo: Which Campaign Actually Filled the Calendar?",
+  "url": "https://seo.majmeta.in/ad-guides/cost-per-attended-demo/",
+  "topic": "Lead generation",
+  "tags": [
+    "attendance",
+    "demo cost"
+  ],
+  "intent": "Compare attended demo costs",
+  "type": "guide",
+  "batch": "daily-2026-12-19",
+  "source": "https://knowledge.hubspot.com/properties/hubspots-default-activity-properties",
+  "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-cost-per-attended-demo.svg"
+},
     {
       "id": "MM-B020",
       "slug": "hero-image-lcp-delay",

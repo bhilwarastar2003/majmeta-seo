@@ -125,3 +125,4 @@ store-locator-geolocation-fallback-qa,geolocation denied store locator,manual PI
 qr-poster-campaign-attribution-qa,QR poster campaign attribution,scans sessions leads,UTM physical location
 missed-ad-calls-callback-attribution-qa,missed ad calls callbacks,phone lead attribution,unique qualified conversations
 MM-00249,Lead value,Expected lead value CRM,probability / contribution,Estimate value from mature cohorts,https://seo.majmeta.in/ad-guides/google-ads-crm-expected-lead-value-cohorts/,https://support.google.com/google-ads/answer/7012522
+MM-00250,Lead generation,Cost per attended demo,show rate / cancellations,Compare booked and completed demos,https://seo.majmeta.in/ad-guides/cost-per-attended-demo/,https://knowledge.hubspot.com/properties/hubspots-default-activity-properties
