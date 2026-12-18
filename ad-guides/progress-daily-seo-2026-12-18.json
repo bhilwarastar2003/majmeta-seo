@@ -1,14 +1,14 @@
 {
   "date": "2026-12-18",
-  "baseline_commit": "c6d9687",
-  "baseline_manifest_count": 235,
-  "published_today_before_reconciliation": 17,
+  "baseline_commit": "34358ba",
+  "baseline_manifest_count": 236,
+  "published_today_before_reconciliation": 18,
   "combined_daily_target": 50,
-  "additional_guides_published": 14,
+  "additional_guides_published": 15,
   "status": "in-progress",
-  "reason": "Seventeen distinct pages are confirmed for today, including the CRM lead CSV import acceptance guide.",
+  "reason": "Eighteen distinct pages are confirmed for today, including the synthetic Google Ads lead-form webhook acceptance guide.",
   "main_site_changed": false,
   "dns_changed": false,
   "search_console": "Unavailable; no submissions made.",
-  "combined_total": 17
+  "combined_total": 18
 }

@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "count": 235,
-  "guides": 150,
+  "count": 236,
+  "guides": 151,
   "calculators": 3,
   "topics": 7,
   "indexes": 1,
@@ -3759,6 +3759,23 @@
       "type": "guide",
       "batch": "daily-2026-12-18",
       "source": "https://www.rfc-editor.org/rfc/rfc4180"
+    },
+    {
+      "id": "MM-00235",
+      "slug": "google-ads-lead-form-webhook-acceptance",
+      "title": "Google Ads Lead Form Webhook Acceptance Test",
+      "url": "https://seo.majmeta.in/ad-guides/google-ads-lead-form-webhook-acceptance/",
+      "topic": "leads",
+      "tags": [
+        "Google Ads",
+        "lead forms",
+        "webhooks",
+        "CRM"
+      ],
+      "intent": "Test is_test filtering, repeated lead IDs and safe routing",
+      "type": "guide",
+      "batch": "daily-2026-12-18",
+      "source": "https://developers.google.com/google-ads/api/docs/lead-form-extensions/webhook"
     }
   ],
   "images": 72,
