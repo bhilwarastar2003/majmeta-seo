@@ -1,14 +1,14 @@
 {
   "date": "2026-12-18",
-  "baseline_commit": "dd476ef",
-  "baseline_manifest_count": 244,
-  "published_today_before_reconciliation": 26,
+  "baseline_commit": "bbc7019",
+  "baseline_manifest_count": 245,
+  "published_today_before_reconciliation": 27,
   "combined_daily_target": 50,
-  "additional_guides_published": 21,
+  "additional_guides_published": 22,
   "status": "in-progress",
-  "reason": "Twenty-six distinct pages are confirmed for today, including the Search Console position-versus-clicks mix blog.",
+  "reason": "Twenty-seven distinct pages are confirmed for today, including the synthetic GCLID redirect-retention guide.",
   "main_site_changed": false,
   "dns_changed": false,
   "search_console": "Unavailable; no submissions made.",
-  "combined_total": 26
+  "combined_total": 27
 }

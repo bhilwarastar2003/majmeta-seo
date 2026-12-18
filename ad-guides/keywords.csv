@@ -116,3 +116,4 @@ MM-00239,Shopping ads,Merchant Center shipping mismatch,India PIN shipping / fre
 merchant-center-gtin-mpn-identifier-exists,GTIN MPN identifier_exists,Merchant Center identifiers,handmade product feed
 website-enquiry-notification-trace,website form email missing,notification queue delivery status,enquiry backup routing
 search-console-position-clicks-mix,average position clicks fall,Search Console weighted position,SEO impressions CTR
+google-ads-gclid-redirect-retention,GCLID redirect retention,Google Ads auto-tagging,landing page redirect tracking

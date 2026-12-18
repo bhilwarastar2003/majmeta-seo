@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "count": 244,
-  "guides": 157,
+  "count": 245,
+  "guides": 158,
   "calculators": 3,
   "topics": 7,
   "indexes": 1,
@@ -3909,6 +3909,23 @@
       ],
       "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-blog-search-console-position-clicks-mix.svg",
       "source": "https://support.google.com/webmasters/answer/7042828?hl=en"
+    },
+    {
+      "id": "MM-00242",
+      "slug": "google-ads-gclid-redirect-retention",
+      "title": "GCLID Retention Through Landing-Page Redirects",
+      "url": "https://seo.majmeta.in/ad-guides/google-ads-gclid-redirect-retention/",
+      "topic": "Google Ads",
+      "tags": [
+        "GCLID",
+        "auto-tagging",
+        "redirects",
+        "tracking"
+      ],
+      "intent": "Test auto-tagging value retention through redirects",
+      "type": "guide",
+      "batch": "daily-2026-12-18",
+      "source": "https://support.google.com/google-ads/answer/9744275"
     }
   ],
   "images": 72,
