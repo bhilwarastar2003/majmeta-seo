@@ -1,14 +1,14 @@
 {
   "date": "2026-12-18",
-  "baseline_commit": "be60a69",
-  "baseline_manifest_count": 232,
-  "published_today_before_reconciliation": 14,
+  "baseline_commit": "92e2337",
+  "baseline_manifest_count": 233,
+  "published_today_before_reconciliation": 15,
   "combined_daily_target": 50,
-  "additional_guides_published": 11,
+  "additional_guides_published": 12,
   "status": "in-progress",
-  "reason": "Fourteen distinct pages are confirmed for today, including the paid brand traffic incrementality blog.",
+  "reason": "Fifteen distinct pages are confirmed for today, including the UK–India daylight-saving dayparting guide.",
   "main_site_changed": false,
   "dns_changed": false,
   "search_console": "Unavailable; no submissions made.",
-  "combined_total": 14
+  "combined_total": 15
 }

@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "count": 232,
-  "guides": 147,
+  "count": 233,
+  "guides": 148,
   "calculators": 3,
   "topics": 7,
   "indexes": 1,
@@ -3708,6 +3708,24 @@
       ],
       "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-blog-paid-brand-traffic-organic-incrementality.svg",
       "source": "https://searchengineland.com/paid-search-test-organic-traffic-485023"
+    },
+    {
+      "id": "MM-00232",
+      "slug": "google-ads-uk-india-dayparting-dst",
+      "title": "Google Ads UK–India Dayparting and DST Audit",
+      "url": "https://seo.majmeta.in/ad-guides/google-ads-uk-india-dayparting-dst/",
+      "topic": "Google Ads",
+      "tags": [
+        "dayparting",
+        "UK",
+        "India",
+        "DST",
+        "international"
+      ],
+      "intent": "Audit international ad schedules across British Summer Time changes",
+      "type": "guide",
+      "batch": "daily-2026-12-18",
+      "source": "https://support.google.com/google-ads/answer/6372656"
     }
   ],
   "images": 72,

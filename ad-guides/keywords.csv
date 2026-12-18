@@ -104,3 +104,4 @@ MM-B020,Blog,Hero image LCP delay,mobile performance / request timing,Diagnose s
 MM-00230,Android,Offline field service sync conflicts,two device edits / retry,Check conflict resolution,https://seo.majmeta.in/ad-guides/android-offline-field-service-sync-conflicts/,https://developer.android.com/topic/architecture/data-layer/offline-first
 web-app-passkey-autofill-fallback,web app passkey autofill,device fallback authentication,passkeys QA,web apps
 paid-brand-traffic-organic-incrementality,paid brand traffic organic replacement,brand incrementality test,paid search organic cannibalization
+google-ads-uk-india-dayparting-dst,Google Ads UK India schedule,British Summer Time ad scheduling,international dayparting
