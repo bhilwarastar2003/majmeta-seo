@@ -1,11 +1,26 @@
 {
   "version": 2,
-  "count": 224,
-  "guides": 141,
+  "count": 225,
+  "guides": 142,
   "calculators": 3,
   "topics": 7,
   "indexes": 1,
-  "pages": [
+  "pages": [{
+  "id": "MM-00225",
+  "slug": "android-order-alert-permission",
+  "title": "Android Order Alerts: A Notification Permission Test",
+  "url": "https://seo.majmeta.in/ad-guides/android-order-alert-permission/",
+  "topic": "Android",
+  "tags": [
+    "notifications",
+    "order tracking"
+  ],
+  "intent": "Test dispatch alerts after permission decisions",
+  "type": "guide",
+  "batch": "daily-2026-12-18",
+  "source": "https://developer.android.com/develop/ui/views/notifications/notification-permission",
+  "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-android-order-alert-permission.svg"
+},
     {
       "id": "MM-000001",
       "slug": "instagram-reels-hook-rate",
