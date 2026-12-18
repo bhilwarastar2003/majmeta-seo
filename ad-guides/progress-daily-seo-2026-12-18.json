@@ -1,14 +1,14 @@
 {
   "date": "2026-12-18",
-  "baseline_commit": "1e006c5",
-  "baseline_manifest_count": 238,
-  "published_today_before_reconciliation": 20,
+  "baseline_commit": "d67e53b",
+  "baseline_manifest_count": 239,
+  "published_today_before_reconciliation": 21,
   "combined_daily_target": 50,
   "additional_guides_published": 17,
   "status": "in-progress",
-  "reason": "Twenty distinct pages are confirmed for today, including the web-app double-booking prevention guide.",
+  "reason": "Twenty-one distinct pages are confirmed for today, including the free-directory link audit blog.",
   "main_site_changed": false,
   "dns_changed": false,
   "search_console": "Unavailable; no submissions made.",
-  "combined_total": 20
+  "combined_total": 21
 }

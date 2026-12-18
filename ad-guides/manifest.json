@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "count": 238,
+  "count": 239,
   "guides": 153,
   "calculators": 3,
   "topics": 7,
@@ -3810,6 +3810,21 @@
       "type": "guide",
       "batch": "daily-2026-12-18",
       "source": "https://support.google.com/calendar/answer/10729749"
+    },
+    {
+      "id": "MM-B022",
+      "slug": "free-directory-link-audit-india",
+      "title": "How to Audit Free Directory Links in India",
+      "url": "https://seo.majmeta.in/blogs/free-directory-link-audit-india/",
+      "topic": "blog",
+      "tags": [
+        "SEO",
+        "citations",
+        "India",
+        "link audit"
+      ],
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-blog-free-directory-link-audit-india.svg",
+      "source": "https://developers.google.com/search/docs/essentials/spam-policies"
     }
   ],
   "images": 72,
@@ -4050,5 +4065,5 @@
       "source": "https://support.google.com/google-ads/answer/11182074?hl=en"
     }
   ],
-  "blogCount": 21
+  "blogCount": 22
 }
