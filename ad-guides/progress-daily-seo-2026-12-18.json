@@ -1,14 +1,14 @@
 {
   "date": "2026-12-18",
-  "baseline_commit": "1d650c7",
-  "baseline_manifest_count": 226,
-  "published_today_before_reconciliation": 8,
+  "baseline_commit": "b8bd77a",
+  "baseline_manifest_count": 227,
+  "published_today_before_reconciliation": 9,
   "combined_daily_target": 50,
-  "additional_guides_published": 8,
+  "additional_guides_published": 9,
   "status": "in-progress",
-  "reason": "One blog and eight guides including checkout address autofill.",
+  "reason": "One blog and nine guides including dynamic purchase values.",
   "main_site_changed": false,
   "dns_changed": false,
   "search_console": "Unavailable; no submissions made.",
-  "combined_total": 9
+  "combined_total": 10
 }

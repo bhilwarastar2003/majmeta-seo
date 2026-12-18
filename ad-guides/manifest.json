@@ -1,11 +1,26 @@
 {
   "version": 2,
-  "count": 227,
-  "guides": 144,
+  "count": 228,
+  "guides": 145,
   "calculators": 3,
   "topics": 7,
   "indexes": 1,
   "pages": [{
+  "id": "MM-00228",
+  "slug": "google-ads-dynamic-order-value",
+  "title": "Google Ads Purchase Values: Test Two Orders Before Bidding",
+  "url": "https://seo.majmeta.in/ad-guides/google-ads-dynamic-order-value/",
+  "topic": "Google Ads",
+  "tags": [
+    "purchase tracking",
+    "order values"
+  ],
+  "intent": "Test dynamic purchase values",
+  "type": "guide",
+  "batch": "daily-2026-12-18",
+  "source": "https://support.google.com/google-ads/answer/6095947?hl=en",
+  "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-google-ads-dynamic-order-value.svg"
+},{
   "id": "MM-00227",
   "slug": "checkout-address-autofill",
   "title": "Checkout Address Autofill: Can Shoppers Correct a Delivery Address?",
