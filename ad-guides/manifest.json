@@ -1,11 +1,26 @@
 {
   "version": 2,
-  "count": 226,
-  "guides": 143,
+  "count": 227,
+  "guides": 144,
   "calculators": 3,
   "topics": 7,
   "indexes": 1,
   "pages": [{
+  "id": "MM-00227",
+  "slug": "checkout-address-autofill",
+  "title": "Checkout Address Autofill: Can Shoppers Correct a Delivery Address?",
+  "url": "https://seo.majmeta.in/ad-guides/checkout-address-autofill/",
+  "topic": "Website",
+  "tags": [
+    "checkout",
+    "autofill"
+  ],
+  "intent": "Verify shipping address corrections",
+  "type": "guide",
+  "batch": "daily-2026-12-18",
+  "source": "https://web.dev/articles/payment-and-address-form-best-practices",
+  "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-checkout-address-autofill.svg"
+},{
   "id": "MM-00226",
   "slug": "ios-restore-purchases-test",
   "title": "iOS Restore Purchases: A StoreKit Acceptance Test",
