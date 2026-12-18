@@ -1,14 +1,14 @@
 {
   "date": "2026-12-18",
-  "baseline_commit": "33475fb",
-  "baseline_manifest_count": 241,
-  "published_today_before_reconciliation": 23,
+  "baseline_commit": "b7133ef",
+  "baseline_manifest_count": 242,
+  "published_today_before_reconciliation": 24,
   "combined_daily_target": 50,
-  "additional_guides_published": 19,
+  "additional_guides_published": 20,
   "status": "in-progress",
-  "reason": "Twenty-three distinct pages are confirmed for today, including the Merchant Center shipping-versus-checkout mismatch guide.",
+  "reason": "Twenty-four distinct pages are confirmed for today, including the Merchant Center GTIN/MPN/identifier_exists guide.",
   "main_site_changed": false,
   "dns_changed": false,
   "search_console": "Unavailable; no submissions made.",
-  "combined_total": 23
+  "combined_total": 24
 }

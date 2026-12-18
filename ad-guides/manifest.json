@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "count": 241,
-  "guides": 155,
+  "count": 242,
+  "guides": 156,
   "calculators": 3,
   "topics": 7,
   "indexes": 1,
@@ -3860,6 +3860,23 @@
       "type": "guide",
       "batch": "daily-2026-12-18",
       "source": "https://support.google.com/merchants/answer/6069284"
+    },
+    {
+      "id": "MM-00240",
+      "slug": "merchant-center-gtin-mpn-identifier-exists",
+      "title": "Merchant Center GTIN, MPN or identifier_exists?",
+      "url": "https://seo.majmeta.in/ad-guides/merchant-center-gtin-mpn-identifier-exists/",
+      "topic": "Shopping ads",
+      "tags": [
+        "Merchant Center",
+        "GTIN",
+        "MPN",
+        "product identifiers"
+      ],
+      "intent": "Choose truthful product identifiers for branded and handmade goods",
+      "type": "guide",
+      "batch": "daily-2026-12-18",
+      "source": "https://support.google.com/merchants/answer/6324461"
     }
   ],
   "images": 72,
