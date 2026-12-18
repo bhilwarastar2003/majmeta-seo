@@ -118,3 +118,4 @@ website-enquiry-notification-trace,website form email missing,notification queue
 search-console-position-clicks-mix,average position clicks fall,Search Console weighted position,SEO impressions CTR
 google-ads-gclid-redirect-retention,GCLID redirect retention,Google Ads auto-tagging,landing page redirect tracking
 email-unsubscribe-suppression-reimport-qa,unsubscribe suppression CRM reimport,transactional versus promotional email,marketing email QA
+meta-carousel-sequence-card-destination-qa,Meta carousel sequence,independent product cards,card destination tracking

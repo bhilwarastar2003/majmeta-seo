@@ -1,14 +1,14 @@
 {
   "date": "2026-12-18",
-  "baseline_commit": "a83614b",
-  "baseline_manifest_count": 246,
-  "published_today_before_reconciliation": 28,
+  "baseline_commit": "0b9722c",
+  "baseline_manifest_count": 247,
+  "published_today_before_reconciliation": 29,
   "combined_daily_target": 50,
-  "additional_guides_published": 23,
+  "additional_guides_published": 24,
   "status": "in-progress",
-  "reason": "Twenty-eight distinct pages are confirmed for today, including the synthetic email suppression reimport QA guide.",
+  "reason": "Twenty-nine distinct pages are confirmed for today, including the Meta carousel sequence and destination QA guide.",
   "main_site_changed": false,
   "dns_changed": false,
   "search_console": "Unavailable; no submissions made.",
-  "combined_total": 28
+  "combined_total": 29
 }

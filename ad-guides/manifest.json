@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "count": 246,
-  "guides": 159,
+  "count": 247,
+  "guides": 160,
   "calculators": 3,
   "topics": 7,
   "indexes": 1,
@@ -3944,6 +3944,23 @@
       "type": "guide",
       "batch": "daily-2026-12-18",
       "source": "https://www.rfc-editor.org/rfc/rfc5321"
+    },
+    {
+      "id": "MM-00244",
+      "slug": "meta-carousel-sequence-card-destination-qa",
+      "title": "Meta Carousel Sequence and Destination QA",
+      "url": "https://seo.majmeta.in/ad-guides/meta-carousel-sequence-card-destination-qa/",
+      "topic": "Meta Ads",
+      "tags": [
+        "carousel",
+        "creative QA",
+        "destinations",
+        "tracking"
+      ],
+      "intent": "Test sequence versus independent cards and card-specific destinations",
+      "type": "guide",
+      "batch": "daily-2026-12-18",
+      "source": "https://www.facebook.com/business/help/103816146375741"
     }
   ],
   "images": 72,
