@@ -1,14 +1,14 @@
 {
   "date": "2026-12-18",
-  "baseline_commit": "0fce69c",
-  "baseline_manifest_count": 249,
-  "published_today_before_reconciliation": 31,
+  "baseline_commit": "83b9e57",
+  "baseline_manifest_count": 250,
+  "published_today_before_reconciliation": 32,
   "combined_daily_target": 50,
-  "additional_guides_published": 25,
+  "additional_guides_published": 26,
   "status": "in-progress",
-  "reason": "Thirty-one distinct pages are confirmed for today, including the iOS/Android receipt-picker permission QA guide.",
+  "reason": "Thirty-two distinct pages are confirmed for today, including the store-locator geolocation fallback guide.",
   "main_site_changed": false,
   "dns_changed": false,
   "search_console": "Unavailable; no submissions made.",
-  "combined_total": 31
+  "combined_total": 32
 }

@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "count": 249,
-  "guides": 161,
+  "count": 250,
+  "guides": 162,
   "calculators": 3,
   "topics": 7,
   "indexes": 1,
@@ -3994,6 +3994,23 @@
       "type": "guide",
       "batch": "daily-2026-12-18",
       "source": "https://developer.android.com/training/data-storage/shared/photopicker"
+    },
+    {
+      "id": "MM-00246",
+      "slug": "store-locator-geolocation-fallback-qa",
+      "title": "Store Locator Geolocation Fallback QA",
+      "url": "https://seo.majmeta.in/ad-guides/store-locator-geolocation-fallback-qa/",
+      "topic": "web apps",
+      "tags": [
+        "store locator",
+        "geolocation",
+        "PIN search",
+        "mobile QA"
+      ],
+      "intent": "Test geolocation denied, stale and timeout fallback states",
+      "type": "guide",
+      "batch": "daily-2026-12-18",
+      "source": "https://developer.mozilla.org/en-US/docs/Web/API/Geolocation_API"
     }
   ],
   "images": 72,
