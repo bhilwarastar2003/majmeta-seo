@@ -1,41 +1,43 @@
 {
   "version": 2,
-  "count": 255,
-  "guides": 167,
+  "count": 256,
+  "guides": 168,
   "calculators": 3,
   "topics": 7,
   "indexes": 1,
-  "pages": [{
-  "id": "MM-00251",
-  "slug": "saas-cac-payback-period",
-  "title": "SaaS CAC Payback: When Does a New Customer Cover Acquisition Costs?",
-  "url": "https://seo.majmeta.in/ad-guides/saas-cac-payback-period/",
-  "topic": "Lead generation",
-  "tags": [
-    "CAC",
-    "payback"
-  ],
-  "intent": "Calculate acquisition payback",
-  "type": "guide",
-  "batch": "daily-2026-12-19",
-  "source": "https://stripe.com/ae/resources/more/what-is-the-cac-payback-period",
-  "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-saas-cac-payback-period.svg"
-},{
-  "id": "MM-00250",
-  "slug": "cost-per-attended-demo",
-  "title": "Cost per Attended Demo: Which Campaign Actually Filled the Calendar?",
-  "url": "https://seo.majmeta.in/ad-guides/cost-per-attended-demo/",
-  "topic": "Lead generation",
-  "tags": [
-    "attendance",
-    "demo cost"
-  ],
-  "intent": "Compare attended demo costs",
-  "type": "guide",
-  "batch": "daily-2026-12-19",
-  "source": "https://knowledge.hubspot.com/properties/hubspots-default-activity-properties",
-  "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-cost-per-attended-demo.svg"
-},
+  "pages": [
+    {
+      "id": "MM-00251",
+      "slug": "saas-cac-payback-period",
+      "title": "SaaS CAC Payback: When Does a New Customer Cover Acquisition Costs?",
+      "url": "https://seo.majmeta.in/ad-guides/saas-cac-payback-period/",
+      "topic": "Lead generation",
+      "tags": [
+        "CAC",
+        "payback"
+      ],
+      "intent": "Calculate acquisition payback",
+      "type": "guide",
+      "batch": "daily-2026-12-19",
+      "source": "https://stripe.com/ae/resources/more/what-is-the-cac-payback-period",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-saas-cac-payback-period.svg"
+    },
+    {
+      "id": "MM-00250",
+      "slug": "cost-per-attended-demo",
+      "title": "Cost per Attended Demo: Which Campaign Actually Filled the Calendar?",
+      "url": "https://seo.majmeta.in/ad-guides/cost-per-attended-demo/",
+      "topic": "Lead generation",
+      "tags": [
+        "attendance",
+        "demo cost"
+      ],
+      "intent": "Compare attended demo costs",
+      "type": "guide",
+      "batch": "daily-2026-12-19",
+      "source": "https://knowledge.hubspot.com/properties/hubspots-default-activity-properties",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-cost-per-attended-demo.svg"
+    },
     {
       "id": "MM-B020",
       "slug": "hero-image-lcp-delay",
@@ -4092,6 +4094,23 @@
       "type": "guide",
       "batch": "daily-2026-12-19",
       "source": "https://support.google.com/google-ads/answer/7012522"
+    },
+    {
+      "id": "MM-00250",
+      "slug": "meta-reach-overlap-unique-users-range",
+      "title": "Why Daily Reach Does Not Add to Unique Users",
+      "url": "https://seo.majmeta.in/ad-guides/meta-reach-overlap-unique-users-range/",
+      "topic": "Meta Ads",
+      "tags": [
+        "reach",
+        "unique users",
+        "overlap",
+        "reporting"
+      ],
+      "intent": "Avoid overcounting unique users across ad-set reach rows",
+      "type": "guide",
+      "batch": "daily-2026-12-19",
+      "source": "https://www.facebook.com/business/help/193677450678703"
     }
   ],
   "images": 72,
