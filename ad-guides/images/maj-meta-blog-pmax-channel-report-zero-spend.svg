@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Performance Max channel report diagnosis</title>
+  <desc id="desc">A MAJ Meta diagram showing a zero-spend channel row branching into budget, eligibility, and reporting checks.</desc>
+  <rect width="1200" height="675" rx="28" fill="#101b36"/>
+  <rect x="42" y="42" width="1116" height="591" rx="22" fill="#172653" stroke="#36d1c4" stroke-width="3"/>
+  <text x="78" y="112" fill="#ffffff" font-family="Arial,sans-serif" font-size="38" font-weight="700">Performance Max channel report</text>
+  <text x="78" y="151" fill="#b9c9ef" font-family="Arial,sans-serif" font-size="22">Zero spend is a diagnostic signal, not a budget verdict</text>
+  <rect x="78" y="205" width="300" height="125" rx="16" fill="#243b78"/>
+  <text x="105" y="247" fill="#36d1c4" font-family="Arial,sans-serif" font-size="21" font-weight="700">CHANNEL ROW</text>
+  <text x="105" y="286" fill="#ffffff" font-family="Arial,sans-serif" font-size="27">YouTube: ₹0 spend</text>
+  <path d="M378 267 H470" stroke="#36d1c4" stroke-width="6"/>
+  <path d="M458 253 L480 267 L458 281" fill="none" stroke="#36d1c4" stroke-width="6"/>
+  <rect x="505" y="185" width="270" height="92" rx="14" fill="#284d70"/>
+  <text x="530" y="222" fill="#ffffff" font-family="Arial,sans-serif" font-size="22" font-weight="700">1. Eligibility</text>
+  <text x="530" y="254" fill="#d9f7f3" font-family="Arial,sans-serif" font-size="18">Policy, asset, geo, inventory</text>
+  <rect x="505" y="295" width="270" height="92" rx="14" fill="#284d70"/>
+  <text x="530" y="332" fill="#ffffff" font-family="Arial,sans-serif" font-size="22" font-weight="700">2. Delivery</text>
+  <text x="530" y="364" fill="#d9f7f3" font-family="Arial,sans-serif" font-size="18">Budget, bid, audience, dates</text>
+  <rect x="505" y="405" width="270" height="92" rx="14" fill="#284d70"/>
+  <text x="530" y="442" fill="#ffffff" font-family="Arial,sans-serif" font-size="22" font-weight="700">3. Reporting</text>
+  <text x="530" y="474" fill="#d9f7f3" font-family="Arial,sans-serif" font-size="18">Range, attribution, filters</text>
+  <path d="M775 341 H850" stroke="#ffcc66" stroke-width="6"/>
+  <path d="M838 327 L860 341 L838 355" fill="none" stroke="#ffcc66" stroke-width="6"/>
+  <rect x="884" y="240" width="210" height="205" rx="16" fill="#ffcc66"/>
+  <text x="910" y="283" fill="#101b36" font-family="Arial,sans-serif" font-size="22" font-weight="700">Decision</text>
+  <text x="910" y="324" fill="#101b36" font-family="Arial,sans-serif" font-size="19">Fix verified</text>
+  <text x="910" y="351" fill="#101b36" font-family="Arial,sans-serif" font-size="19">delivery issues;</text>
+  <text x="910" y="378" fill="#101b36" font-family="Arial,sans-serif" font-size="19">do not cut budget</text>
+  <text x="910" y="405" fill="#101b36" font-family="Arial,sans-serif" font-size="19">from one row alone.</text>
+  <text x="78" y="570" fill="#b9c9ef" font-family="Arial,sans-serif" font-size="18">MAJ Meta · practical measurement and campaign QA</text>
+</svg>
