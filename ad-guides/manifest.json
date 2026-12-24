@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "count": 259,
-  "guides": 171,
+  "count": 260,
+  "guides": 172,
   "calculators": 3,
   "topics": 7,
   "indexes": 1,
@@ -4162,6 +4162,23 @@
       "type": "guide",
       "batch": "daily-2026-12-24",
       "source": "https://support.google.com/google-ads/answer/2472708"
+    },
+    {
+      "id": "MM-00254",
+      "slug": "youtube-ads-engaged-view-vs-view-through-conversions",
+      "title": "Engaged-View vs View-Through Conversions",
+      "url": "https://seo.majmeta.in/ad-guides/youtube-ads-engaged-view-vs-view-through-conversions/",
+      "topic": "YouTube Ads",
+      "tags": [
+        "YouTube Ads",
+        "engaged view",
+        "view through",
+        "conversions"
+      ],
+      "intent": "Keep video conversion paths separate in reporting",
+      "type": "guide",
+      "batch": "daily-2026-12-24",
+      "source": "https://support.google.com/google-ads/answer/1722022"
     }
   ],
   "images": 72,
