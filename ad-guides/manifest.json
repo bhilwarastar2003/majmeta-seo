@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "count": 256,
-  "guides": 168,
+  "count": 257,
+  "guides": 169,
   "calculators": 3,
   "topics": 7,
   "indexes": 1,
@@ -4111,6 +4111,23 @@
       "type": "guide",
       "batch": "daily-2026-12-19",
       "source": "https://www.facebook.com/business/help/193677450678703"
+    },
+    {
+      "id": "MM-00251",
+      "slug": "google-ads-lead-form-vs-landing-qualified-enquiry-test",
+      "title": "Lead Form vs Landing Page Qualified Enquiry Test",
+      "url": "https://seo.majmeta.in/ad-guides/google-ads-lead-form-vs-landing-qualified-enquiry-test/",
+      "topic": "Google Ads",
+      "tags": [
+        "lead forms",
+        "landing pages",
+        "qualified enquiries",
+        "experiments"
+      ],
+      "intent": "Compare lead paths using qualified enquiries instead of submissions alone",
+      "type": "guide",
+      "batch": "daily-2026-12-19",
+      "source": "https://support.google.com/google-ads/answer/1704418"
     }
   ],
   "images": 72,
