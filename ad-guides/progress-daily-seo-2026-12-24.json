@@ -1,13 +1,13 @@
 {
   "date": "2026-12-24",
   "baseline_commit": "4bbadf5",
-  "baseline_manifest_count": 258,
-  "published_today_before_reconciliation": 2,
-  "additional_guides_published": 2,
-  "combined_total": 2,
+  "baseline_manifest_count": 259,
+  "published_today_before_reconciliation": 3,
+  "additional_guides_published": 3,
+  "combined_total": 3,
   "combined_daily_target": 50,
   "status": "in-progress",
-  "reason": "Two distinct pages are confirmed for 24 December, including the Search Partners versus Google Search segmentation guide.",
+  "reason": "Three distinct pages are confirmed for 24 December, including the search-term match-type interpretation guide.",
   "main_site_changed": false,
   "dns_changed": false,
   "search_console": "Unavailable; no submissions made."

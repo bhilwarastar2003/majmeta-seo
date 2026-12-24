@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "count": 258,
-  "guides": 170,
+  "count": 259,
+  "guides": 171,
   "calculators": 3,
   "topics": 7,
   "indexes": 1,
@@ -4145,6 +4145,23 @@
       "type": "guide",
       "batch": "daily-2026-12-24",
       "source": "https://support.google.com/google-ads/answer/1722047"
+    },
+    {
+      "id": "MM-00253",
+      "slug": "google-ads-search-term-match-type-column-vs-keyword",
+      "title": "Search Term Match Type vs Keyword Match Type",
+      "url": "https://seo.majmeta.in/ad-guides/google-ads-search-term-match-type-column-vs-keyword/",
+      "topic": "Google Ads",
+      "tags": [
+        "search terms",
+        "match types",
+        "close variants",
+        "Google Ads"
+      ],
+      "intent": "Interpret observed search-term match type separately from keyword configuration",
+      "type": "guide",
+      "batch": "daily-2026-12-24",
+      "source": "https://support.google.com/google-ads/answer/2472708"
     }
   ],
   "images": 72,
