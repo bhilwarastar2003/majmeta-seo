@@ -1,13 +1,13 @@
 {
   "date": "2026-12-24",
   "baseline_commit": "4bbadf5",
-  "baseline_manifest_count": 260,
-  "published_today_before_reconciliation": 4,
-  "additional_guides_published": 4,
-  "combined_total": 4,
+  "baseline_manifest_count": 261,
+  "published_today_before_reconciliation": 5,
+  "additional_guides_published": 5,
+  "combined_total": 5,
   "combined_daily_target": 50,
   "status": "in-progress",
-  "reason": "Four distinct pages are confirmed for 24 December, including the YouTube engaged-view versus view-through conversion guide.",
+  "reason": "Five distinct pages are confirmed for 24 December, including the Google Ads/CRM timezone reconciliation guide.",
   "main_site_changed": false,
   "dns_changed": false,
   "search_console": "Unavailable; no submissions made."
