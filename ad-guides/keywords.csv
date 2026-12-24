@@ -134,3 +134,5 @@ google-ads-search-term-match-type-column-vs-keyword,search term report match typ
 youtube-ads-engaged-view-vs-view-through-conversions,engaged view conversions,view through conversions,YouTube Ads reporting
 google-ads-crm-daily-report-timezone-reconciliation,Google Ads CRM timezone,IST midnight conversion date,click date reconciliation
 pmax-channel-report-zero-spend,Performance Max channel report,zero spend channel diagnostics,Google Ads channel reporting
+android-edge-to-edge-inset-checkout-qa,Android Edge-to-Edge Insets: Checkout Button QA,Android app development,Test checkout actions above gesture and three-button navigation,https://developer.android.com/develop/ui/views/layout/edge-to-edge,daily-2026-12-24,MM-00256
+ios-dynamic-type-booking-qa,iOS Dynamic Type: Booking Screen Accessibility QA,iOS app development,Test booking screens at large text sizes without truncation,https://developer.apple.com/design/human-interface-guidelines/accessibility,daily-2026-12-24,MM-00257

@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "count": 262,
-  "guides": 173,
+  "count": 264,
+  "guides": 175,
   "calculators": 3,
   "topics": 7,
   "indexes": 1,
@@ -4197,9 +4197,45 @@
       "type": "guide",
       "batch": "daily-2026-12-24",
       "source": "https://support.google.com/google-ads/answer/2454064"
+    },
+    {
+      "id": "MM-00256",
+      "slug": "android-edge-to-edge-inset-checkout-qa",
+      "title": "Android Edge-to-Edge Insets: Checkout Button QA",
+      "url": "https://seo.majmeta.in/ad-guides/android-edge-to-edge-inset-checkout-qa/",
+      "topic": "Android app development",
+      "tags": [
+        "Android",
+        "edge-to-edge",
+        "insets",
+        "checkout accessibility"
+      ],
+      "intent": "Test checkout actions above gesture and three-button navigation",
+      "type": "guide",
+      "batch": "daily-2026-12-24",
+      "source": "https://developer.android.com/develop/ui/views/layout/edge-to-edge",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-android-edge-to-edge-inset-qa.svg"
+    },
+    {
+      "id": "MM-00257",
+      "slug": "ios-dynamic-type-booking-qa",
+      "title": "iOS Dynamic Type: Booking Screen Accessibility QA",
+      "url": "https://seo.majmeta.in/ad-guides/ios-dynamic-type-booking-qa/",
+      "topic": "iOS app development",
+      "tags": [
+        "iOS",
+        "Dynamic Type",
+        "accessibility",
+        "booking"
+      ],
+      "intent": "Test booking screens at large text sizes without truncation",
+      "type": "guide",
+      "batch": "daily-2026-12-24",
+      "source": "https://developer.apple.com/design/human-interface-guidelines/accessibility",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-ios-dynamic-type-booking-qa.svg"
     }
   ],
-  "images": 73,
+  "images": 75,
   "blogs": [
     {
       "id": "MM-B001",
