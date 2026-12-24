@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "count": 257,
-  "guides": 169,
+  "count": 258,
+  "guides": 170,
   "calculators": 3,
   "topics": 7,
   "indexes": 1,
@@ -4128,6 +4128,23 @@
       "type": "guide",
       "batch": "daily-2026-12-24",
       "source": "https://support.google.com/google-ads/answer/1704418"
+    },
+    {
+      "id": "MM-00252",
+      "slug": "google-ads-search-partners-lead-quality-segmentation",
+      "title": "Search Partners vs Google Search Lead Quality Segmentation",
+      "url": "https://seo.majmeta.in/ad-guides/google-ads-search-partners-lead-quality-segmentation/",
+      "topic": "Google Ads",
+      "tags": [
+        "Search Partners",
+        "Google Search",
+        "lead quality",
+        "segmentation"
+      ],
+      "intent": "Compare network-level qualified enquiries without blending totals",
+      "type": "guide",
+      "batch": "daily-2026-12-24",
+      "source": "https://support.google.com/google-ads/answer/1722047"
     }
   ],
   "images": 72,
