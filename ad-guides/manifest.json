@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "count": 268,
-  "guides": 178,
+  "count": 271,
+  "guides": 181,
   "calculators": 3,
   "topics": 7,
   "indexes": 1,
@@ -4287,9 +4287,63 @@
       "batch": "daily-2026-12-24",
       "source": "https://support.google.com/merchants/answer/6324467",
       "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-merchant-multipack-vs-is-bundle.svg"
+    },
+    {
+      "id": "MM-00261",
+      "slug": "late-hero-image-lcp-diagnosis",
+      "title": "Diagnosing Slow LCP from Late Hero Image Discovery",
+      "url": "https://seo.majmeta.in/ad-guides/late-hero-image-lcp-diagnosis/",
+      "topic": "Website performance",
+      "tags": [
+        "LCP",
+        "hero image",
+        "landing page",
+        "web performance"
+      ],
+      "intent": "Trace late hero image discovery on ad landing pages",
+      "type": "guide",
+      "batch": "daily-2026-12-24",
+      "source": "https://web.dev/articles/optimize-lcp",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-lcp-late-hero-discovery.svg"
+    },
+    {
+      "id": "MM-00262",
+      "slug": "mobile-promo-banner-cls-diagnosis",
+      "title": "Fixing CLS from Late-Loading Promo Banners",
+      "url": "https://seo.majmeta.in/ad-guides/mobile-promo-banner-cls-diagnosis/",
+      "topic": "Website performance",
+      "tags": [
+        "CLS",
+        "promo banner",
+        "mobile storefront",
+        "layout shift"
+      ],
+      "intent": "Prevent late promo banners shifting mobile storefront content",
+      "type": "guide",
+      "batch": "daily-2026-12-24",
+      "source": "https://web.dev/articles/cls",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-cls-late-promo-banner.svg"
+    },
+    {
+      "id": "MM-00263",
+      "slug": "product-filter-inp-diagnosis",
+      "title": "Diagnosing INP on Product Filter Interactions",
+      "url": "https://seo.majmeta.in/ad-guides/product-filter-inp-diagnosis/",
+      "topic": "Website performance",
+      "tags": [
+        "INP",
+        "product filters",
+        "interaction latency",
+        "ecommerce"
+      ],
+      "intent": "Trace product filter input to visible feedback",
+      "type": "guide",
+      "batch": "daily-2026-12-24",
+      "source": "https://web.dev/articles/optimize-inp",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-inp-product-filter-interaction.svg"
     }
   ],
-  "images": 79,
+  "images": 82,
   "blogs": [
     {
       "id": "MM-B001",
