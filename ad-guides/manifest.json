@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "count": 267,
+  "count": 268,
   "guides": 178,
   "calculators": 3,
   "topics": 7,
@@ -4289,7 +4289,7 @@
       "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-merchant-multipack-vs-is-bundle.svg"
     }
   ],
-  "images": 78,
+  "images": 79,
   "blogs": [
     {
       "id": "MM-B001",
@@ -4539,7 +4539,22 @@
       ],
       "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-blog-pmax-channel-report-zero-spend.svg",
       "source": "https://support.google.com/google-ads/answer/16260130"
+    },
+    {
+      "id": "MM-B018",
+      "slug": "shopping-sale-badge-missing-diagnosis",
+      "title": "Why a Google Shopping Sale Badge Is Missing Despite a Discount",
+      "url": "https://seo.majmeta.in/blogs/shopping-sale-badge-missing-diagnosis/",
+      "topic": "Google Shopping",
+      "tags": [
+        "Shopping badge",
+        "sale price",
+        "Merchant Center",
+        "India"
+      ],
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-blog-shopping-sale-badge-missing.svg",
+      "source": "https://support.google.com/merchants/answer/9017019"
     }
   ],
-  "blogCount": 25
+  "blogCount": 26
 }
