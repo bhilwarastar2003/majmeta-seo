@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "count": 275,
+  "count": 276,
   "guides": 184,
   "calculators": 3,
   "topics": 7,
@@ -4394,7 +4394,7 @@
       "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-google-ads-conversion-window-long-sales-cycle.svg"
     }
   ],
-  "images": 86,
+  "images": 87,
   "blogs": [
     {
       "id": "MM-B001",
@@ -4673,7 +4673,20 @@
       ],
       "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-blog-pagespeed-url-origin-field-data.svg",
       "source": "https://developers.google.com/speed/docs/insights/v5/about"
+    },
+    {
+      "id": "MM-B028",
+      "slug": "google-ads-decimal-conversions",
+      "title": "Why Google Ads Shows 0.4 Conversions for One Sale",
+      "url": "https://seo.majmeta.in/blogs/google-ads-decimal-conversions/",
+      "topic": "Google Ads",
+      "tags": [
+        "fractional credit",
+        "conversion reporting"
+      ],
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-blog-google-ads-decimal-conversions.svg",
+      "source": "https://support.google.com/google-ads/answer/6270625"
     }
   ],
-  "blogCount": 27
+  "blogCount": 28
 }
