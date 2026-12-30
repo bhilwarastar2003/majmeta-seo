@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "count": 278,
-  "guides": 186,
+  "count": 279,
+  "guides": 187,
   "calculators": 3,
   "topics": 7,
   "indexes": 1,
@@ -4424,9 +4424,25 @@
       "batch": "daily-2026-12-30",
       "source": "https://developers.google.com/search/docs/appearance/structured-data/breadcrumb",
       "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-product-breadcrumb-multiple-categories.svg"
+    },
+    {
+      "id": "MM-00269",
+      "slug": "ga4-brochure-download-vs-enquiry",
+      "title": "GA4 Brochure Downloads vs Sales Enquiries",
+      "url": "https://seo.majmeta.in/ad-guides/ga4-brochure-download-vs-enquiry/",
+      "topic": "Lead generation",
+      "tags": [
+        "GA4",
+        "PDF"
+      ],
+      "intent": "Separate catalogue clicks from leads",
+      "type": "guide",
+      "batch": "daily-2026-12-30",
+      "source": "https://support.google.com/analytics/answer/9216061?hl=en",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-ga4-brochure-download-vs-enquiry.svg"
     }
   ],
-  "images": 89,
+  "images": 90,
   "blogs": [
     {
       "id": "MM-B001",
