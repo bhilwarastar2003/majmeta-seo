@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "count": 279,
-  "guides": 187,
+  "count": 280,
+  "guides": 188,
   "calculators": 3,
   "topics": 7,
   "indexes": 1,
@@ -4440,9 +4440,25 @@
       "batch": "daily-2026-12-30",
       "source": "https://support.google.com/analytics/answer/9216061?hl=en",
       "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-ga4-brochure-download-vs-enquiry.svg"
+    },
+    {
+      "id": "MM-00270",
+      "slug": "ga4-scroll-depth-vs-form-visibility",
+      "title": "GA4 Scroll Depth vs Lead Form Visibility",
+      "url": "https://seo.majmeta.in/ad-guides/ga4-scroll-depth-vs-form-visibility/",
+      "topic": "Lead generation",
+      "tags": [
+        "GA4",
+        "scroll"
+      ],
+      "intent": "Measure form visibility",
+      "type": "guide",
+      "batch": "daily-2026-12-30",
+      "source": "https://support.google.com/analytics/answer/9216061?hl=en",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-ga4-scroll-depth-vs-form-visibility.svg"
     }
   ],
-  "images": 90,
+  "images": 91,
   "blogs": [
     {
       "id": "MM-B001",
