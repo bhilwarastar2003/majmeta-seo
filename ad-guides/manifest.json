@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "count": 280,
-  "guides": 188,
+  "count": 281,
+  "guides": 189,
   "calculators": 3,
   "topics": 7,
   "indexes": 1,
@@ -4456,9 +4456,25 @@
       "batch": "daily-2026-12-30",
       "source": "https://support.google.com/analytics/answer/9216061?hl=en",
       "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-ga4-scroll-depth-vs-form-visibility.svg"
+    },
+    {
+      "id": "MM-00271",
+      "slug": "ga4-zero-result-site-search",
+      "title": "GA4 Site Search: How to Measure Zero Results",
+      "url": "https://seo.majmeta.in/ad-guides/ga4-zero-result-site-search/",
+      "topic": "Ecommerce",
+      "tags": [
+        "GA4",
+        "site search"
+      ],
+      "intent": "Measure empty search results",
+      "type": "guide",
+      "batch": "daily-2026-12-30",
+      "source": "https://support.google.com/analytics/answer/9216061?hl=en",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-ga4-zero-result-site-search.svg"
     }
   ],
-  "images": 91,
+  "images": 92,
   "blogs": [
     {
       "id": "MM-B001",
