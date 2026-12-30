@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-30",
+  "baseline_commit": "468e5e9",
+  "baseline_manifest_count": 272,
+  "published_today_before_reconciliation": 1,
+  "additional_guides_prepared": 3,
+  "combined_total": 4,
+  "status": "prepared-locally",
+  "main_site_changed": false,
+  "dns_changed": false,
+  "publish": "Verify remote URLs before counting prepared guides"
+}

@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "count": 272,
-  "guides": 181,
+  "count": 275,
+  "guides": 184,
   "calculators": 3,
   "topics": 7,
   "indexes": 1,
@@ -4341,9 +4341,60 @@
       "batch": "daily-2026-12-24",
       "source": "https://web.dev/articles/optimize-inp",
       "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-inp-product-filter-interaction.svg"
+    },
+    {
+      "id": "MM-00264",
+      "slug": "google-ads-one-vs-every-conversion-count",
+      "title": "Google Ads Conversion Count: One vs Every",
+      "url": "https://seo.majmeta.in/ad-guides/google-ads-one-vs-every-conversion-count/",
+      "topic": "Google Ads",
+      "tags": [
+        "Google Ads",
+        "conversions",
+        "measurement"
+      ],
+      "intent": "Choose One or Every conversion counting for the business outcome",
+      "type": "guide",
+      "batch": "daily-2026-12-30",
+      "source": "https://support.google.com/google-ads/answer/3438531",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-google-ads-one-vs-every-conversions.svg"
+    },
+    {
+      "id": "MM-00265",
+      "slug": "google-ads-primary-secondary-custom-goals",
+      "title": "Google Ads Primary, Secondary and Custom Conversion Goals",
+      "url": "https://seo.majmeta.in/ad-guides/google-ads-primary-secondary-custom-goals/",
+      "topic": "Google Ads",
+      "tags": [
+        "Google Ads",
+        "conversions",
+        "measurement"
+      ],
+      "intent": "Separate bidding signals from observation events and exceptions",
+      "type": "guide",
+      "batch": "daily-2026-12-30",
+      "source": "https://support.google.com/google-ads/answer/11461796",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-primary-secondary-custom-goal.svg"
+    },
+    {
+      "id": "MM-00266",
+      "slug": "google-ads-conversion-window-long-sales-cycle",
+      "title": "Google Ads Conversion Windows for Long Sales Cycles",
+      "url": "https://seo.majmeta.in/ad-guides/google-ads-conversion-window-long-sales-cycle/",
+      "topic": "Google Ads",
+      "tags": [
+        "Google Ads",
+        "conversions",
+        "measurement"
+      ],
+      "intent": "Match conversion windows to long B2B click-to-outcome lag",
+      "type": "guide",
+      "batch": "daily-2026-12-30",
+      "source": "https://support.google.com/google-ads/answer/3123169",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-google-ads-conversion-window-long-sales-cycle.svg"
     }
   ],
-  "images": 83,
+  "images": 86,
   "blogs": [
     {
       "id": "MM-B001",
