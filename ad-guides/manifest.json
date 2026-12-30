@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "count": 277,
-  "guides": 185,
+  "count": 278,
+  "guides": 186,
   "calculators": 3,
   "topics": 7,
   "indexes": 1,
@@ -4408,9 +4408,25 @@
       "batch": "daily-2026-12-30",
       "source": "https://developers.google.com/search/docs/crawling-indexing/troubleshoot-crawling-errors/",
       "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-soft-404-product-page-diagnosis.svg"
+    },
+    {
+      "id": "MM-00268",
+      "slug": "product-breadcrumb-multiple-categories",
+      "title": "Product Breadcrumbs for Two Categories and One URL",
+      "url": "https://seo.majmeta.in/ad-guides/product-breadcrumb-multiple-categories/",
+      "topic": "Technical SEO",
+      "tags": [
+        "breadcrumbs",
+        "collections"
+      ],
+      "intent": "Test two category paths",
+      "type": "guide",
+      "batch": "daily-2026-12-30",
+      "source": "https://developers.google.com/search/docs/appearance/structured-data/breadcrumb",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-product-breadcrumb-multiple-categories.svg"
     }
   ],
-  "images": 88,
+  "images": 89,
   "blogs": [
     {
       "id": "MM-B001",
