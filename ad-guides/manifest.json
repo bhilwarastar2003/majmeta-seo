@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "count": 282,
-  "guides": 190,
+  "count": 283,
+  "guides": 191,
   "calculators": 3,
   "topics": 7,
   "indexes": 1,
@@ -4488,9 +4488,26 @@
       "batch": "daily-2026-12-30",
       "source": "https://support.google.com/analytics/answer/9216061?hl=en",
       "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-ga4-embedded-youtube-demo-completion.svg"
+    },
+    {
+      "id": "MM-00273",
+      "slug": "ga4-outbound-marketplace-clicks",
+      "title": "GA4 Outbound Clicks to Amazon and Flipkart",
+      "url": "https://seo.majmeta.in/ad-guides/ga4-outbound-marketplace-clicks/",
+      "topic": "Marketplace analytics",
+      "tags": [
+        "GA4",
+        "Amazon",
+        "Flipkart"
+      ],
+      "intent": "Measure retailer clicks",
+      "type": "guide",
+      "batch": "daily-2026-12-30",
+      "source": "https://support.google.com/analytics/answer/9216061?hl=en",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-ga4-outbound-marketplace-clicks.svg"
     }
   ],
-  "images": 93,
+  "images": 94,
   "blogs": [
     {
       "id": "MM-B001",
