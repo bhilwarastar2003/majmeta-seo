@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "count": 271,
+  "count": 272,
   "guides": 181,
   "calculators": 3,
   "topics": 7,
@@ -4343,7 +4343,7 @@
       "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-inp-product-filter-interaction.svg"
     }
   ],
-  "images": 82,
+  "images": 83,
   "blogs": [
     {
       "id": "MM-B001",
@@ -4608,7 +4608,21 @@
       ],
       "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-blog-shopping-sale-badge-missing.svg",
       "source": "https://support.google.com/merchants/answer/9017019"
+    },
+    {
+      "id": "MM-B027",
+      "slug": "pagespeed-url-origin-field-data",
+      "title": "PageSpeed Insights: This URL, Origin or Insufficient Field Data?",
+      "url": "https://seo.majmeta.in/blogs/pagespeed-url-origin-field-data/",
+      "topic": "Web performance",
+      "tags": [
+        "PageSpeed Insights",
+        "CrUX",
+        "Lighthouse"
+      ],
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-blog-pagespeed-url-origin-field-data.svg",
+      "source": "https://developers.google.com/speed/docs/insights/v5/about"
     }
   ],
-  "blogCount": 26
+  "blogCount": 27
 }

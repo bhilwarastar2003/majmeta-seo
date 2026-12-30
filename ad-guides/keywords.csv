@@ -143,3 +143,4 @@ shopping-sale-badge-missing-diagnosis,Google Shopping sale badge missing,Merchan
 late-hero-image-lcp-diagnosis,Diagnosing Slow LCP from Late Hero Image Discovery,Website performance,Trace late hero image discovery on ad landing pages,https://web.dev/articles/optimize-lcp,daily-2026-12-24,MM-00261
 mobile-promo-banner-cls-diagnosis,Fixing CLS from Late-Loading Promo Banners,Website performance,Prevent late promo banners shifting mobile storefront content,https://web.dev/articles/cls,daily-2026-12-24,MM-00262
 product-filter-inp-diagnosis,Diagnosing INP on Product Filter Interactions,Website performance,Trace product filter input to visible feedback,https://web.dev/articles/optimize-inp,daily-2026-12-24,MM-00263
+pagespeed-url-origin-field-data,PageSpeed Insights URL vs origin,Web performance,Interpret missing field data,https://developers.google.com/speed/docs/insights/v5/about,daily-2026-12-30,MM-B027
