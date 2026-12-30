@@ -156,3 +156,4 @@ ga4-zero-result-site-search,GA4 Site Search: How to Measure Zero Results,Ecommer
 ga4-embedded-youtube-demo-completion,GA4 Video Completion for Embedded YouTube Demos,Video analytics,Measure video completion,https://support.google.com/analytics/answer/9216061?hl=en,daily-2026-12-30,MM-00272
 ga4-outbound-marketplace-clicks,GA4 Outbound Clicks to Amazon and Flipkart,Marketplace analytics,Measure retailer clicks,https://support.google.com/analytics/answer/9216061?hl=en,daily-2026-12-30,MM-00273
 ga4-internal-traffic-filter-test,Testing a GA4 Internal Traffic Filter Before Activation,Analytics,Test office traffic exclusions,https://support.google.com/analytics/answer/10104470,daily-2026-12-31,MM-00274
+ga4-unassigned-email-traffic,Why Newsletter Visits Appear as Unassigned in GA4,Analytics,Diagnose unassigned newsletter sessions,https://support.google.com/analytics/answer/9756891,daily-2026-12-31,MM-00275

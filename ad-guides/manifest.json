@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "count": 284,
-  "guides": 192,
+  "count": 285,
+  "guides": 193,
   "calculators": 3,
   "topics": 7,
   "indexes": 1,
@@ -4521,9 +4521,25 @@
       "batch": "daily-2026-12-31",
       "source": "https://support.google.com/analytics/answer/10104470",
       "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-ga4-internal-traffic-filter-test.svg"
+    },
+    {
+      "id": "MM-00275",
+      "slug": "ga4-unassigned-email-traffic",
+      "title": "Why Newsletter Visits Appear as Unassigned in GA4",
+      "url": "https://seo.majmeta.in/ad-guides/ga4-unassigned-email-traffic/",
+      "topic": "Analytics",
+      "tags": [
+        "GA4",
+        "Email"
+      ],
+      "intent": "Diagnose unassigned newsletter sessions",
+      "type": "guide",
+      "batch": "daily-2026-12-31",
+      "source": "https://support.google.com/analytics/answer/9756891",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-ga4-unassigned-email-traffic.svg"
     }
   ],
-  "images": 95,
+  "images": 96,
   "blogs": [
     {
       "id": "MM-B001",
