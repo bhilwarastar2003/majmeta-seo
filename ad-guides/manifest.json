@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "count": 276,
-  "guides": 184,
+  "count": 277,
+  "guides": 185,
   "calculators": 3,
   "topics": 7,
   "indexes": 1,
@@ -4392,9 +4392,25 @@
       "batch": "daily-2026-12-30",
       "source": "https://support.google.com/google-ads/answer/3123169",
       "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-google-ads-conversion-window-long-sales-cycle.svg"
+    },
+    {
+      "id": "MM-00267",
+      "slug": "soft-404-product-page-diagnosis",
+      "title": "Soft 404 on Product Pages: Repair, Redirect or Retire?",
+      "url": "https://seo.majmeta.in/ad-guides/soft-404-product-page-diagnosis/",
+      "topic": "Technical SEO",
+      "tags": [
+        "soft 404",
+        "product pages"
+      ],
+      "intent": "Diagnose missing product pages",
+      "type": "guide",
+      "batch": "daily-2026-12-30",
+      "source": "https://developers.google.com/search/docs/crawling-indexing/troubleshoot-crawling-errors/",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-soft-404-product-page-diagnosis.svg"
     }
   ],
-  "images": 87,
+  "images": 88,
   "blogs": [
     {
       "id": "MM-B001",
