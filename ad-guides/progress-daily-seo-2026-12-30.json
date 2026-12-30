@@ -5,8 +5,10 @@
   "published_today_before_reconciliation": 1,
   "additional_guides_prepared": 3,
   "combined_total": 4,
-  "status": "prepared-locally",
+  "status": "in-progress",
   "main_site_changed": false,
   "dns_changed": false,
-  "publish": "Verify remote URLs before counting prepared guides"
+  "publish": "Verified HTTP 200 for 3 guides and 3 SVG files plus prior verified blog 468e5e9",
+  "additional_guides_published": 3,
+  "combined_daily_target": 50
 }
