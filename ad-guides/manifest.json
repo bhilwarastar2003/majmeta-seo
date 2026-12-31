@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "count": 289,
-  "guides": 196,
+  "count": 290,
+  "guides": 197,
   "calculators": 3,
   "topics": 7,
   "indexes": 1,
@@ -4586,9 +4586,25 @@
       "batch": "daily-2026-12-31",
       "source": "https://support.google.com/google-ads/answer/7029393",
       "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-display-ads-viewable-cpm-comparison.svg"
+    },
+    {
+      "id": "MM-00279",
+      "slug": "android-split-screen-order-entry-test",
+      "title": "Android Split-Screen Testing for Order Entry Apps",
+      "url": "https://seo.majmeta.in/ad-guides/android-split-screen-order-entry-test/",
+      "topic": "Android development",
+      "tags": [
+        "split screen",
+        "order entry"
+      ],
+      "intent": "Test tablet orders",
+      "type": "guide",
+      "batch": "daily-2026-12-31",
+      "source": "https://developer.android.com/training/testing/different-screens",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-android-split-screen-order-entry-test.svg"
     }
   ],
-  "images": 100,
+  "images": 101,
   "blogs": [
     {
       "id": "MM-B001",
