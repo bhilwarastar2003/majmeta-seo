@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "count": 286,
-  "guides": 194,
+  "count": 287,
+  "guides": 195,
   "calculators": 3,
   "topics": 7,
   "indexes": 1,
@@ -4554,9 +4554,25 @@
       "batch": "daily-2026-12-31",
       "source": "https://developer.android.com/develop/ui/compose/accessibility/api-defaults",
       "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-mobile-cart-quantity-touch-targets.svg"
+    },
+    {
+      "id": "MM-00277",
+      "slug": "web-app-quote-draft-recovery",
+      "title": "Can Your Quote Form Recover a Draft After a Mobile Refresh?",
+      "url": "https://seo.majmeta.in/ad-guides/web-app-quote-draft-recovery/",
+      "topic": "Web apps",
+      "tags": [
+        "drafts",
+        "mobile forms"
+      ],
+      "intent": "Test quote recovery",
+      "type": "guide",
+      "batch": "daily-2026-12-31",
+      "source": "https://developer.mozilla.org/en-US/docs/Web/API/Window/sessionStorage",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-web-app-quote-draft-recovery.svg"
     }
   ],
-  "images": 97,
+  "images": 98,
   "blogs": [
     {
       "id": "MM-B001",

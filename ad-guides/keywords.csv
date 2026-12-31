@@ -158,3 +158,4 @@ ga4-outbound-marketplace-clicks,GA4 Outbound Clicks to Amazon and Flipkart,Marke
 ga4-internal-traffic-filter-test,Testing a GA4 Internal Traffic Filter Before Activation,Analytics,Test office traffic exclusions,https://support.google.com/analytics/answer/10104470,daily-2026-12-31,MM-00274
 ga4-unassigned-email-traffic,Why Newsletter Visits Appear as Unassigned in GA4,Analytics,Diagnose unassigned newsletter sessions,https://support.google.com/analytics/answer/9756891,daily-2026-12-31,MM-00275
 mobile-cart-quantity-touch-targets,Android and iOS Cart Buttons: Testing Touch Targets,Mobile apps,Test cart touch targets,https://developer.android.com/develop/ui/compose/accessibility/api-defaults,daily-2026-12-31,MM-00276
+web-app-quote-draft-recovery,Can Your Quote Form Recover a Draft After a Mobile Refresh?,Web apps,Test quote recovery,https://developer.mozilla.org/en-US/docs/Web/API/Window/sessionStorage,daily-2026-12-31,MM-00277
