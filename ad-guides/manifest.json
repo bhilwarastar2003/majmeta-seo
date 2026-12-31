@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "count": 290,
-  "guides": 197,
+  "count": 291,
+  "guides": 198,
   "calculators": 3,
   "topics": 7,
   "indexes": 1,
@@ -4602,9 +4602,25 @@
       "batch": "daily-2026-12-31",
       "source": "https://developer.android.com/training/testing/different-screens",
       "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-android-split-screen-order-entry-test.svg"
+    },
+    {
+      "id": "MM-00280",
+      "slug": "web-app-quote-print-pdf-acceptance",
+      "title": "How to Test Printed Quotes and PDF Exports in a Web App",
+      "url": "https://seo.majmeta.in/ad-guides/web-app-quote-print-pdf-acceptance/",
+      "topic": "Web apps",
+      "tags": [
+        "printed quotes",
+        "PDF"
+      ],
+      "intent": "Validate quote exports",
+      "type": "guide",
+      "batch": "daily-2026-12-31",
+      "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Media_queries/Printing",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-web-app-quote-print-pdf-acceptance.svg"
     }
   ],
-  "images": 101,
+  "images": 102,
   "blogs": [
     {
       "id": "MM-B001",
