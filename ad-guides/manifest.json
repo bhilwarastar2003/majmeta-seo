@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "count": 287,
-  "guides": 195,
+  "count": 288,
+  "guides": 196,
   "calculators": 3,
   "topics": 7,
   "indexes": 1,
@@ -4570,9 +4570,25 @@
       "batch": "daily-2026-12-31",
       "source": "https://developer.mozilla.org/en-US/docs/Web/API/Window/sessionStorage",
       "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-web-app-quote-draft-recovery.svg"
+    },
+    {
+      "id": "MM-00278",
+      "slug": "display-ads-viewable-cpm-comparison",
+      "title": "Display Ads: Compare CPM with Cost per 1,000 Viewable Impressions",
+      "url": "https://seo.majmeta.in/ad-guides/display-ads-viewable-cpm-comparison/",
+      "topic": "Display advertising",
+      "tags": [
+        "CPM",
+        "Active View"
+      ],
+      "intent": "Compare viewable delivery",
+      "type": "guide",
+      "batch": "daily-2026-12-31",
+      "source": "https://support.google.com/google-ads/answer/7029393",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-display-ads-viewable-cpm-comparison.svg"
     }
   ],
-  "images": 98,
+  "images": 99,
   "blogs": [
     {
       "id": "MM-B001",
