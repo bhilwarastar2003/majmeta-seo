@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "count": 285,
-  "guides": 193,
+  "count": 286,
+  "guides": 194,
   "calculators": 3,
   "topics": 7,
   "indexes": 1,
@@ -4537,9 +4537,26 @@
       "batch": "daily-2026-12-31",
       "source": "https://support.google.com/analytics/answer/9756891",
       "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-ga4-unassigned-email-traffic.svg"
+    },
+    {
+      "id": "MM-00276",
+      "slug": "mobile-cart-quantity-touch-targets",
+      "title": "Android and iOS Cart Buttons: Testing Touch Targets",
+      "url": "https://seo.majmeta.in/ad-guides/mobile-cart-quantity-touch-targets/",
+      "topic": "Mobile apps",
+      "tags": [
+        "Android",
+        "iOS",
+        "Cart"
+      ],
+      "intent": "Test cart touch targets",
+      "type": "guide",
+      "batch": "daily-2026-12-31",
+      "source": "https://developer.android.com/develop/ui/compose/accessibility/api-defaults",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-mobile-cart-quantity-touch-targets.svg"
     }
   ],
-  "images": 96,
+  "images": 97,
   "blogs": [
     {
       "id": "MM-B001",
