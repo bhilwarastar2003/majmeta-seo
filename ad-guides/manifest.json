@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "count": 288,
+  "count": 289,
   "guides": 196,
   "calculators": 3,
   "topics": 7,
@@ -4588,7 +4588,7 @@
       "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-display-ads-viewable-cpm-comparison.svg"
     }
   ],
-  "images": 99,
+  "images": 100,
   "blogs": [
     {
       "id": "MM-B001",
@@ -4880,7 +4880,20 @@
       ],
       "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-blog-google-ads-decimal-conversions.svg",
       "source": "https://support.google.com/google-ads/answer/6270625"
+    },
+    {
+      "id": "MM-B029",
+      "slug": "ga4-bounce-rate-key-event-change",
+      "title": "GA4 Bounce Rate Fell Overnight. Did Your Landing Page Improve?",
+      "url": "https://seo.majmeta.in/blogs/ga4-bounce-rate-key-event-change/",
+      "topic": "GA4",
+      "tags": [
+        "bounce rate",
+        "key events"
+      ],
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-blog-ga4-bounce-rate-key-event-change.svg",
+      "source": "https://support.google.com/analytics/answer/12195621"
     }
   ],
-  "blogCount": 28
+  "blogCount": 29
 }
