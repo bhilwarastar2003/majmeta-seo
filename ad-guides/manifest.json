@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "count": 291,
+  "count": 292,
   "guides": 198,
   "calculators": 3,
   "topics": 7,
@@ -4620,7 +4620,7 @@
       "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-web-app-quote-print-pdf-acceptance.svg"
     }
   ],
-  "images": 102,
+  "images": 103,
   "blogs": [
     {
       "id": "MM-B001",
@@ -4925,7 +4925,20 @@
       ],
       "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-blog-ga4-bounce-rate-key-event-change.svg",
       "source": "https://support.google.com/analytics/answer/12195621"
+    },
+    {
+      "id": "MM-B030",
+      "slug": "search-console-query-click-gap",
+      "title": "Why Search Console Query Clicks Add Up to Less Than the Chart",
+      "url": "https://seo.majmeta.in/blogs/search-console-query-click-gap/",
+      "topic": "Search Console",
+      "tags": [
+        "query gap",
+        "brand share"
+      ],
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-blog-search-console-query-click-gap.svg",
+      "source": "https://developers.google.com/search/blog/2022/10/performance-data-deep-dive"
     }
   ],
-  "blogCount": 29
+  "blogCount": 30
 }
