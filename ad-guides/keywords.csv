@@ -165,3 +165,4 @@ web-app-quote-print-pdf-acceptance,How to Test Printed Quotes and PDF Exports in
 google-ads-shared-budget-decision,Should Two Google Search Campaigns Share a Budget?,Google Ads,Compare pooled spend,https://support.google.com/google-ads/answer/10487241,daily-2027-01-02,MM-00281
 google-ads-experiment-cookie-vs-search-split,Cookie or Search Split for a Google Ads Experiment?,Google Ads experiments,Choose a traffic split,https://support.google.com/google-ads/answer/6261395,daily-2027-01-02,MM-00282
 callback-modal-keyboard-focus-test,Can Customers Finish Your Callback Popup by Keyboard?,Landing page development,Test a callback dialog,https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/,daily-2027-01-02,MM-00283
+ios-dark-mode-delivery-status-test,How to Test Delivery Status in iOS Dark Mode,iOS app development,Test delivery tracking in Dark Mode,https://developer.apple.com/design/human-interface-guidelines/dark-mode,daily-2027-01-02,MM-00284

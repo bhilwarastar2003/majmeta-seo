@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "count": 295,
-  "guides": 201,
+  "count": 296,
+  "guides": 202,
   "calculators": 3,
   "topics": 7,
   "indexes": 1,
@@ -4666,9 +4666,25 @@
       "batch": "daily-2027-01-02",
       "source": "https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/",
       "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-callback-modal-keyboard-focus-test.svg"
+    },
+    {
+      "id": "MM-00284",
+      "slug": "ios-dark-mode-delivery-status-test",
+      "title": "How to Test Delivery Status in iOS Dark Mode",
+      "url": "https://seo.majmeta.in/ad-guides/ios-dark-mode-delivery-status-test/",
+      "topic": "iOS app development",
+      "tags": [
+        "Dark Mode",
+        "delivery tracking"
+      ],
+      "intent": "Test delivery tracking in Dark Mode",
+      "type": "guide",
+      "batch": "daily-2027-01-02",
+      "source": "https://developer.apple.com/design/human-interface-guidelines/dark-mode",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-ios-dark-mode-delivery-status-test.svg"
     }
   ],
-  "images": 106,
+  "images": 107,
   "blogs": [
     {
       "id": "MM-B001",
