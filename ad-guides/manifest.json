@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "count": 292,
-  "guides": 198,
+  "count": 293,
+  "guides": 199,
   "calculators": 3,
   "topics": 7,
   "indexes": 1,
@@ -4618,9 +4618,25 @@
       "batch": "daily-2026-12-31",
       "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Media_queries/Printing",
       "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-web-app-quote-print-pdf-acceptance.svg"
+    },
+    {
+      "id": "MM-00281",
+      "slug": "google-ads-shared-budget-decision",
+      "title": "Should Two Google Search Campaigns Share a Budget?",
+      "url": "https://seo.majmeta.in/ad-guides/google-ads-shared-budget-decision/",
+      "topic": "Google Ads",
+      "tags": [
+        "shared budget",
+        "city campaigns"
+      ],
+      "intent": "Compare pooled spend",
+      "type": "guide",
+      "batch": "daily-2027-01-02",
+      "source": "https://support.google.com/google-ads/answer/10487241",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-google-ads-shared-budget-decision.svg"
     }
   ],
-  "images": 103,
+  "images": 104,
   "blogs": [
     {
       "id": "MM-B001",
