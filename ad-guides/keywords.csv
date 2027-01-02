@@ -163,3 +163,4 @@ display-ads-viewable-cpm-comparison,Display Ads Viewable CPM Comparison,Display 
 android-split-screen-order-entry-test,Android Split-Screen Testing for Order Entry Apps,Android development,Test tablet orders,https://developer.android.com/training/testing/different-screens,daily-2026-12-31,MM-00279
 web-app-quote-print-pdf-acceptance,How to Test Printed Quotes and PDF Exports in a Web App,Web apps,Validate quote exports,https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Media_queries/Printing,daily-2026-12-31,MM-00280
 google-ads-shared-budget-decision,Should Two Google Search Campaigns Share a Budget?,Google Ads,Compare pooled spend,https://support.google.com/google-ads/answer/10487241,daily-2027-01-02,MM-00281
+google-ads-experiment-cookie-vs-search-split,Cookie or Search Split for a Google Ads Experiment?,Google Ads experiments,Choose a traffic split,https://support.google.com/google-ads/answer/6261395,daily-2027-01-02,MM-00282

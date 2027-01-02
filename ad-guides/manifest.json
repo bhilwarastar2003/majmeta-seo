@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "count": 293,
-  "guides": 199,
+  "count": 294,
+  "guides": 200,
   "calculators": 3,
   "topics": 7,
   "indexes": 1,
@@ -4634,9 +4634,25 @@
       "batch": "daily-2027-01-02",
       "source": "https://support.google.com/google-ads/answer/10487241",
       "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-google-ads-shared-budget-decision.svg"
+    },
+    {
+      "id": "MM-00282",
+      "slug": "google-ads-experiment-cookie-vs-search-split",
+      "title": "Cookie or Search Split for a Google Ads Experiment?",
+      "url": "https://seo.majmeta.in/ad-guides/google-ads-experiment-cookie-vs-search-split/",
+      "topic": "Google Ads experiments",
+      "tags": [
+        "cookie split",
+        "search split"
+      ],
+      "intent": "Choose a traffic split",
+      "type": "guide",
+      "batch": "daily-2027-01-02",
+      "source": "https://support.google.com/google-ads/answer/6261395",
+      "image": "https://seo.majmeta.in/ad-guides/images/maj-meta-google-ads-experiment-cookie-vs-search-split.svg"
     }
   ],
-  "images": 104,
+  "images": 105,
   "blogs": [
     {
       "id": "MM-B001",
